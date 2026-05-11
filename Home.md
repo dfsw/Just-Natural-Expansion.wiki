@@ -1,6 +1,8 @@
 Welcome to the Just Natural Expansion wiki!
 
-Here you will find all the compiled information available on Just Natural Expansion (JNE)
+Here you will find all the compiled information available on Just Natural Expansion (JNE).
+
+You can find [>>installation directions here.<<](https://github.com/dfsw/Just-Natural-Expansion/wiki/Installation-Directions)
 
 * Achievements
     * [Challenge Achievements](https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements#challenge-achievements)
@@ -30,6 +32,7 @@ Here you will find all the compiled information available on Just Natural Expans
 * Minigames
     * [Javascript Console: Terminal](https://github.com/dfsw/Just-Natural-Expansion/wiki/Javascript-Console-Minigame-Terminal)
     * [Fractal Engine: Downline](https://github.com/dfsw/Just-Natural-Expansion/wiki/Fractal-Engine-Minigame-Downline)
+* [Official Discord Server](https://github.com/dfsw/Just-Natural-Expansion/wiki/Discord-Channel)
 * [Version History](https://github.com/dfsw/Just-Natural-Expansion/wiki/Version-History)
 
 
