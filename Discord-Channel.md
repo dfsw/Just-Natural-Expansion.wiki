@@ -1,0 +1,3 @@
+Just Natural Expansion has its own discord server in which players and the mod creator will talk about the mod, offer help with achievements or puzzles, preview new developments, and help with bugs and support. 
+
+Since there are a number of discord bots scanning the web for discord invite links you can join the official discord by finding a link inside the mod itself in the options page of Cookie Clicker just above the mod settings, we hope to see you there! 
