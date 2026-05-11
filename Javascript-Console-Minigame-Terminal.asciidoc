@@ -1,0 +1,94 @@
+== Javascript Console Minigame: Terminal
+
+image:https://img.youtube.com/vi/GRSchQBMG5A/0.jpg[Terminal Minigame Demo,width=560,link=https://www.youtube.com/watch?v=GRSchQBMG5A]
+
+_A brief video demo of the Terminal minigame. Click to view on YouTube._
+
+Reaching Level 1 Javascript Consoles unlocks the Terminal minigame, the pinnacle of cookie automation technology. Inside, you'll piece together powerful system functions to make your bakery run smoother than a perfectly buttered script. Choose from 10 unique functions, each with its own quirks and parameters. Every line of "code" takes up an execution slot, and leveling up your Consoles (up to 10) expands your capacity for cookie-fueled creativity.
+
+Write clean, think fast. Flawless execution unleashes cookies straight from the mainframe, while a single bad call can send your setup crumbling. There’s no time to debug; only those who can see the logic behind the madness will prevail. After every run, the mainframe needs 8 hours to cool back down to operating temperatures.
+
+Master the system, optimize your scripts, and ascend as Cookie Clicker’s ultimate pseudo-programmer.
+
+=== Terminal API Developer Documentation
+
+[source,javascript]
+----
+/**
+ * property_Exchange_Daemon()
+ * @description Buy and sell buildings
+ */
+property_Exchange_Daemon();
+
+/**
+ * divine_Thread_Swapper()
+ * @description Swap gods in the Pantheon
+ */
+divine_Thread_Swapper();
+
+/**
+ * spellcast_Process_Handler()
+ * @description Cast spells from the Grimoire
+ */
+spellcast_Process_Handler();
+
+/**
+ * garden_Task_Executor()
+ * @description Harvest and plant seeds in the Garden
+ */
+garden_Task_Executor();
+
+/**
+ * aura_Heap_Controller()
+ * @description Change Dragon Auras
+ */
+aura_Heap_Controller();
+
+/**
+ * async_Sleep_Thread()
+ * @description Pause execution to perform human actions
+ */
+async_Sleep_Thread();
+
+/**
+ * click_Pulse_Generator(level)
+ * @param {number} level - Current Javascript Console level
+ * @description Click the Big Cookie 5 times per Javascript Console level (up to 20)
+ */
+click_Pulse_Generator(level);
+
+/**
+ * credit_Cycle_Routine()
+ * @description Take out stock market loans
+ */
+credit_Cycle_Routine();
+
+/**
+ * toggle_Switcher_Module()
+ * @description Toggle switches (Golden Switch, Elder Pact, Seasons, etc.)
+ */
+toggle_Switcher_Module();
+
+/**
+ * sweet_Runtime_Swizzler()
+ * @description Spend sugar to activate Sugar Frenzy, refresh cooldowns,
+ *              harvest lumps, or click on-screen golden cookies
+ */
+sweet_Runtime_Swizzler();
+----
+
+=== Terminal Minigame Achievements
+
+[cols="^1,2,6", options="header"]
+|===
+|Icon |Achievement |Requirement
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1909.png[10x Full-Stack Rockstar Ninja Wizard Engineer,width=48,height=48]
+|*10x Full-Stack Rockstar Ninja Wizard Engineer*
+|Execute *100 Programs* in the Terminal minigame.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1910.png[Agile Hacker Samurai Jedi-Craftsman Engineer,width=48,height=48]
+|*Agile Hacker Samurai Jedi-Craftsman Engineer*
+|Execute *500 Programs* in the Terminal minigame.
+
+|===
