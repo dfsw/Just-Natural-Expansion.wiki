@@ -1,0 +1,161 @@
+== Cookies
+
+[cols="1,3,4,2,3", options="header"]
+|===
+| Icon
+| Upgrade Name
+| Unlock Condition
+| Base Price
+| Description
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0203.png[Improved Plain cookies]
+| *Improved Plain cookies*
+| Requires Box of improved cookies and requires 250 unvigintillion cookies baked
+| *500 unvigintillion cookies*
+| 2% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0703.png[Improved Sugar cookies]
+| *Improved Sugar cookies*
+| Requires Box of improved cookies and requires 500 unvigintillion cookies baked
+| *1 duovigintillion cookies*
+| 2% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0003.png[Improved Oatmeal raisin cookies]
+| *Improved Oatmeal raisin cookies*
+| Requires Box of improved cookies and requires 1 duovigintillion cookies baked
+| *2 duovigintillion cookies*
+| 2% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0103.png[Improved Peanut butter cookies]
+| *Improved Peanut butter cookies*
+| Requires Box of improved cookies and requires 2 duovigintillion cookies baked
+| *4 duovigintillion cookies*
+| 2% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0303.png[Improved Coconut cookies]
+| *Improved Coconut cookies*
+| Requires Box of improved cookies and requires 4 duovigintillion cookies baked
+| *8 duovigintillion cookies*
+| 2% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0503.png[Improved Macadamia nut cookies]
+| *Improved Macadamia nut cookies*
+| Requires Box of improved cookies and requires 8 duovigintillion cookies baked
+| *16 duovigintillion cookies*
+| 2% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2127.png[Improved Almond cookies]
+| *Improved Almond cookies*
+| Requires Box of improved cookies and requires 16 duovigintillion cookies baked
+| *32 duovigintillion cookies*
+| 2% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2227.png[Improved Hazelnut cookies]
+| *Improved Hazelnut cookies*
+| Requires Box of improved cookies and requires 32.5 duovigintillion cookies baked
+| *65 duovigintillion cookies*
+| 2% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2327.png[Improved Walnut cookies]
+| *Improved Walnut cookies*
+| Requires Box of improved cookies and requires 65 duovigintillion cookies baked
+| *130 duovigintillion cookies*
+| 2% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3207.png[Improved Cashew cookies]
+| *Improved Cashew cookies*
+| Requires Box of improved cookies and requires 130 duovigintillion cookies baked
+| *260 duovigintillion cookies*
+| 2% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0403.png[Improved White chocolate cookies]
+| *Improved White chocolate cookies*
+| Requires Box of improved cookies and requires 260 duovigintillion cookies baked
+| *520 duovigintillion cookies*
+| 2% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3307.png[Improved Milk chocolate cookies]
+| *Improved Milk chocolate cookies*
+| Requires Box of improved cookies and requires 500 duovigintillion cookies baked
+| *1 trevigintillion cookies*
+| 2% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0603.png[Improved Double-chip cookies]
+| *Improved Double-chip cookies*
+| Requires Box of improved cookies and requires 1 trevigintillion cookies baked
+| *2 trevigintillion cookies*
+| 2% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0803.png[Improved White chocolate macadamia nut cookies]
+| *Improved White chocolate macadamia nut cookies*
+| Requires Box of improved cookies and requires 2 trevigintillion cookies baked
+| *4 trevigintillion cookies*
+| 2% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0903.png[Improved All-chocolate cookies]
+| *Improved All-chocolate cookies*
+| Requires Box of improved cookies and requires 4 trevigintillion cookies baked
+| *8 trevigintillion cookies*
+| 2% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1003.png[Improved Dark chocolate-coated cookies]
+| *Improved Dark chocolate-coated cookies*
+| Requires Box of improved cookies and requires 8 trevigintillion cookies baked
+| *16 trevigintillion cookies*
+| 2% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1103.png[Improved White chocolate-coated cookies]
+| *Improved White chocolate-coated cookies*
+| Requires Box of improved cookies and requires 16 trevigintillion cookies baked
+| *32 trevigintillion cookies*
+| 2% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0004.png[Improved Eclipse cookies]
+| *Improved Eclipse cookies*
+| Requires Box of improved cookies and requires 32.5 trevigintillion cookies baked
+| *65 trevigintillion cookies*
+| 2% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0104.png[Improved Zebra cookies]
+| *Improved Zebra cookies*
+| Requires Box of improved cookies and requires 65 trevigintillion cookies baked
+| *130 trevigintillion cookies*
+| 2% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0204.png[Improved Snickerdoodles]
+| *Improved Snickerdoodles*
+| Requires Box of improved cookies and requires 130 trevigintillion cookies baked
+| *260 trevigintillion cookies*
+| 2% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0304.png[Improved Stroopwafels]
+| *Improved Stroopwafels*
+| Requires Box of improved cookies and requires 260 trevigintillion cookies baked
+| *520 trevigintillion cookies*
+| 2% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0404.png[Improved Macaroons]
+| *Improved Macaroons*
+| Requires Box of improved cookies and requires 500 trevigintillion cookies baked
+| *1 quattuorvigintillion cookies*
+| 2% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0504.png[Improved Empire biscuits]
+| *Improved Empire biscuits*
+| Requires Box of improved cookies and requires 1 quattuorvigintillion cookies baked
+| *2 quattuorvigintillion cookies*
+| 2% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1203.png[Improved Madeleines]
+| *Improved Madeleines*
+| Requires Box of improved cookies and requires 2 quattuorvigintillion cookies baked
+| *4 quattuorvigintillion cookies*
+| 2% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1303.png[Improved Palmiers]
+| *Improved Palmiers*
+| Requires Box of improved cookies and requires 5 quattuorvigintillion cookies baked
+| *10 quattuorvigintillion cookies*
+| 2% cookie production increase
+
+|===
