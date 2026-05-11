@@ -1,0 +1,2253 @@
+== Achievements
+
+=== Challenge Achievements
+_Note: Yes, these challenges are all doable, and no, none of them are absurdly impossible (No https://lookas123.github.io/ECM/[ECM Style] Here). But don’t expect a free ride. These achievements will not hold your hand, and they will not go easy on you. Think of them less as a grind and more as puzzles that demand clever planning, precise timing, and maybe a lucky cookie or a well-placed upgrade. This is late-game content meant to extend your playtime, not something to finish in a single week. Several people have now completed all challenge achievements!_
+
+===== Requires Born Again Mode
+
+[cols="1,3,3", options="header"]
+|===
+| Icon
+| Achievement Name
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1306.png[Hardercorest]
+| *Hardercorest*
+| Bake *3 billion cookies* with no cookie clicks and no upgrades bought in Born Again mode
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1406.png[Hardercorest-er]
+| *Hardercorest-er*
+| Bake *1 billion cookies* with no more than 20 clicks, no more than 20 buildings (no selling), and no more than 20 upgrades in Born Again mode
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1307.png[The Final Countdown]
+| *The Final Countdown*
+| Own exactly 15 Cursors, 14 Grandmas, 13 Farms, yada yada yada, down to 1 Chancemaker. No selling or sacrificing any buildings. Must be earned in Born Again mode. See https://github.com/dfsw/Just-Natural-Expansion?tab=readme-ov-file#version-0011[Changelog] for Version 0.0.11 for more info.
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1407.png[Really more of a dog person]
+| *Really more of a dog person*
+| Bake *1 billion cookies per second* without buying any kitten upgrades in Born Again mode
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2309.png[Gilded Restraint]
+| *Gilded Restraint*
+| Bake *1 trillion cookies* without ever clicking a golden cookie, must be done in Born Again mode
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2310.png[Back to Basic Bakers]
+| *Back to Basic Bakers*
+| Reach *1 million cookies per second* using only Cursors and Grandmas (no other buildings), must be done in Born Again mode
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2311.png[Modest Portfolio]
+| *Modest Portfolio*
+| Reach *1 quadrillion cookies* without ever owning more than 10 of any building type (no selling), must be done in Born Again mode
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2303.png[Difficult Decisions]
+| *Difficult Decisions*
+| Bake *1 billion cookies* without ever having more than *25 combined upgrades or buildings* at any given time, must be done in Born Again mode
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2304.png[Laid in Plain Sight]
+| *Laid in Plain Sight*
+| Bake *10 cookies per second* without purchasing any buildings, must be done in Born Again mode
+
+|===
+
+===== Can Be Done In Any Mode
+
+[cols="1,3,3", options="header"]
+|===
+| Icon
+| Achievement Name
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2515.png[I feel the need for seed]
+| *I feel the need for seed*
+| Unlock all garden seeds within *5 days* of your last garden sacrifice. Look this one is tricky, if you reload or load a save the 5 day timer is invalidated, so you cant load in a completed garden.
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1804.png[Holiday Hoover]
+| *Holiday Hoover*
+| Collect all seasonal drops within *90 minutes* of an Ascension start
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1709.png[Merry Mayhem]
+| *Merry Mayhem*
+| Collect all seasonal drops within *60 minutes* of an Ascension start
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0009.png[Second Life, First Click]
+| *Second Life, First Click*
+| Click a golden cookie within *120 seconds* of ascending
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1207.png[We dont need no heavenly chips]
+| *We dont need no heavenly chips*
+| Own at least *333 of every building type*, without owning the 'Heavenly chip secret' upgrade
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2305.png[Precision Nerd]
+| *Precision Nerd*
+| Have exactly *1,234,567,890 cookies* in your bank and hold it for *60 seconds*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2312.png[Treading water]
+| *Treading water*
+| Have a CPS of 0 while owning more than 1000 buildings with no active buffs, debuffs, or help from Solgreth
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2314.png[Bouncing the last cheque]
+| *Bouncing the last cheque*
+| Reach less than 10 cookies in your bank after having at least 1 million cookies
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2313.png[Massive Inheritance]
+| *Massive Inheritance*
+| Have a bank of at least *1 Novemdecillion cookies* within 10 minutes of ascending
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1412.png[The Final Challenger]
+| *The Final Challenger*
+| Win *10* of the Just Natural Expansion *Challenge Achievements*
+
+|===
+
+=== Minigame Achievements
+
+==== Stock Market
+
+[cols="1,3,3", options="header"]
+|===
+| Icon
+| Achievement Name
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1706.png[Doughfolio Debut]
+| *Doughfolio Debut*
+| Have *$25 million* in stock market profits across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2607.png[Crumb Fund Manager]
+| *Crumb Fund Manager*
+| Have *$100 million* in stock market profits across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3333.png[Biscuit Market Baron]
+| *Biscuit Market Baron*
+| Have *$250 million* in stock market profits across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2829.png[Fortune Cookie Tycoon]
+| *Fortune Cookie Tycoon*
+| Have *$500 million* in stock market profits across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3108.png[Dough Jones Legend]
+| *Dough Jones Legend*
+| Have *$1 billion* in stock market profits across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1508.png[The Dough Jones Plunge]
+| *The Dough Jones Plunge*
+| Have *$1 million* in stock market losses in one ascension
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2301.png[Broiler room]
+| *Broiler room*
+| Hire at least *100* stockbrokers in the Stock Market
+
+|===
+
+==== Garden
+
+[cols="1,3,3", options="header"]
+|===
+| Icon
+| Achievement Name
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0034.png[Seedless to eternity]
+| *Seedless to eternity*
+| Convert a complete seed log into sugar lumps by sacrificing your garden to the sugar hornets *5 times*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0134.png[Seedless to infinity]
+| *Seedless to infinity*
+| Convert a complete seed log into sugar lumps by sacrificing your garden to the sugar hornets *10 times*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0234.png[Seedless to beyond]
+| *Seedless to beyond*
+| Convert a complete seed log into sugar lumps by sacrificing your garden to the sugar hornets *25 times*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0402.png[Greener, aching thumb]
+| *Greener, aching thumb*
+| Harvest *2,000 mature garden plants* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0410.png[Greenest, aching thumb]
+| *Greenest, aching thumb*
+| Harvest *3,000 mature garden plants* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0417.png[Photosynthetic prodigy]
+| *Photosynthetic prodigy*
+| Harvest *5,000 mature garden plants* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0418.png[Garden master]
+| *Garden master*
+| Harvest *7,500 mature garden plants* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0419.png[Plant whisperer]
+| *Plant whisperer*
+| Harvest *10,000 mature garden plants* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2715.png[Botanical Perfection]
+| *Botanical Perfection*
+| Have one of every type of plant in the mature stage at once
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0019.png[Duketater Salad]
+| *Duketater Salad*
+| Harvest *12 mature Duketaters* simultaneously
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0334.png[Fifty Shades of Clay]
+| *Fifty Shades of Clay*
+| Change the soil type of your Garden *100 times* in one ascension
+
+|===
+
+- See also *I feel the need for seed*
+
+==== Grimoire
+
+[cols="1,3,3", options="header"]
+|===
+| Icon
+| Achievement Name
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2212.png[Archwizard]
+| *Archwizard*
+| Cast *1,999 spells* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2014.png[Spellmaster]
+| *Spellmaster*
+| Cast *2,999 spells* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2013.png[Cookieomancer]
+| *Cookieomancer*
+| Cast *3,999 spells* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2812.png[Spell lord]
+| *Spell lord*
+| Cast *4,999 spells* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2712.png[Magic emperor]
+| *Magic emperor*
+| Cast *9,999 spells* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3020.png[Hogwarts Graduate]
+| *Hogwarts Graduate*
+| Have *3 positive Grimoire spell effects* active at once
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3120.png[Hogwarts Dropout]
+| *Hogwarts Dropout*
+| Have *3 negative Grimoire spell effects* active at once
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3204.png[Spell Slinger]
+| *Spell Slinger*
+| Cast *10 spells* within a 10-second window
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2015.png[Sweet Sorcery]
+| *Sweet Sorcery*
+| Get the *Free Sugar Lump* outcome from a magically spawned golden cookie
+
+|===
+
+==== Pantheon
+
+[cols="1,3,3", options="header"]
+|===
+| Icon
+| Achievement Name
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2118.png[Faithless Loyalty]
+| *Faithless Loyalty*
+| Swap gods in the Pantheon *100 times* in one ascension
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2218.png[God of All Gods]
+| *God of All Gods*
+| Use each pantheon god for at least *24 hours* total across all ascensions
+
+|===
+
+=== Seasonal Achievements
+
+[cols="1,3,3", options="header"]
+|===
+| Icon
+| Achievement Name
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1606.png[Calendar Abuser]
+| *Calendar Abuser*
+| Switch seasons *50 times* in one ascension
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1917.png[Reindeer destroyer]
+| *Reindeer destroyer*
+| Pop *500 reindeer* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1916.png[Reindeer obliterator]
+| *Reindeer obliterator*
+| Pop *1,000 reindeer* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1915.png[Reindeer extinction event]
+| *Reindeer extinction event*
+| Pop *2,000 reindeer* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1914.png[Reindeer apocalypse]
+| *Reindeer apocalypse*
+| Pop *5,000 reindeer* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1816.png[Cupid's Reindeer]
+| *Cupid's Reindeer*
+| Pop a reindeer during *Valentine's Day season*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1815.png[Business Reindeer]
+| *Business Reindeer*
+| Pop a reindeer during *Business Day season*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1814.png[Bundeer]
+| *Bundeer*
+| Pop a reindeer during *Easter season*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1817.png[Ghost Reindeer]
+| *Ghost Reindeer*
+| Pop a reindeer during *Halloween season*
+
+|===
+
+- See also *Holiday Hoover* and *Merry Mayhem*
+
+=== Completionist Achievements
+
+[cols="1,3,3", options="header"]
+|===
+| Icon
+| Achievement Name
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2207.png[Vanilla Star]
+| *Vanilla Star*
+| Own all *622 original achievements*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2916.png[Sweet Child of Mine]
+| *Sweet Child of Mine*
+| Own *100 sugar lumps* at once
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2007.png[Beyond Prestige]
+| *Beyond Prestige*
+| Own all *129 original heavenly upgrades*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1814.png[Kitten jamboree]
+| *Kitten jamboree*
+| Own all *18 original kittens*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1813.png[Kitten Fiesta]
+| *Kitten Fiesta*
+| Own all *18 original kittens* and all *11 expansion kittens* at once
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1913.png[Bearer of the Cookie Sigil]
+| *Bearer of the Cookie Sigil*
+| Fully initiate into the Great Orders of the Cookie Age. Provides *25% faster research* and *10% more random drops* (See Upgrades Section for More Info)
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1705.png[In the Shadows]
+| *In the Shadows*
+| Unlock all vanilla shadow achievements, except that one.
+
+|===
+
+- See also *The Final Challenger*
+
+=== Combo Achievements
+
+[cols="1,3,3", options="header"]
+|===
+| Icon
+| Achievement Name
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2536.png[Trifecta Combo]
+| *Trifecta Combo*
+| Have *3 buffs* active at once
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2611.png[Combo Initiate]
+| *Combo Initiate*
+| Have *6 buffs* active at once
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2211.png[Combo God]
+| *Combo God*
+| Have *9 buffs* active at once
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2311.png[Combo Hacker]
+| *Combo Hacker*
+| Have *12 buffs* active at once
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2302.png[Frenzy frenzy]
+| *Frenzy frenzy*
+| Have all three frenzy buffs active at once
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3012.png[Double Dragon Clicker]
+| *Double Dragon Clicker*
+| Have a dragon flight and a click frenzy active at the same time
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2213.png[Frenzy Marathon]
+| *Frenzy Marathon*
+| Have a frenzy buff with a total duration of at least *10 minutes*
+
+|===
+
+=== CPS Achievements
+
+[cols="1,3,3", options="header"]
+|===
+| Icon
+| Achievement Name
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0012.png[Beyond the speed of dough]
+| *Beyond the speed of dough*
+| Bake *1 octodecillion* per second
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0112.png[Speed of sound]
+| *Speed of sound*
+| Bake *10 octodecillion* per second
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0212.png[Speed of light]
+| *Speed of light*
+| Bake *100 octodecillion* per second
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0312.png[Faster than light]
+| *Faster than light*
+| Bake *1 novemdecillion* per second
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0412.png[Speed of thought]
+| *Speed of thought*
+| Bake *10 novemdecillion* per second
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0512.png[Faster than speed of thought]
+| *Faster than speed of thought*
+| Bake *100 novemdecillion* per second
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0612.png[Plaid]
+| *Plaid*
+| Bake *1 vigintillion* per second
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0712.png[Somehow faster than plaid]
+| *Somehow faster than plaid*
+| Bake *10 vigintillion* per second
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0812.png[Transcending the very concept of speed itself]
+| *Transcending the very concept of speed itself*
+| Bake *100 vigintillion* per second
+
+|===
+
+=== Click Achievements
+
+[cols="1,3,3", options="header"]
+|===
+| Icon
+| Achievement Name
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0908.png[Click of the Titans]
+| *Click of the Titans*
+| Generate *1 year of raw CPS* in a single cookie click
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1230.png[Buff Finger]
+| *Buff Finger*
+| Click the cookie *250,000 times* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1012.png[News ticker addict]
+| *News ticker addict*
+| Click on the news ticker *1,000 times* in one ascension
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0900.png[Clickbait & Switch]
+| *Clickbait & Switch*
+| Make *1 vigintillion* from clicking
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0901.png[Click to the Future]
+| *Click to the Future*
+| Make *1 duovigintillion* from clicking
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0902.png[Clickety Clique]
+| *Clickety Clique*
+| Make *1 quattuorvigintillion* from clicking
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0903.png[Clickonomicon]
+| *Clickonomicon*
+| Make *1 sexvigintillion* from clicking
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0904.png[Clicks and Stones]
+| *Clicks and Stones*
+| Make *1 octovigintillion* from clicking
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0905.png[Click It Till You Make It]
+| *Click It Till You Make It*
+| Make *1 trigintillion* from clicking
+
+|===
+
+=== Grandmapocalypse Achievements
+
+[cols="1,3,3", options="header"]
+|===
+| Icon
+| Achievement Name
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2116.png[Wrinkler annihilator]
+| *Wrinkler annihilator*
+| Burst *666 wrinklers* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2117.png[Wrinkler eradicator]
+| *Wrinkler eradicator*
+| Burst *2,666 wrinklers* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2118.png[Wrinkler extinction event]
+| *Wrinkler extinction event*
+| Burst *6,666 wrinklers* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2219.png[Wrinkler apocalypse]
+| *Wrinkler apocalypse*
+| Burst *16,666 wrinklers* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2218.png[Wrinkler armageddon]
+| *Wrinkler armageddon*
+| Burst *26,666 wrinklers* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2113.png[Rare specimen collector]
+| *Rare specimen collector*
+| Burst *2 shiny wrinklers* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2114.png[Endangered species hunter]
+| *Endangered species hunter*
+| Burst *5 shiny wrinklers* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2115.png[Extinction event architect]
+| *Extinction event architect*
+| Burst *10 shiny wrinklers* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2319.png[Golden wrinkler]
+| *Golden wrinkler*
+| Burst a wrinkler worth *6.66 years of CPS*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2318.png[Wrinkler Rush]
+| *Wrinkler Rush*
+| Pop a wrinkler within *15 minutes and 30 seconds* of ascending
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2119.png[Wrinkler Windfall]
+| *Wrinkler Windfall*
+| Sextuple (6x) your bank with a single wrinkler pop
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0209.png[Deep elder nap]
+| *Deep elder nap*
+| Quash the grandmatriarchs one way or another *666 times* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2018.png[Warm-Up Ritual]
+| *Warm-Up Ritual*
+| Click *66 wrath cookies* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2017.png[Deal of the Slightly Damned]
+| *Deal of the Slightly Damned*
+| Click *666 wrath cookies* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2016.png[Baker of the Beast]
+| *Baker of the Beast*
+| Click *6,666 wrath cookies* across all ascensions
+
+|===
+
+=== Golden Cookie Achievements
+
+[cols="1,3,3", options="header"]
+|===
+| Icon
+| Achievement Name
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0013.png[Find a penny, pick it up]
+| *Find a penny, pick it up*
+| Click *17,777 golden cookies* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0113.png[Four-leaf overkill]
+| *Four-leaf overkill*
+| Click *37,777 golden cookies* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0213.png[Rabbit's footnote]
+| *Rabbit's footnote*
+| Click *47,777 golden cookies* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0313.png[Knock on wood]
+| *Knock on wood*
+| Click *57,777 golden cookies* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0413.png[Jackpot jubilee]
+| *Jackpot jubilee*
+| Click *67,777 golden cookies* across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0513.png[Black cat's seventh paw]
+| *Black cat's seventh paw*
+| Click *77,777 golden cookies* across all ascensions
+
+|===
+
+- See also *Gilded Restraint* and *Second Life, First Click*
+
+=== Cookies Baked In Ascension Achievements
+
+[cols="1,3,3", options="header"]
+|===
+| Icon
+| Achievement Name
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0012.png[The Doughpocalypse]
+| *The Doughpocalypse*
+| Bake *10 trevigintillion cookies* in one ascension
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0112.png[The Flour Flood]
+| *The Flour Flood*
+| Bake *1 quattuorvigintillion cookies* in one ascension
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0212.png[The Ovenverse]
+| *The Ovenverse*
+| Bake *100 quattuorvigintillion cookies* in one ascension
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0312.png[The Crumb Crusade]
+| *The Crumb Crusade*
+| Bake *10 quinvigintillion cookies* in one ascension
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0412.png[The Final Batch]
+| *The Final Batch*
+| Bake *1 sexvigintillion cookies* in one ascension
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0512.png[The Ultimate Ascension]
+| *The Ultimate Ascension*
+| Bake *100 sexvigintillion cookies* in one ascension
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0612.png[The Transcendent Rise]
+| *The Transcendent Rise*
+| Bake *10 septenvigintillion cookies* in one ascension
+
+|===
+
+=== Forfeited Cookies Achievements
+
+[cols="1,3,3", options="header"]
+|===
+| Icon
+| Achievement Name
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0011.png[Dante's unwaking dream]
+| *Dante's unwaking dream*
+| Forfeit *1 novemdecillion cookies* total across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0111.png[The abyss gazes back]
+| *The abyss gazes back*
+| Forfeit *1 vigintillion cookies* total across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0211.png[Charon's final toll]
+| *Charon's final toll*
+| Forfeit *1 unvigintillion cookies* total across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0311.png[Cerberus's third head]
+| *Cerberus's third head*
+| Forfeit *1 duovigintillion cookies* total across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0411.png[Minos's eternal judgment]
+| *Minos's eternal judgment*
+| Forfeit *1 trevigintillion cookies* total across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0511.png[The river Styx flows backward]
+| *The river Styx flows backward*
+| Forfeit *1 quattuorvigintillion cookies* total across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0611.png[Ixion's wheel spins faster]
+| *Ixion's wheel spins faster*
+| Forfeit *1 quinvigintillion cookies* total across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0711.png[Sisyphus's boulder crumbles]
+| *Sisyphus's boulder crumbles*
+| Forfeit *1 sexvigintillion cookies* total across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0811.png[Tantalus's eternal thirst]
+| *Tantalus's eternal thirst*
+| Forfeit *1 septenvigintillion cookies* total across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0911.png[The ninth circle's center]
+| *The ninth circle's center*
+| Forfeit *1 octovigintillion cookies* total across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1011.png[Lucifer's frozen tears]
+| *Lucifer's frozen tears*
+| Forfeit *1 novemvigintillion cookies* total across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1111.png[Beyond the void's edge]
+| *Beyond the void's edge*
+| Forfeit *1 trigintillion cookies* total across all ascensions
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1211.png[The final descent's end]
+| *The final descent's end*
+| Forfeit *1 untrigintillion cookies* total across all ascensions
+
+|===
+
+=== Building Ownership Achievements
+
+[cols="1,3,3", options="header"]
+|===
+| Icon
+| Achievement Name
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1612.png[Septcentennial and a half]
+| *Septcentennial and a half*
+| Have at least *750 of everything*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1712.png[Octcentennial]
+| *Octcentennial*
+| Have at least *800 of everything*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1812.png[Octcentennial and a half]
+| *Octcentennial and a half*
+| Have at least *850 of everything*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1912.png[Nonacentennial]
+| *Nonacentennial*
+| Have at least *900 of everything*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2012.png[Nonacentennial and a half]
+| *Nonacentennial and a half*
+| Have at least *950 of everything*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2112.png[Millennial]
+| *Millennial*
+| Have at least *1,000 of everything*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2212.png[Building behemoth]
+| *Building behemoth*
+| Own *15,000 buildings*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2213.png[Construction colossus]
+| *Construction colossus*
+| Own *20,000 buildings*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2214.png[Architectural apex]
+| *Architectural apex*
+| Own *25,000 buildings*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2826.png[Asset Liquidator]
+| *Asset Liquidator*
+| Sell *25,000 buildings* in one ascension
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1509.png[Flip City]
+| *Flip City*
+| Sell *50,000 buildings* in one ascension
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3233.png[Ghost Town Tycoon]
+| *Ghost Town Tycoon*
+| Sell *100,000 buildings* in one ascension
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2627.png[Have your sugar and eat it too]
+| *Have your sugar and eat it too*
+| Have every building reach *level 10*
+
+|===
+
+- See also *The Final Countdown*, *Back to Basic Bakers*, *Modest Portfolio*, *Difficult Decisions*, and *Treading water*
+
+=== Reincarnation Achievements
+
+[cols="1,3,3", options="header"]
+|===
+| Icon
+| Achievement Name
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1716.png[Ascension master]
+| *Ascension master*
+| Ascend *250 times*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1715.png[Ascension legend]
+| *Ascension legend*
+| Ascend *500 times*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1714.png[Ascension deity]
+| *Ascension deity*
+| Ascend *999 times*
+
+|===
+
+
+== Building Achievements by Building
+
+=== Cursor
+
+[cols="1,3,4", options="header"]
+|===
+| Icon
+| Achievement
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0000.png[Carpal diem]
+| *Carpal diem*
+| Own *1,100 cursors*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0001.png[Hand over fist]
+| *Hand over fist*
+| Own *1,150 cursors*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0002.png[Finger guns]
+| *Finger guns*
+| Own *1,250 cursors*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0003.png[Thumbs up, buttercup]
+| *Thumbs up, buttercup*
+| Own *1,300 cursors*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0004.png[Pointer sisters]
+| *Pointer sisters*
+| Own *1,400 cursors*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0005.png[Knuckle sandwich]
+| *Knuckle sandwich*
+| Own *1,450 cursors*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0006.png[Phalanx formation]
+| *Phalanx formation*
+| Own *1,550 cursors*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0007.png[Manual override]
+| *Manual override*
+| Own *1,600 cursors*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0008.png[Clickbaiter-in-chief]
+| *Clickbaiter-in-chief*
+| Own *1,700 cursors*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0009.png[With flying digits]
+| *With flying digits*
+| Own *1,750 cursors*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0010.png[Palm before the storm]
+| *Palm before the storm*
+| Own *1,850 cursors*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0021.png[Click II: the sequel]
+| *Click II: the sequel*
+| Make *100 sexdecillion cookies* just from cursors
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0022.png[Click III: we couldn't get Adam so it stars Jerry Seinfeld for some reason]
+| *Click III: we couldn't get Adam so it stars Jerry Seinfeld for some reason*
+| Make *100 novemdecillion cookies* just from cursors
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0023.png[Click IV: 3% on rotten tomatoes]
+| *Click IV: 3% on rotten tomatoes*
+| Make *100 vigintillion cookies* just from cursors
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0019.png[Rowdy shadow puppets]
+| *Rowdy shadow puppets*
+| Reach *level 15* Cursors
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0020.png[Frantic finger guns]
+| *Frantic finger guns*
+| Reach *level 20* Cursors
+
+|===
+
+=== Grandma
+
+[cols="1,3,4", options="header"]
+|===
+| Icon
+| Achievement
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0100.png[All rise for Nana]
+| *All rise for Nana*
+| Own *750 grandmas*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0101.png[The crinkle collective]
+| *The crinkle collective*
+| Own *800 grandmas*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0102.png[Okay elder]
+| *Okay elder*
+| Own *850 grandmas*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0103.png[Wrinkle monarchy]
+| *Wrinkle monarchy*
+| Own *900 grandmas*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0104.png[The wrinkling hour]
+| *The wrinkling hour*
+| Own *950 grandmas*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0105.png[Matriarchal meltdown]
+| *Matriarchal meltdown*
+| Own *1,000 grandmas*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0106.png[Cookies before crones]
+| *Cookies before crones*
+| Own *1,050 grandmas*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0107.png[Dust to crust]
+| *Dust to crust*
+| Own *1,100 grandmas*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0108.png[Bingo bloodbath]
+| *Bingo bloodbath*
+| Own *1,150 grandmas*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0109.png[Supreme doughmother]
+| *Supreme doughmother*
+| Own *1,200 grandmas*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0110.png[The last custodian]
+| *The last custodian*
+| Own *1,250 grandmas*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0121.png[Scone with the wind]
+| *Scone with the wind*
+| Make *100 sexdecillion cookies* just from grandmas
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0122.png[The flour of youth]
+| *The flour of youth*
+| Make *100 novemdecillion cookies* just from grandmas
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0123.png[Bake-ageddon]
+| *Bake-ageddon*
+| Make *100 vigintillion cookies* just from grandmas
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0119.png[Loaf & behold]
+| *Loaf & behold*
+| Reach *level 15* Grandmas
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0120.png[Forbidden fruitcake]
+| *Forbidden fruitcake*
+| Reach *level 20* Grandmas
+
+|===
+
+=== Farm
+
+[cols="1,3,4", options="header"]
+|===
+| Icon
+| Achievement
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0200.png[Little house on the dairy]
+| *Little house on the dairy*
+| Own *750 farms*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0201.png[The plow thickens]
+| *The plow thickens*
+| Own *800 farms*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0202.png[Cabbage patch dynasty]
+| *Cabbage patch dynasty*
+| Own *850 farms*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0203.png[Grazing amazement]
+| *Grazing amazement*
+| Own *900 farms*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0204.png[Field of creams]
+| *Field of creams*
+| Own *950 farms*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0205.png[Barn to be wild]
+| *Barn to be wild*
+| Own *1,000 farms*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0206.png[Crops and robbers]
+| *Crops and robbers*
+| Own *1,050 farms*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0207.png[Shoveling it in]
+| *Shoveling it in*
+| Own *1,100 farms*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0208.png[Seed syndicate]
+| *Seed syndicate*
+| Own *1,150 farms*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0209.png[Harvest high table]
+| *Harvest high table*
+| Own *1,200 farms*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0210.png[Emperor of dirt]
+| *Emperor of dirt*
+| Own *1,250 farms*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0221.png[Rake in the greens]
+| *Rake in the greens*
+| Make *1 quindecillion cookies* just from farms
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0222.png[The great threshering]
+| *The great threshering*
+| Make *1 octodecillion cookies* just from farms
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0223.png[Bushels of burden]
+| *Bushels of burden*
+| Make *1 novemdecillion cookies* just from farms
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0219.png[Huge-er tracts of land]
+| *Huge-er tracts of land*
+| Reach *level 15* Farms
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0220.png[Hoedown showdown]
+| *Hoedown showdown*
+| Reach *level 20* Farms
+
+|===
+
+=== Mine
+
+[cols="1,3,4", options="header"]
+|===
+| Icon
+| Achievement
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0300.png[Shafted]
+| *Shafted*
+| Own *750 mines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0301.png[Shiny object syndrome]
+| *Shiny object syndrome*
+| Own *800 mines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0302.png[Ore what?]
+| *Ore what?*
+| Own *850 mines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0303.png[Rubble without a cause]
+| *Rubble without a cause*
+| Own *900 mines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0304.png[Tunnel visionaries]
+| *Tunnel visionaries*
+| Own *950 mines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0305.png[Stalag-might]
+| *Stalag-might*
+| Own *1,000 mines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0306.png[Pyrite and prejudice]
+| *Pyrite and prejudice*
+| Own *1,050 mines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0307.png[Bedrock 'n roll]
+| *Bedrock 'n roll*
+| Own *1,100 mines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0308.png[Mantle management]
+| *Mantle management*
+| Own *1,150 mines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0309.png[Hollow crown jewels]
+| *Hollow crown jewels*
+| Own *1,200 mines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0310.png[Emperor of ore]
+| *Emperor of ore*
+| Own *1,250 mines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0321.png[Ore d'oeuvres]
+| *Ore d'oeuvres*
+| Make *10 quindecillion cookies* just from mines
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0322.png[Seismic yield]
+| *Seismic yield*
+| Make *10 octodecillion cookies* just from mines
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0323.png[Billionaire's bedrock]
+| *Billionaire's bedrock*
+| Make *10 novemdecillion cookies* just from mines
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0319.png[Cave-in king]
+| *Cave-in king*
+| Reach *level 15* Mines
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0320.png[Digging destiny]
+| *Digging destiny*
+| Reach *level 20* Mines
+
+|===
+
+=== Factory
+
+[cols="1,3,4", options="header"]
+|===
+| Icon
+| Achievement
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0400.png[Assembly required]
+| *Assembly required*
+| Own *750 factories*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0401.png[Quality unassured]
+| *Quality unassured*
+| Own *800 factories*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0402.png[Error 404-manpower not found]
+| *Error 404-manpower not found*
+| Own *850 factories*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0403.png[Spare parts department]
+| *Spare parts department*
+| Own *900 factories*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0404.png[Conveyor belters]
+| *Conveyor belters*
+| Own *950 factories*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0405.png[Planned obsolescence]
+| *Planned obsolescence*
+| Own *1,000 factories*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0406.png[Punch-card prophets]
+| *Punch-card prophets*
+| Own *1,050 factories*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0407.png[Rust in peace]
+| *Rust in peace*
+| Own *1,100 factories*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0408.png[Algorithm and blues]
+| *Algorithm and blues*
+| Own *1,150 factories*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0409.png[Profit motive engine]
+| *Profit motive engine*
+| Own *1,200 factories*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0410.png[Lord of the assembly]
+| *Lord of the assembly*
+| Own *1,250 factories*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0421.png[Sweatshop symphony]
+| *Sweatshop symphony*
+| Make *100 quindecillion cookies* just from factories
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0422.png[Cookieconomics 101]
+| *Cookieconomics 101*
+| Make *100 octodecillion cookies* just from factories
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0423.png[Mass production messiah]
+| *Mass production messiah*
+| Make *100 novemdecillion cookies* just from factories
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0419.png[Boilerplate overlord]
+| *Boilerplate overlord*
+| Reach *level 15* Factories
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0420.png[Cookie standard time]
+| *Cookie standard time*
+| Reach *level 20* Factories
+
+|===
+
+=== Bank
+
+[cols="1,3,4", options="header"]
+|===
+| Icon
+| Achievement
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1300.png[Petty cash splash]
+| *Petty cash splash*
+| Own *750 banks*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1301.png[The Invisible Hand That Feeds]
+| *The Invisible Hand That Feeds*
+| Own *800 banks*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1302.png[Under-mattress banking]
+| *Under-mattress banking*
+| Own *850 banks*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1303.png[Interest-ing times]
+| *Interest-ing times*
+| Own *900 banks*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1304.png[Fee-fi-fo-fund]
+| *Fee-fi-fo-fund*
+| Own *950 banks*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1305.png[Liquidity theater]
+| *Liquidity theater*
+| Own *1,000 banks*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1306.png[Risk appetite: unlimited]
+| *Risk appetite: unlimited*
+| Own *1,050 banks*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1307.png[Quantitative cheesing]
+| *Quantitative cheesing*
+| Own *1,100 banks*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1308.png[Number go up economics]
+| *Number go up economics*
+| Own *1,150 banks*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1309.png[Sovereign cookie fund]
+| *Sovereign cookie fund*
+| Own *1,200 banks*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1310.png[Seigniorage supreme]
+| *Seigniorage supreme*
+| Own *1,250 banks*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1521.png[Compound interest, compounded]
+| *Compound interest, compounded*
+| Make *1 sexdecillion cookies* just from banks
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1522.png[Arbitrage avalanche]
+| *Arbitrage avalanche*
+| Make *1 novemdecillion cookies* just from banks
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1523.png[Ponzi à la mode]
+| *Ponzi à la mode*
+| Make *1 vigintillion cookies* just from banks
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1119.png[Credit conjurer]
+| *Credit conjurer*
+| Reach *level 15* Banks
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1120.png[Master of the Mint]
+| *Master of the Mint*
+| Reach *level 20* Banks
+
+|===
+
+=== Temple
+
+[cols="1,3,4", options="header"]
+|===
+| Icon
+| Achievement
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1400.png[Monk mode]
+| *Monk mode*
+| Own *750 temples*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1401.png[Ritual and error]
+| *Ritual and error*
+| Own *800 temples*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1402.png[Chant and deliver]
+| *Chant and deliver*
+| Own *850 temples*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1403.png[Incensed and consecrated]
+| *Incensed and consecrated*
+| Own *900 temples*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1404.png[Shrine of the times]
+| *Shrine of the times*
+| Own *950 temples*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1405.png[Hallowed be thy grain]
+| *Hallowed be thy grain*
+| Own *1,000 temples*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1406.png[Relic and roll]
+| *Relic and roll*
+| Own *1,050 temples*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1407.png[Pilgrimage of crumbs]
+| *Pilgrimage of crumbs*
+| Own *1,100 temples*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1408.png[The cookie pantheon]
+| *The cookie pantheon*
+| Own *1,150 temples*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1409.png[Tithes and cookies]
+| *Tithes and cookies*
+| Own *1,200 temples*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1410.png[Om-nom-nipotent]
+| *Om-nom-nipotent*
+| Own *1,250 temples*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1621.png[Temple treasury overflow]
+| *Temple treasury overflow*
+| Make *10 sexdecillion cookies* just from temples
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1622.png[Pantheon payout]
+| *Pantheon payout*
+| Make *10 novemdecillion cookies* just from temples
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1623.png[Sacred surplus]
+| *Sacred surplus*
+| Make *10 vigintillion cookies* just from temples
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1219.png[Acolyte ascendant]
+| *Acolyte ascendant*
+| Reach *level 15* Temples
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1220.png[Grand hierophant]
+| *Grand hierophant*
+| Reach *level 20* Temples
+
+|===
+
+=== Wizard Tower
+
+[cols="1,3,4", options="header"]
+|===
+| Icon
+| Achievement
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1500.png[Is this your cardamom?]
+| *Is this your cardamom?*
+| Own *750 wizard towers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1501.png[Rabbit optional, hat mandatory]
+| *Rabbit optional, hat mandatory*
+| Own *800 wizard towers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1502.png[Wand and done]
+| *Wand and done*
+| Own *850 wizard towers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1503.png[Critical spellcheck failed]
+| *Critical spellcheck failed*
+| Own *900 wizard towers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1504.png[Tome Raider]
+| *Tome Raider*
+| Own *950 wizard towers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1505.png[Prestidigitation station]
+| *Prestidigitation station*
+| Own *1,000 wizard towers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1506.png[Counterspell culture]
+| *Counterspell culture*
+| Own *1,050 wizard towers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1507.png[Glitter is a material component]
+| *Glitter is a material component*
+| Own *1,100 wizard towers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1508.png[Evocation nation]
+| *Evocation nation*
+| Own *1,150 wizard towers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1509.png[Sphere of influence]
+| *Sphere of influence*
+| Own *1,200 wizard towers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1510.png[The Last Archmage]
+| *The Last Archmage*
+| Own *1,250 wizard towers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1721.png[Rabbits per minute]
+| *Rabbits per minute*
+| Make *100 sexdecillion cookies* just from wizard towers
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1722.png[Hocus bonus]
+| *Hocus bonus*
+| Make *100 novemdecillion cookies* just from wizard towers
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1723.png[Magic dividends]
+| *Magic dividends*
+| Make *100 vigintillion cookies* just from wizard towers
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1319.png[Archmage of Meringue]
+| *Archmage of Meringue*
+| Reach *level 15* Wizard Towers
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1320.png[Chronomancer emeritus]
+| *Chronomancer emeritus*
+| Reach *level 20* Wizard Towers
+
+|===
+
+=== Shipment
+
+[cols="1,3,4", options="header"]
+|===
+| Icon
+| Achievement
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0500.png[Door-to-airlock]
+| *Door-to-airlock*
+| Own *750 shipments*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0501.png[Contents may shift in zero-G]
+| *Contents may shift in zero-G*
+| Own *800 shipments*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0502.png[Fragile: vacuum inside]
+| *Fragile: vacuum inside*
+| Own *850 shipments*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0503.png[Cosmic courier service]
+| *Cosmic courier service*
+| Own *900 shipments*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0504.png[Porch pirates of Andromeda]
+| *Porch pirates of Andromeda*
+| Own *950 shipments*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0505.png[Tracking number: ∞]
+| *Tracking number: ∞*
+| Own *1,000 shipments*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0506.png[Relativistic courier]
+| *Relativistic courier*
+| Own *1,050 shipments*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0507.png[Orbital rendezvous only]
+| *Orbital rendezvous only*
+| Own *1,100 shipments*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0508.png[Return to sender: event horizon]
+| *Return to sender: event horizon*
+| Own *1,150 shipments*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0509.png[Address: Unknown Quadrant]
+| *Address: Unknown Quadrant*
+| Own *1,200 shipments*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0510.png[Postmaster Galactic]
+| *Postmaster Galactic*
+| Own *1,250 shipments*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0521.png[Cargo cult classic]
+| *Cargo cult classic*
+| Make *1 septendecillion cookies* just from shipments
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0522.png[Universal basic shipping]
+| *Universal basic shipping*
+| Make *1 vigintillion cookies* just from shipments
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0523.png[Comet-to-consumer]
+| *Comet-to-consumer*
+| Make *1 unvigintillion cookies* just from shipments
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0519.png[Quartermaster of Orbits]
+| *Quartermaster of Orbits*
+| Reach *level 15* Shipments
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0520.png[Docking director]
+| *Docking director*
+| Reach *level 20* Shipments
+
+|===
+
+=== Alchemy Lab
+
+[cols="1,3,4", options="header"]
+|===
+| Icon
+| Achievement
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0600.png[Stir-crazy crucible]
+| *Stir-crazy crucible*
+| Own *750 alchemy labs*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0601.png[Flask dance]
+| *Flask dance*
+| Own *800 alchemy labs*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0602.png[Beaker than fiction]
+| *Beaker than fiction*
+| Own *850 alchemy labs*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0603.png[Alloy-oop]
+| *Alloy-oop*
+| Own *900 alchemy labs*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0604.png[Distill my beating heart]
+| *Distill my beating heart*
+| Own *950 alchemy labs*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0605.png[Lead Zeppelin]
+| *Lead Zeppelin*
+| Own *1,000 alchemy labs*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0606.png[Hg Wells]
+| *Hg Wells*
+| Own *1,050 alchemy labs*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0607.png[Fe-fi-fo-fum]
+| *Fe-fi-fo-fum*
+| Own *1,100 alchemy labs*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0608.png[Breaking bread with Walter White]
+| *Breaking bread with Walter White*
+| Own *1,150 alchemy labs*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0609.png[Prima materia manager]
+| *Prima materia manager*
+| Own *1,200 alchemy labs*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0610.png[The Philosopher's Scone]
+| *The Philosopher's Scone*
+| Own *1,250 alchemy labs*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0621.png[Lead into bread]
+| *Lead into bread*
+| Make *10 septendecillion cookies* just from alchemy labs
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0622.png[Philosopher's yield]
+| *Philosopher's yield*
+| Make *10 vigintillion cookies* just from alchemy labs
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0623.png[Auronomical returns]
+| *Auronomical returns*
+| Make *10 unvigintillion cookies* just from alchemy labs
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0619.png[Retort wrangler]
+| *Retort wrangler*
+| Reach *level 15* Alchemy Labs
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0620.png[Circle of Quintessence]
+| *Circle of Quintessence*
+| Reach *level 20* Alchemy Labs
+
+|===
+
+=== Portal
+
+[cols="1,3,4", options="header"]
+|===
+| Icon
+| Achievement
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0700.png[Open sesameseed]
+| *Open sesameseed*
+| Own *750 portals*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0701.png[Mind the rift]
+| *Mind the rift*
+| Own *800 portals*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0702.png[Doorway to s'moreway]
+| *Doorway to s'moreway*
+| Own *850 portals*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0703.png[Contents may phase in transit]
+| *Contents may phase in transit*
+| Own *900 portals*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0704.png[Wormhole warranty voided]
+| *Wormhole warranty voided*
+| Own *950 portals*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0705.png[Glitch in the Crumbatrix]
+| *Glitch in the Crumbatrix*
+| Own *1,000 portals*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0706.png[Second pantry to the right]
+| *Second pantry to the right*
+| Own *1,050 portals*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0707.png[Liminal sprinkles]
+| *Liminal sprinkles*
+| Own *1,100 portals*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0708.png[Please do not feed the void]
+| *Please do not feed the void*
+| Own *1,150 portals*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0709.png[Echoes from the other oven]
+| *Echoes from the other oven*
+| Own *1,200 portals*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0710.png[Out past the exit sign]
+| *Out past the exit sign*
+| Own *1,250 portals*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0721.png[Spacetime surcharge]
+| *Spacetime surcharge*
+| Make *100 septendecillion cookies* just from portals
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0722.png[Interdimensional yield farming]
+| *Interdimensional yield farming*
+| Make *100 vigintillion cookies* just from portals
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0723.png[Event-horizon markup]
+| *Event-horizon markup*
+| Make *100 unvigintillion cookies* just from portals
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0719.png[Non-Euclidean doorman]
+| *Non-Euclidean doorman*
+| Reach *level 15* Portals
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0720.png[Warden of Elsewhere]
+| *Warden of Elsewhere*
+| Reach *level 20* Portals
+
+|===
+
+=== Time Machine
+
+[cols="1,3,4", options="header"]
+|===
+| Icon
+| Achievement
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0800.png[Yeasterday]
+| *Yeasterday*
+| Own *750 time machines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0801.png[Tick-tock, bake o'clock]
+| *Tick-tock, bake o'clock*
+| Own *800 time machines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0802.png[Back to the batter]
+| *Back to the batter*
+| Own *850 time machines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0803.png[Déjà chewed]
+| *Déjà chewed*
+| Own *900 time machines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0804.png[Borrowed thyme]
+| *Borrowed thyme*
+| Own *950 time machines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0805.png[Second breakfast paradox]
+| *Second breakfast paradox*
+| Own *1,000 time machines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0806.png[Next week's news, fresh today]
+| *Next week's news, fresh today*
+| Own *1,050 time machines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0807.png[Live, die, bake, repeat]
+| *Live, die, bake, repeat*
+| Own *1,100 time machines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0808.png[Entropy-proof frosting]
+| *Entropy-proof frosting*
+| Own *1,150 time machines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0809.png[Past the last tick]
+| *Past the last tick*
+| Own *1,200 time machines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0810.png[Emperor of when]
+| *Emperor of when*
+| Own *1,250 time machines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0821.png[Future Profits, Past Tense]
+| *Future Profits, Past Tense*
+| Make *1 octodecillion cookies* just from time machines
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0822.png[Infinite Loop, Infinite Loot]
+| *Infinite Loop, Infinite Loot*
+| Make *1 unvigintillion cookies* just from time machines
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0823.png[Back Pay from the Big Bang]
+| *Back Pay from the Big Bang*
+| Make *1 duovigintillion cookies* just from time machines
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0819.png[Minute handler]
+| *Minute handler*
+| Reach *level 15* Time Machines
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0820.png[Chronarch supreme]
+| *Chronarch supreme*
+| Reach *level 20* Time Machines
+
+|===
+
+=== Antimatter Condenser
+
+[cols="1,3,4", options="header"]
+|===
+| Icon
+| Achievement
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1100.png[Up and atom!]
+| *Up and atom!*
+| Own *750 antimatter condensers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1101.png[Boson buddies]
+| *Boson buddies*
+| Own *800 antimatter condensers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1102.png[Schrödinger's snack]
+| *Schrödinger's snack*
+| Own *850 antimatter condensers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1103.png[Quantum foam party]
+| *Quantum foam party*
+| Own *900 antimatter condensers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1104.png[Twenty years away (always)]
+| *Twenty years away (always)*
+| Own *950 antimatter condensers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1105.png[Higgs and kisses]
+| *Higgs and kisses*
+| Own *1,000 antimatter condensers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1106.png[Zero-point frosting]
+| *Zero-point frosting*
+| Own *1,050 antimatter condensers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1107.png[Some like it dark (matter)]
+| *Some like it dark (matter)*
+| Own *1,100 antimatter condensers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1108.png[Vacuum energy bar]
+| *Vacuum energy bar*
+| Own *1,150 antimatter condensers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1109.png[Singularity of flavor]
+| *Singularity of flavor*
+| Own *1,200 antimatter condensers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1110.png[Emperor of mass]
+| *Emperor of mass*
+| Own *1,250 antimatter condensers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1321.png[Pair production payout]
+| *Pair production payout*
+| Make *10 octodecillion cookies* just from antimatter condensers
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1322.png[Cross-section surplus]
+| *Cross-section surplus*
+| Make *10 unvigintillion cookies* just from antimatter condensers
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1323.png[Powers of crumbs]
+| *Powers of crumbs*
+| Make *10 duovigintillion cookies* just from antimatter condensers
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0919.png[Quark wrangler]
+| *Quark wrangler*
+| Reach *level 15* Antimatter Condensers
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0920.png[Symmetry breaker]
+| *Symmetry breaker*
+| Reach *level 20* Antimatter Condensers
+
+|===
+
+=== Prism
+
+[cols="1,3,4", options="header"]
+|===
+| Icon
+| Achievement
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1200.png[Light reading]
+| *Light reading*
+| Own *750 prisms*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1201.png[Refraction action]
+| *Refraction action*
+| Own *800 prisms*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1202.png[Snacktrum of light]
+| *Snacktrum of light*
+| Own *850 prisms*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1203.png[My cones and rods]
+| *My cones and rods*
+| Own *900 prisms*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1204.png[Prism break]
+| *Prism break*
+| Own *950 prisms*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1205.png[Prism prelate]
+| *Prism prelate*
+| Own *1,000 prisms*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1206.png[Glare force one]
+| *Glare force one*
+| Own *1,050 prisms*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1207.png[Hues Your Own Adventure]
+| *Hues Your Own Adventure*
+| Own *1,100 prisms*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1208.png[Devour the spectrum]
+| *Devour the spectrum*
+| Own *1,150 prisms*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1209.png[Crown of rainbows]
+| *Crown of rainbows*
+| Own *1,200 prisms*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1210.png[Radiant consummation]
+| *Radiant consummation*
+| Own *1,250 prisms*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1421.png[Photons pay dividends]
+| *Photons pay dividends*
+| Make *100 octodecillion cookies* just from prisms
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1422.png[Spectral surplus]
+| *Spectral surplus*
+| Make *100 unvigintillion cookies* just from prisms
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1423.png[Dawn of plenty]
+| *Dawn of plenty*
+| Make *100 duovigintillion cookies* just from prisms
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1019.png[Master of refraction]
+| *Master of refraction*
+| Reach *level 15* Prisms
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1020.png[Keeper of the seven hues]
+| *Keeper of the seven hues*
+| Reach *level 20* Prisms
+
+|===
+
+=== Chancemaker
+
+[cols="1,3,4", options="header"]
+|===
+| Icon
+| Achievement
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1700.png[Beginner's lucked-in]
+| *Beginner's lucked-in*
+| Own *750 chancemakers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1701.png[Risk it for the biscuit]
+| *Risk it for the biscuit*
+| Own *800 chancemakers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1702.png[Roll, baby, roll]
+| *Roll, baby, roll*
+| Own *850 chancemakers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1703.png[Luck be a ladyfinger]
+| *Luck be a ladyfinger*
+| Own *900 chancemakers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1704.png[RNG on the range]
+| *RNG on the range*
+| Own *950 chancemakers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1705.png[Monte Carlo kitchen]
+| *Monte Carlo kitchen*
+| Own *1,000 chancemakers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1706.png[Gambler's fallacy, baker's edition]
+| *Gambler's fallacy, baker's edition*
+| Own *1,050 chancemakers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1707.png[Schrödinger's jackpot]
+| *Schrödinger's jackpot*
+| Own *1,100 chancemakers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1708.png[RNGesus take the wheel]
+| *RNGesus take the wheel*
+| Own *1,150 chancemakers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1709.png[Hand of Fate: Full House]
+| *Hand of Fate: Full House*
+| Own *1,200 chancemakers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1710.png[RNG seed of fortune]
+| *RNG seed of fortune*
+| Own *1,250 chancemakers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1821.png[Against all odds & ends]
+| *Against all odds & ends*
+| Make *1 novemdecillion cookies* just from chancemakers
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1822.png[Monte Carlo windfall]
+| *Monte Carlo windfall*
+| Make *1 duovigintillion cookies* just from chancemakers
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1823.png[Fate-backed securities]
+| *Fate-backed securities*
+| Make *1 trevigintillion cookies* just from chancemakers
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1419.png[Seedkeeper of Fortune]
+| *Seedkeeper of Fortune*
+| Reach *level 15* Chancemakers
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1420.png[Master of Maybe]
+| *Master of Maybe*
+| Reach *level 20* Chancemakers
+
+|===
+
+=== Fractal Engine
+
+[cols="1,3,4", options="header"]
+|===
+| Icon
+| Achievement
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1800.png[Copy-paste-ry]
+| *Copy-paste-ry*
+| Own *750 fractal engines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1801.png[Again, but smaller]
+| *Again, but smaller*
+| Own *800 fractal engines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1802.png[Edge-case frosting]
+| *Edge-case frosting*
+| Own *850 fractal engines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1803.png[Mandelbread set]
+| *Mandelbread set*
+| Own *900 fractal engines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1804.png[Strange attractor, stranger baker]
+| *Strange attractor, stranger baker*
+| Own *950 fractal engines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1805.png[Recursive taste test]
+| *Recursive taste test*
+| Own *1,000 fractal engines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1806.png[Zoom & enhance & enhance]
+| *Zoom & enhance & enhance*
+| Own *1,050 fractal engines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1807.png[The limit does not exist]
+| *The limit does not exist*
+| Own *1,100 fractal engines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1808.png[Halting? Never heard of it]
+| *Halting? Never heard of it*
+| Own *1,150 fractal engines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1809.png[The set contains you]
+| *The set contains you*
+| Own *1,200 fractal engines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1810.png[Emperor of self-similarity]
+| *Emperor of self-similarity*
+| Own *1,250 fractal engines*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1921.png[Infinite series surplus]
+| *Infinite series surplus*
+| Make *10 novemdecillion cookies* just from fractal engines
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1922.png[Geometric mean feast]
+| *Geometric mean feast*
+| Make *10 duovigintillion cookies* just from fractal engines
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1923.png[Fractal jackpot]
+| *Fractal jackpot*
+| Make *10 trevigintillion cookies* just from fractal engines
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1519.png[Archfractal]
+| *Archfractal*
+| Reach *level 15* Fractal Engines
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1520.png[Lord of Infinite Detail]
+| *Lord of Infinite Detail*
+| Reach *level 20* Fractal Engines
+
+|===
+
+=== Javascript Console
+
+[cols="1,3,4", options="header"]
+|===
+| Icon
+| Achievement
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1900.png[F12, open sesame]
+| *F12, open sesame*
+| Own *750 javascript consoles*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1901.png[console.log('crumbs')]
+| *console.log('crumbs')*
+| Own *800 javascript consoles*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1902.png[Semicolons optional, sprinkles mandatory]
+| *Semicolons optional, sprinkles mandatory*
+| Own *850 javascript consoles*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1903.png[Undefined is not a function (nor a cookie)]
+| *Undefined is not a function (nor a cookie)*
+| Own *900 javascript consoles*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1904.png[await fresh_from_oven()]
+| *await fresh_from_oven()*
+| Own *950 javascript consoles*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1905.png[Event loop-de-loop]
+| *Event loop-de-loop*
+| Own *1,000 javascript consoles*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1906.png[Regexorcism]
+| *Regexorcism*
+| Own *1,050 javascript consoles*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1907.png[Infinite scroll of dough]
+| *Infinite scroll of dough*
+| Own *1,100 javascript consoles*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1908.png[Unhandled promise confection]
+| *Unhandled promise confection*
+| Own *1,150 javascript consoles*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1909.png[Single-threaded, single-minded]
+| *Single-threaded, single-minded*
+| Own *1,200 javascript consoles*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1910.png[Emperor of Runtime]
+| *Emperor of Runtime*
+| Own *1,250 javascript consoles*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2021.png[Cookies per second()++]
+| *Cookies per second()++*
+| Make *100 novemdecillion cookies* just from javascript consoles
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2022.png[Promise.all(paydays)]
+| *Promise.all(paydays)*
+| Make *100 duovigintillion cookies* just from javascript consoles
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2023.png[Async and ye shall receive]
+| *Async and ye shall receive*
+| Make *100 trevigintillion cookies* just from javascript consoles
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1619.png[Stack tracer]
+| *Stack tracer*
+| Reach *level 15* Javascript Consoles
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1620.png[Event-loop overlord]
+| *Event-loop overlord*
+| Reach *level 20* Javascript Consoles
+
+|===
+
+=== Idleverse
+
+[cols="1,3,4", options="header"]
+|===
+| Icon
+| Achievement
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2000.png[Pick-a-verse, any verse]
+| *Pick-a-verse, any verse*
+| Own *750 idleverses*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2001.png[Open in new universe]
+| *Open in new universe*
+| Own *800 idleverses*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2002.png[Meanwhile, in a parallel tab]
+| *Meanwhile, in a parallel tab*
+| Own *850 idleverses*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2003.png[Idle hands, infinite plans]
+| *Idle hands, infinite plans*
+| Own *900 idleverses*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2004.png[Press any world to continue]
+| *Press any world to continue*
+| Own *950 idleverses*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2005.png[NPC in someone else's save]
+| *NPC in someone else's save*
+| Own *1,000 idleverses*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2006.png[Cookie of Theseus]
+| *Cookie of Theseus*
+| Own *1,050 idleverses*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2007.png[Crossover episode]
+| *Crossover episode*
+| Own *1,100 idleverses*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2008.png[Cosmic load balancer]
+| *Cosmic load balancer*
+| Own *1,150 idleverses*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2009.png[Prime instance]
+| *Prime instance*
+| Own *1,200 idleverses*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2010.png[The bakery at the end of everything]
+| *The bakery at the end of everything*
+| Own *1,250 idleverses*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2121.png[Crossover dividends]
+| *Crossover dividends*
+| Make *1 vigintillion cookies* just from idleverses
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2122.png[Many-Worlds ROI]
+| *Many-Worlds ROI*
+| Make *1 trevigintillion cookies* just from idleverses
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2123.png[Continuity bonus]
+| *Continuity bonus*
+| Make *1 quattuorvigintillion cookies* just from idleverses
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1719.png[Canon custodian]
+| *Canon custodian*
+| Reach *level 15* Idleverses
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1720.png[Keeper of the Uncountable]
+| *Keeper of the Uncountable*
+| Reach *level 20* Idleverses
+
+|===
+
+=== Cortex Baker
+
+[cols="1,3,4", options="header"]
+|===
+| Icon
+| Achievement
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2100.png[Gray matter batter]
+| *Gray matter batter*
+| Own *750 cortex bakers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2101.png[Outside the cookie box]
+| *Outside the cookie box*
+| Own *800 cortex bakers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2102.png[Prefrontal glaze]
+| *Prefrontal glaze*
+| Own *850 cortex bakers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2103.png[Snap, crackle, synapse]
+| *Snap, crackle, synapse*
+| Own *900 cortex bakers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2104.png[Temporal batch processing]
+| *Temporal batch processing*
+| Own *950 cortex bakers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2105.png[Cogito, ergo crumb]
+| *Cogito, ergo crumb*
+| Own *1,000 cortex bakers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2106.png[Galaxy brain, local oven]
+| *Galaxy brain, local oven*
+| Own *1,050 cortex bakers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2107.png[The bicameral ovens]
+| *The bicameral ovens*
+| Own *1,100 cortex bakers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2108.png[Theory of crumb]
+| *Theory of crumb*
+| Own *1,150 cortex bakers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2109.png[Lobe service]
+| *Lobe service*
+| Own *1,200 cortex bakers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2110.png[Mind the monarch]
+| *Mind the monarch*
+| Own *1,250 cortex bakers*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2221.png[Brainstorm dividend]
+| *Brainstorm dividend*
+| Make *10 vigintillion cookies* just from cortex bakers
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2222.png[Thought economy boom]
+| *Thought economy boom*
+| Make *10 trevigintillion cookies* just from cortex bakers
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2223.png[Neural net worth]
+| *Neural net worth*
+| Make *10 quattuorvigintillion cookies* just from cortex bakers
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1819.png[Chief Thinker Officer]
+| *Chief Thinker Officer*
+| Reach *level 15* Cortex Bakers
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1820.png[Mind over batter]
+| *Mind over batter*
+| Reach *level 20* Cortex Bakers
+
+|===
+
+=== You
+
+[cols="1,3,4", options="header"]
+|===
+| Icon
+| Achievement
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2200.png[Me, myself, and Icing]
+| *Me, myself, and Icing*
+| Own *750 You*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2201.png[Copy of a copy]
+| *Copy of a copy*
+| Own *800 You*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2202.png[Echo chamber]
+| *Echo chamber*
+| Own *850 You*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2203.png[Self checkout]
+| *Self checkout*
+| Own *900 You*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2204.png[You v2.0]
+| *You v2.0*
+| Own *950 You*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2205.png[You v2.0.1 emergency hot fix]
+| *You v2.0.1 emergency hot fix*
+| Own *1,000 You*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2206.png[Me, Inc.]
+| *Me, Inc.*
+| Own *1,050 You*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2207.png[Council of Me]
+| *Council of Me*
+| Own *1,100 You*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2208.png[I, Legion]
+| *I, Legion*
+| Own *1,150 You*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2209.png[The one true you]
+| *The one true you*
+| Own *1,200 You*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2210.png[Sovereign of the self]
+| *Sovereign of the self*
+| Own *1,250 You*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2321.png[Personal growth]
+| *Personal growth*
+| Make *100 vigintillion cookies* just from You
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2322.png[Economies of selves]
+| *Economies of selves*
+| Make *100 trevigintillion cookies* just from You
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2323.png[Self-sustaining singularity]
+| *Self-sustaining singularity*
+| Make *100 quattuorvigintillion cookies* just from You
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1919.png[Identity custodian]
+| *Identity custodian*
+| Reach *level 15* Yous
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1920.png[First Person Plural]
+| *First Person Plural*
+| Reach *level 20* Yous
+
+|===
