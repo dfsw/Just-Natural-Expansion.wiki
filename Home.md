@@ -29,7 +29,7 @@ You can find [>>installation directions here.<<](https://github.com/dfsw/Just-Na
     * [Heavenly Upgrades](https://github.com/dfsw/Just-Natural-Expansion/wiki/Kitten-Upgrades)
 * Puzzle Packs
     * [Mysteries of the Cookie Age](https://github.com/dfsw/Just-Natural-Expansion/wiki/Mysteries-of-the-Cookie-Age)
-* Minigames
+* [Minigames](https://github.com/dfsw/Just-Natural-Expansion/wiki/Minigames)
     * [Javascript Console: Terminal](https://github.com/dfsw/Just-Natural-Expansion/wiki/Javascript-Console-Minigame-Terminal)
     * [Fractal Engine: Downline](https://github.com/dfsw/Just-Natural-Expansion/wiki/Fractal-Engine-Minigame-Downline)
 * [Official Discord Server](https://github.com/dfsw/Just-Natural-Expansion/wiki/Discord-Channel)
