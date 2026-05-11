@@ -1,0 +1,30 @@
+== Fractal Engine Minigame: Downline
+
+[.text-center]
+image:https://img.youtube.com/vi/_jxUNqp3s3E/0.jpg[Downline Minigame Demo,width=560,link=https://www.youtube.com/watch?v=_jxUNqp3s3E]
+
+[.text-center]
+_A brief video demo of Downline Minigame. Click to view on YouTube._
+
+Reaching Level 1 Fractal Engines unlocks the Downline minigame, a cutting-edge idle clicker startup simulator poorly disguised as a very bad idea. Here, you are the Cookie Clicker CEO, armed with a stack of highly questionable growth strategies and a dream of total market domination. Build your audience from uncommitted dabblers all the way up to ride-or-die hardcore fanatics, all while juggling Hype, Commitment, Word of Mouth, and Global Reputation. Push too soft and nobody cares, not even your own mother. Push too hard and your game implodes in very public ways. That’s just business, cutthroat, unforgiving, filled with grandmas, and in a state constant balancing prone to collapse at even the slightest distraction.
+
+Fill your business plan with promotions, stunts, feature improvements, back alley deals, damage control, and executive decisions that would get any normal company shuttered and land you infront of a jury of your peers. If you can keep the numbers up for long enough, you’ll unlock the ultimate founder fantasy, releasing your own Fractal minigame and turning your success into a self-replicating chain of cookie-fueled entrepreneurship. It’s recursive, it’s irresponsible, and it’s beautiful.
+
+=== Downline Minigame Achievements
+
+[cols="^1,2,6", options="header"]
+|===
+|Icon |Achievement |Requirement
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1809.png[Popularity factor,width=48,height=48]
+|*Popularity factor*
+|Have *Hype*, *Commitment*, *Reputation*, and *Word of Mouth* over 950 at once in the Downline minigame.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1810.png[Big tent factor,width=48,height=48]
+|*Big tent factor*
+|Have *25,000 players* at one time in the Downline minigame.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1808.png[Factorial factor,width=48,height=48]
+|*Factorial factor*
+|Release the *Fractal Engine minigame* 5 times in the Downline minigame in one ascension.
+|===
