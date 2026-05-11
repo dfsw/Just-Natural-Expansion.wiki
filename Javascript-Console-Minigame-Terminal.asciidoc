@@ -83,11 +83,11 @@ sweet_Runtime_Swizzler();
 |===
 |Icon |Achievement |Requirement
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1909.png[10x Full-Stack Rockstar Ninja Wizard Engineer,width=48,height=48]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1909.png[10x Full-Stack Rockstar Ninja Wizard Engineer]
 |*10x Full-Stack Rockstar Ninja Wizard Engineer*
 |Execute *100 Programs* in the Terminal minigame.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1910.png[Agile Hacker Samurai Jedi-Craftsman Engineer,width=48,height=48]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1910.png[Agile Hacker Samurai Jedi-Craftsman Engineer]
 |*Agile Hacker Samurai Jedi-Craftsman Engineer*
 |Execute *500 Programs* in the Terminal minigame.
 
