@@ -1,0 +1,46 @@
+== Building Count Reward Biscuits
+[cols="1,3,3,2,3", options="header"]
+|===
+| Icon
+| Upgrade Name
+| Unlock Condition
+| Base Price
+| Description
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main//assets/generated-icons/SheetVanilla2708.png[Improved Milk chocolate butter biscuit]
+| *Improved Milk chocolate butter biscuit*
+| Requires at least 750 of every building type
+| *1 duovigintillion cookies*
+| 10% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main//assets/generated-icons/SheetVanilla2709.png[Improved Dark chocolate butter biscuit]
+| *Improved Dark chocolate butter biscuit*
+| Requires at least 800 of every building type
+| *1 trevigintillion cookies*
+| 10% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main//assets/generated-icons/SheetVanilla2809.png[Improved White chocolate butter biscuit]
+| *Improved White chocolate butter biscuit*
+| Requires at least 850 of every building type
+| *1 quattuorvigintillion cookies*
+| 10% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main//assets/generated-icons/SheetVanilla2808.png[Improved Ruby chocolate butter biscuit]
+| *Improved Ruby chocolate butter biscuit*
+| Requires at least 900 of every building type
+| *1 quinvigintillion cookies*
+| 10% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main//assets/generated-icons/SheetVanilla2610.png[Improved Lavender chocolate butter biscuit]
+| *Improved Lavender chocolate butter biscuit*
+| Requires at least 950 of every building type
+| *1 sexvigintillion cookies*
+| 10% cookie production increase
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main//assets/generated-icons/SheetVanilla2426.png[Improved Synthetic chocolate green honey butter biscuit]
+| *Improved Synthetic chocolate green honey butter biscuit*
+| Requires at least 1,000 of every building type
+| *1 septenvigintillion cookies*
+| 10% cookie production increase
+
+|===
