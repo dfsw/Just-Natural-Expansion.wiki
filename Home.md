@@ -2,10 +2,24 @@ Welcome to the Just Natural Expansion wiki!
 
 Here you will find all the compiled information available on Just Natural Expansion (JNE)
 
-* [Achievements](https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements)
+* Achievements
+    * [Challenge Achievements](https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements#challenge-achievements)
+    * [Vanilla Minigame Achievements](https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements#minigame-achievements)
+    * [Seasonal Achievements](https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements#seasonal-achievements)
+    * [Completionist Achievments](https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements#completionist-achievements)
+    * [Combo Achievements](https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements#combo-achievements)
+    * [CpS Achievements](https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements#cps-achievements)
+    * [Click Achievements](https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements#click-achievements)
+    * [Grandmapocalypse Achievements](https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements#grandmapocalypse-achievements)
+    * [Golden Cookie Achievements](https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements#golden-cookie-achievements)
+    * [Grandmapocalypse Achievements](https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements#cookies-baked-in-ascension-achievements)
+    * [Building Ownership Achievements](https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements#building-ownership-achievements)
+    * [Reincarnation Achievements](https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements#reincarnation-achievements)
+    * [Building Achievements](https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements#building-achievements-by-building)
+
 * Upgrades
     * [Building Upgrades](https://github.com/dfsw/Just-Natural-Expansion/wiki/Building-Upgrades)
-    * [Build Biscuits](https://github.com/dfsw/Just-Natural-Expansion/wiki/Building-Count-Reward-Biscuits)
+    * [Building Biscuits](https://github.com/dfsw/Just-Natural-Expansion/wiki/Building-Count-Reward-Biscuits)
     * [Cookie Upgrades](https://github.com/dfsw/Just-Natural-Expansion/wiki/Cookies-Upgrades-(Non%E2%80%90Heavenly-Upgrade-Version))
     * [Uncategorized Upgrades](https://github.com/dfsw/Just-Natural-Expansion/wiki/Generic-Upgrades)
     * [Kitten Upgrades](https://github.com/dfsw/Just-Natural-Expansion/wiki/Kitten-Upgrades)
