@@ -1,0 +1,24 @@
+Cookie Clicker has 20 vanilla buildings, the Cookie Clicker developer Orteil has indicated that he has plans to deploy mini games for all buildings. So far he has released Garden for Farms, Stock Market for Bank, Grimoire for Wizard Towers, and Pantheon for Temples. He has also released beta and sneak peaks version of Dungeons for Portals. 
+
+Just Natural Expansion Seeks to complete the 20 mini games for Cookie Clicker until the original vanilla game catches up. 
+
+1. Cursors - JNE Planned
+2. Grandmas - JNE Planned
+3. [Farms - Vanilla Garden Minigame](https://cookieclicker.wiki.gg/wiki/Minigames#Garden)
+4. Mines - JNE Planned
+5. Factories - JNE Planned
+6. [Banks - Vanilla Stock Market Minigame](https://cookieclicker.wiki.gg/wiki/Minigames#Stock_Market)
+7. [Temples - Vanilla Pantheon Minigame](https://cookieclicker.wiki.gg/wiki/Minigames#Pantheon)
+8. [Wizard Towers - Vanilla Grimoire Minigame](https://cookieclicker.wiki.gg/wiki/Minigames#Grimoire)
+9. Shipments - JNE Planned
+10. Alchemy Labs - JNE Potions Class Minigame (In Development) 
+11. [Portals - Vanilla Dungeons Minigame (In Development)](https://cookieclicker.wiki.gg/wiki/Dungeons)
+12. Time Machines
+13. Antimatter Condensers
+14. Prisms - JNE Planned 
+15. Chancemakers - JNE Planned
+16. [Fractal Engines - JNE Downline Minigame](https://github.com/dfsw/Just-Natural-Expansion/wiki/Fractal-Engine-Minigame-Downline)
+17. [Javascript Terminals - JNE Terminal Minigame](https://github.com/dfsw/Just-Natural-Expansion/wiki/Javascript-Console-Minigame-Terminal)
+18. Idleverses - JNE Planned
+19. Cortext Bakers
+20. Yous - JNE Clone Escape Minigame (In Development)
