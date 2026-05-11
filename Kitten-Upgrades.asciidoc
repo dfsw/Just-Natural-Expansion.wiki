@@ -1,0 +1,82 @@
+== Kitten Upgrades
+
+[NOTE]
+====
+Expansion Kittens are the knock-off brand: cute, cuddly, and noticeably worse at their job. Don’t expect them to pull their weight like original vanilla flavored kittens, but they sure as heck do try hard.
+====
+
+[cols="1,3,3,2,3", options="header"]
+|===
+| Icon
+| Upgrade Name
+| Unlock Condition
+| Base Price
+| Description
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1600.png[Kitten unpaid interns]
+| *Kitten unpaid interns*
+| Requires 500 achievements
+| *900 sexdecillion cookies*
+| Provides small production bonus
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1601.png[Kitten overpaid "temporary" contractors]
+| *Kitten overpaid "temporary" contractors*
+| Requires 550 achievements
+| *900 septendecillion cookies*
+| Provides small production bonus
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1602.png[Kitten remote workers]
+| *Kitten remote workers*
+| Requires 600 achievements
+| *900 octodecillion cookies*
+| Provides small production bonus
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1603.png[Kitten scrum masters]
+| *Kitten scrum masters*
+| Requires 650 achievements
+| *900 novemdecillion cookies*
+| Provides small production bonus
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1604.png[Kitten UX designers]
+| *Kitten UX designers*
+| Requires 700 achievements
+| *900 vigintillion cookies*
+| Provides small production bonus
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1008.png[Kitten janitors]
+| *Kitten janitors*
+| Requires 750 achievements
+| *900 unvigintillion cookies*
+| Provides small production bonus
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1009.png[Kitten coffee fetchers]
+| *Kitten coffee fetchers*
+| Requires 800 achievements
+| *900 duovigintillion cookies*
+| Provides small production bonus
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1010.png[Kitten personal assistants]
+| *Kitten personal assistants*
+| Requires 850 achievements
+| *900 trevigintillion cookies*
+| Provides small production bonus
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1608.png[Kitten vice presidents]
+| *Kitten vice presidents*
+| Requires 900 achievements
+| *900 quattuorvigintillion cookies*
+| Provides small production bonus
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1609.png[Kitten board members]
+| *Kitten board members*
+| Requires 950 achievements
+| *900 quinvigintillion cookies*
+| Provides small production bonus
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1610.png[Kitten founders]
+| *Kitten founders*
+| Requires 1,000 achievements
+| *900 sexvigintillion cookies*
+| Provides small production bonus
+
+|===
