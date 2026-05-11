@@ -2,6 +2,8 @@ Cookie Clicker has 20 vanilla buildings, the Cookie Clicker developer Orteil has
 
 Just Natural Expansion Seeks to complete the 20 mini games for Cookie Clicker until the original vanilla game catches up. 
 
+## Minigames 
+
 1. Cursors - JNE Planned
 2. Grandmas - JNE Planned
 3. [Farms - Vanilla Garden Minigame](https://cookieclicker.wiki.gg/wiki/Minigames#Garden)
@@ -22,3 +24,9 @@ Just Natural Expansion Seeks to complete the 20 mini games for Cookie Clicker un
 18. Idleverses - JNE Planned
 19. Cortext Bakers
 20. Yous - JNE Clone Escape Minigame (In Development)
+
+## Status  
+* Links to the minigame indicates they have been released. 
+* JNE Planned indicates that a minigame has been sketched out in concept and basic gameplay but full development has not started, although proof of concept work may have begun in some form. 
+* JNE in development indicates that the game is past a proof of concept stage and is being actively worked on for release. 
+* No notation means that no solid concept has been flushed out yet. 
