@@ -1,0 +1,1398 @@
+=== Building Upgrades
+_Note: These upgrades provide cumulative 5% cost reductions for their respective buildings. Each upgrade applies a 5% discount to the remaining cost, so owning all 6 upgrades for a building provides approximately a 26.5% total discount._
+
+===== Grandma
+[cols="^1,3,4,3,6", options="header"]
+|===
+|Icon |Upgrade Name |Unlock Condition |Base Price |Description
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0100.png[Increased Social Security Checks]
+|*Increased Social Security Checks*
+|Requires 750 grandmas
+|*5 quattuordecillion cookies*
+|Grandmas cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0101.png[Advanced knitting techniques]
+|*Advanced knitting techniques*
+|Requires 800 grandmas
+|*500 quattuordecillion cookies*
+|Grandmas are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0102.png[Off-Brand Eyeglasses]
+|*Off-Brand Eyeglasses*
+|Requires 850 grandmas
+|*50 quindecillion cookies*
+|Grandmas cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0103.png[Bingo night optimization]
+|*Bingo night optimization*
+|Requires 900 grandmas
+|*5 sexdecillion cookies*
+|Grandmas are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0104.png[Plastic Walkers]
+|*Plastic Walkers*
+|Requires 950 grandmas
+|*500 sexdecillion cookies*
+|Grandmas cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0105.png[Tea time efficiency]
+|*Tea time efficiency*
+|Requires 1000 grandmas
+|*50 septendecillion cookies*
+|Grandmas are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0106.png[Bulk Discount Hearing Aids]
+|*Bulk Discount Hearing Aids*
+|Requires 1050 grandmas
+|*5 octodecillion cookies*
+|Grandmas cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0107.png[Gossip-powered baking]
+|*Gossip-powered baking*
+|Requires 1100 grandmas
+|*500 octodecillion cookies*
+|Grandmas are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0108.png[Generic Arthritis Medication]
+|*Generic Arthritis Medication*
+|Requires 1150 grandmas
+|*50 novemdecillion cookies*
+|Grandmas cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0109.png[Senior discount mastery]
+|*Senior discount mastery*
+|Requires 1200 grandmas
+|*5 vigintillion cookies*
+|Grandmas are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0110.png[Wholesale Denture Adhesive]
+|*Wholesale Denture Adhesive*
+|Requires 1250 grandmas
+|*500 vigintillion cookies*
+|Grandmas cost *5%* less
+|===
+
+===== Farm
+[cols="^1,3,4,3,6", options="header"]
+|===
+|Icon |Upgrade Name |Unlock Condition |Base Price |Description
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0200.png[Biodiesel fueled tractors]
+|*Biodiesel fueled tractors*
+|Requires 750 farms
+|*50 quattuordecillion cookies*
+|Farms cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0201.png[Hydroponic cookie cultivation]
+|*Hydroponic cookie cultivation*
+|Requires 800 farms
+|*5 quindecillion cookies*
+|Farms are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0202.png[Free manure from clone factories]
+|*Free manure from clone factories*
+|Requires 850 farms
+|*500 quindecillion cookies*
+|Farms cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0203.png[Vertical farming revolution]
+|*Vertical farming revolution*
+|Requires 900 farms
+|*50 sexdecillion cookies*
+|Farms are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0204.png[Solar-powered irrigation systems]
+|*Solar-powered irrigation systems*
+|Requires 950 farms
+|*5 septendecillion cookies*
+|Farms cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0205.png[Quantum crop rotation]
+|*Quantum crop rotation*
+|Requires 1000 farms
+|*500 septendecillion cookies*
+|Farms are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0206.png[Bulk seed purchases]
+|*Bulk seed purchases*
+|Requires 1050 farms
+|*50 octodecillion cookies*
+|Farms cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0207.png[Sentient soil enhancement]
+|*Sentient soil enhancement*
+|Requires 1100 farms
+|*5 novemdecillion cookies*
+|Farms are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0208.png[Robot farm hands]
+|*Robot farm hands*
+|Requires 1150 farms
+|*500 novemdecillion cookies*
+|Farms cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0209.png[Temporal harvest acceleration]
+|*Temporal harvest acceleration*
+|Requires 1200 farms
+|*50 vigintillion cookies*
+|Farms are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0210.png[Vertical farming subsidies]
+|*Vertical farming subsidies*
+|Requires 1250 farms
+|*5 unvigintillion cookies*
+|Farms cost *5%* less
+|===
+
+===== Mine
+[cols="^1,3,4,3,6", options="header"]
+|===
+|Icon |Upgrade Name |Unlock Condition |Base Price |Description
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0300.png[Clearance shaft kits]
+|*Clearance shaft kits*
+|Requires 750 mines
+|*500 quattuordecillion cookies*
+|Mines cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0301.png[Quantum tunneling excavation]
+|*Quantum tunneling excavation*
+|Requires 800 mines
+|*50 quindecillion cookies*
+|Mines are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0302.png[Punch-card TNT club]
+|*Punch-card TNT club*
+|Requires 850 mines
+|*5 sexdecillion cookies*
+|Mines cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0303.png[Neutron star compression]
+|*Neutron star compression*
+|Requires 900 mines
+|*500 sexdecillion cookies*
+|Mines are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0304.png[Hand-me-down hardhats]
+|*Hand-me-down hardhats*
+|Requires 950 mines
+|*50 septendecillion cookies*
+|Mines cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0305.png[Dimensional rift mining]
+|*Dimensional rift mining*
+|Requires 1000 mines
+|*5 octodecillion cookies*
+|Mines are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0306.png[Lease-back drill rigs]
+|*Lease-back drill rigs*
+|Requires 1050 mines
+|*500 octodecillion cookies*
+|Mines cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0307.png[Singularity core extraction]
+|*Singularity core extraction*
+|Requires 1100 mines
+|*50 novemdecillion cookies*
+|Mines are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0308.png[Ore cartel coupons]
+|*Ore cartel coupons*
+|Requires 1150 mines
+|*5 vigintillion cookies*
+|Mines cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0309.png[Temporal paradox drilling]
+|*Temporal paradox drilling*
+|Requires 1200 mines
+|*500 vigintillion cookies*
+|Mines are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0310.png[Cave-in insurance kickbacks]
+|*Cave-in insurance kickbacks*
+|Requires 1250 mines
+|*50 unvigintillion cookies*
+|Mines cost *5%* less
+|===
+
+===== Factory
+[cols="^1,3,4,3,6", options="header"]
+|===
+|Icon |Upgrade Name |Unlock Condition |Base Price |Description
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0400.png[Flat-pack factory frames]
+|*Flat-pack factory frames*
+|Requires 750 factories
+|*5 quindecillion cookies*
+|Factories cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0401.png[Quantum assembly optimization]
+|*Quantum assembly optimization*
+|Requires 800 factories
+|*500 quindecillion cookies*
+|Factories are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0402.png[BOGO rivet bins]
+|*BOGO rivet bins*
+|Requires 850 factories
+|*50 sexdecillion cookies*
+|Factories cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0403.png[Temporal manufacturing loops]
+|*Temporal manufacturing loops*
+|Requires 900 factories
+|*5 septendecillion cookies*
+|Factories are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0404.png[Off-brand gear grease]
+|*Off-brand gear grease*
+|Requires 950 factories
+|*500 septendecillion cookies*
+|Factories cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0405.png[Dimensional cookie synthesis]
+|*Dimensional cookie synthesis*
+|Requires 1000 factories
+|*50 octodecillion cookies*
+|Factories are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0406.png[Misprint warning labels]
+|*Misprint warning labels*
+|Requires 1050 factories
+|*5 novemdecillion cookies*
+|Factories cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0407.png[Singularity production cores]
+|*Singularity production cores*
+|Requires 1100 factories
+|*500 novemdecillion cookies*
+|Factories are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0408.png[Pallet-jack rebates]
+|*Pallet-jack rebates*
+|Requires 1150 factories
+|*50 vigintillion cookies*
+|Factories cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0409.png[Reality-warping assembly]
+|*Reality-warping assembly*
+|Requires 1200 factories
+|*5 unvigintillion cookies*
+|Factories are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0410.png[Prefab cookie modules]
+|*Prefab cookie modules*
+|Requires 1250 factories
+|*500 unvigintillion cookies*
+|Factories cost *5%* less
+|===
+
+===== Bank
+[cols="^1,3,4,3,6", options="header"]
+|===
+|Icon |Upgrade Name |Unlock Condition |Base Price |Description
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1300.png[Piggy buyback bonanza]
+|*Piggy buyback bonanza*
+|Requires 750 banks
+|*50 quindecillion cookies*
+|Banks cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1301.png[Quantum banking protocols]
+|*Quantum banking protocols*
+|Requires 800 banks
+|*5 sexdecillion cookies*
+|Banks are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1302.png[Vault door floor-models]
+|*Vault door floor-models*
+|Requires 850 banks
+|*500 sexdecillion cookies*
+|Banks cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1303.png[Temporal interest compounding]
+|*Temporal interest compounding*
+|Requires 900 banks
+|*50 septendecillion cookies*
+|Banks are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1304.png[Pen-on-a-chain procurement]
+|*Pen-on-a-chain procurement*
+|Requires 950 banks
+|*5 octodecillion cookies*
+|Banks cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1305.png[Dimensional currency exchange]
+|*Dimensional currency exchange*
+|Requires 1000 banks
+|*500 octodecillion cookies*
+|Banks are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1306.png[Complimentary complimentary mints]
+|*Complimentary complimentary mints*
+|Requires 1050 banks
+|*50 novemdecillion cookies*
+|Banks cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1307.png[Singularity financial algorithms]
+|*Singularity financial algorithms*
+|Requires 1100 banks
+|*5 vigintillion cookies*
+|Banks are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1308.png[Fee waiver wavers]
+|*Fee waiver wavers*
+|Requires 1150 banks
+|*500 vigintillion cookies*
+|Banks cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1309.png[Reality-warping economics]
+|*Reality-warping economics*
+|Requires 1200 banks
+|*50 unvigintillion cookies*
+|Banks are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1310.png[Dough Jones clearance]
+|*Dough Jones clearance*
+|Requires 1250 banks
+|*5 duovigintillion cookies*
+|Banks cost *5%* less
+|===
+
+===== Temple
+
+[cols="^1,3,4,3,6", options="header"]
+|===
+|Icon |Upgrade Name |Unlock Condition |Base Price |Description
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1400.png[Tithe punch cards]
+|*Tithe punch cards*
+|Requires 750 temples
+|*500 quindecillion cookies*
+|Temples cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1401.png[Quantum divine intervention]
+|*Quantum divine intervention*
+|Requires 800 temples
+|*50 sexdecillion cookies*
+|Temples are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1402.png[Relic replica racks]
+|*Relic replica racks*
+|Requires 850 temples
+|*5 septendecillion cookies*
+|Temples cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1403.png[Temporal prayer loops]
+|*Temporal prayer loops*
+|Requires 900 temples
+|*500 septendecillion cookies*
+|Temples are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1404.png[Incense refill program]
+|*Incense refill program*
+|Requires 950 temples
+|*50 octodecillion cookies*
+|Temples cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1405.png[Dimensional deity summoning]
+|*Dimensional deity summoning*
+|Requires 1000 temples
+|*5 novemdecillion cookies*
+|Temples are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1406.png[Chant-o-matic hymn reels]
+|*Chant-o-matic hymn reels*
+|Requires 1050 temples
+|*500 novemdecillion cookies*
+|Temples cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1407.png[Singularity divine consciousness]
+|*Singularity divine consciousness*
+|Requires 1100 temples
+|*50 vigintillion cookies*
+|Temples are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1408.png[Pew-per-view sponsorships]
+|*Pew-per-view sponsorships*
+|Requires 1150 temples
+|*5 unvigintillion cookies*
+|Temples cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1409.png[Reality-warping divinity]
+|*Reality-warping divinity*
+|Requires 1200 temples
+|*500 unvigintillion cookies*
+|Temples are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1410.png[Sacred site tax amnesty]
+|*Sacred site tax amnesty*
+|Requires 1250 temples
+|*50 duovigintillion cookies*
+|Temples cost *5%* less
+
+|===
+
+===== Wizard Tower
+
+[cols="^1,3,4,3,6", options="header"]
+|===
+|Icon |Upgrade Name |Unlock Condition |Base Price |Description
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1500.png[Wand warranty returns]
+|*Wand warranty returns*
+|Requires 750 wizard towers
+|*5 sexdecillion cookies*
+|Wizard towers cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1501.png[Arcane resonance]
+|*Arcane resonance*
+|Requires 800 wizard towers
+|*500 sexdecillion cookies*
+|Wizard towers are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1502.png[Grimoire remainder sale]
+|*Grimoire remainder sale*
+|Requires 850 wizard towers
+|*50 septendecillion cookies*
+|Wizard towers cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1503.png[Spell weaving]
+|*Spell weaving*
+|Requires 900 wizard towers
+|*5 octodecillion cookies*
+|Wizard towers are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1504.png[Robes with “character”]
+|*Robes with “character”*
+|Requires 950 wizard towers
+|*500 octodecillion cookies*
+|Wizard towers cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1505.png[Mystical attunement]
+|*Mystical attunement*
+|Requires 1000 wizard towers
+|*50 novemdecillion cookies*
+|Wizard towers are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1506.png[Familiar foster program]
+|*Familiar foster program*
+|Requires 1050 wizard towers
+|*5 vigintillion cookies*
+|Wizard towers cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1507.png[Ethereal manifestation]
+|*Ethereal manifestation*
+|Requires 1100 wizard towers
+|*500 vigintillion cookies*
+|Wizard towers are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1508.png[Council scroll stipends]
+|*Council scroll stipends*
+|Requires 1150 wizard towers
+|*50 unvigintillion cookies*
+|Wizard towers cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1509.png[Transcendent thaumaturgy]
+|*Transcendent thaumaturgy*
+|Requires 1200 wizard towers
+|*5 duovigintillion cookies*
+|Wizard towers are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1510.png[Broom-sharing scheme]
+|*Broom-sharing scheme*
+|Requires 1250 wizard towers
+|*500 duovigintillion cookies*
+|Wizard towers cost *5%* less
+
+|===
+
+===== Shipment
+
+[cols="^1,3,4,3,6", options="header"]
+|===
+|Icon |Upgrade Name |Unlock Condition |Base Price |Description
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0500.png[Retired cargo pods]
+|*Retired cargo pods*
+|Requires 750 shipments
+|*50 sexdecillion cookies*
+|Shipments cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0501.png[Hypervelocity transport]
+|*Hypervelocity transport*
+|Requires 800 shipments
+|*5 septendecillion cookies*
+|Shipments are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0502.png[Container co-op cards]
+|*Container co-op cards*
+|Requires 850 shipments
+|*500 septendecillion cookies*
+|Shipments cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0503.png[Spatial compression]
+|*Spatial compression*
+|Requires 900 shipments
+|*50 octodecillion cookies*
+|Shipments are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0504.png[Reusable launch crates]
+|*Reusable launch crates*
+|Requires 950 shipments
+|*5 novemdecillion cookies*
+|Shipments cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0505.png[Dimensional routing]
+|*Dimensional routing*
+|Requires 1000 shipments
+|*500 novemdecillion cookies*
+|Shipments are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0506.png[Autodocker apprentices]
+|*Autodocker apprentices*
+|Requires 1050 shipments
+|*50 vigintillion cookies*
+|Shipments cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0507.png[Quantum teleportation]
+|*Quantum teleportation*
+|Requires 1100 shipments
+|*5 unvigintillion cookies*
+|Shipments are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0508.png[Route rebate vouchers]
+|*Route rebate vouchers*
+|Requires 1150 shipments
+|*500 unvigintillion cookies*
+|Shipments cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0509.png[Causality manipulation]
+|*Causality manipulation*
+|Requires 1200 shipments
+|*50 duovigintillion cookies*
+|Shipments are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0510.png[Free-trade cookie ports]
+|*Free-trade cookie ports*
+|Requires 1250 shipments
+|*5 trevigintillion cookies*
+|Shipments cost *5%* less
+
+|===
+
+===== Alchemy Lab
+
+[cols="^1,3,4,3,6", options="header"]
+|===
+|Icon |Upgrade Name |Unlock Condition |Base Price |Description
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0600.png[Beaker buybacks]
+|*Beaker buybacks*
+|Requires 750 alchemy labs
+|*500 sexdecillion cookies*
+|Alchemy labs cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0601.png[Essence distillation]
+|*Essence distillation*
+|Requires 800 alchemy labs
+|*50 septendecillion cookies*
+|Alchemy labs are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0602.png[Philosopher’s pebbles]
+|*Philosopher’s pebbles*
+|Requires 850 alchemy labs
+|*5 octodecillion cookies*
+|Alchemy labs cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0603.png[Molecular gastronomy]
+|*Molecular gastronomy*
+|Requires 900 alchemy labs
+|*500 octodecillion cookies*
+|Alchemy labs are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0604.png[Cool-running crucibles]
+|*Cool-running crucibles*
+|Requires 950 alchemy labs
+|*50 novemdecillion cookies*
+|Alchemy labs cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0605.png[Flavor alchemy]
+|*Flavor alchemy*
+|Requires 1000 alchemy labs
+|*5 vigintillion cookies*
+|Alchemy labs are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0606.png[Batch homunculi permits]
+|*Batch homunculi permits*
+|Requires 1050 alchemy labs
+|*500 vigintillion cookies*
+|Alchemy labs cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0607.png[Culinary transmutation]
+|*Culinary transmutation*
+|Requires 1100 alchemy labs
+|*50 unvigintillion cookies*
+|Alchemy labs are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0608.png[Guild reagent rates]
+|*Guild reagent rates*
+|Requires 1150 alchemy labs
+|*5 duovigintillion cookies*
+|Alchemy labs cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0609.png[Gastronomic enlightenment]
+|*Gastronomic enlightenment*
+|Requires 1200 alchemy labs
+|*500 duovigintillion cookies*
+|Alchemy labs are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0610.png[“Mostly lead” gold grants]
+|*“Mostly lead” gold grants*
+|Requires 1250 alchemy labs
+|*50 trevigintillion cookies*
+|Alchemy labs cost *5%* less
+
+|===
+
+===== Portal
+
+[cols="^1,3,4,3,6", options="header"]
+|===
+|Icon |Upgrade Name |Unlock Condition |Base Price |Description
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0700.png[Pre-owned ring frames]
+|*Pre-owned ring frames*
+|Requires 750 portals
+|*5 septendecillion cookies*
+|Portals cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0701.png[Dimensional gateways]
+|*Dimensional gateways*
+|Requires 800 portals
+|*500 septendecillion cookies*
+|Portals are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0702.png[Anchor warehouse club]
+|*Anchor warehouse club*
+|Requires 850 portals
+|*50 octodecillion cookies*
+|Portals cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0703.png[Reality bridges]
+|*Reality bridges*
+|Requires 900 portals
+|*5 novemdecillion cookies*
+|Portals are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0704.png[Passive rift baffles]
+|*Passive rift baffles*
+|Requires 950 portals
+|*500 novemdecillion cookies*
+|Portals cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0705.png[Spatial conduits]
+|*Spatial conduits*
+|Requires 1000 portals
+|*50 vigintillion cookies*
+|Portals are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0706.png[Volunteer gatekeepers]
+|*Volunteer gatekeepers*
+|Requires 1050 portals
+|*5 unvigintillion cookies*
+|Portals cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0707.png[Interdimensional highways]
+|*Interdimensional highways*
+|Requires 1100 portals
+|*500 unvigintillion cookies*
+|Portals are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0708.png[Interrealm stipend scrolls]
+|*Interrealm stipend scrolls*
+|Requires 1150 portals
+|*50 duovigintillion cookies*
+|Portals cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0709.png[Cosmic gateways]
+|*Cosmic gateways*
+|Requires 1200 portals
+|*5 trevigintillion cookies*
+|Portals are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0710.png[Multiversal enterprise zone]
+|*Multiversal enterprise zone*
+|Requires 1250 portals
+|*500 trevigintillion cookies*
+|Portals cost *5%* less
+
+|===
+
+===== Time Machine
+
+[cols="^1,3,4,3,6", options="header"]
+|===
+|Icon |Upgrade Name |Unlock Condition |Base Price |Description
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0800.png[Pre-loved hourglasses]
+|*Pre-loved hourglasses*
+|Requires 750 time machines
+|*50 septendecillion cookies*
+|Time machines cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0801.png[Temporal engineering]
+|*Temporal engineering*
+|Requires 800 time machines
+|*5 octodecillion cookies*
+|Time machines are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0802.png[Depreciated timeline scraps]
+|*Depreciated timeline scraps*
+|Requires 850 time machines
+|*500 octodecillion cookies*
+|Time machines cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0803.png[Chronological optimization]
+|*Chronological optimization*
+|Requires 900 time machines
+|*50 novemdecillion cookies*
+|Time machines are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0804.png[Off-season flux valves]
+|*Off-season flux valves*
+|Requires 950 time machines
+|*5 vigintillion cookies*
+|Time machines cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0805.png[Historical preservation]
+|*Historical preservation*
+|Requires 1000 time machines
+|*500 vigintillion cookies*
+|Time machines are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0806.png[Weekend paradox passes]
+|*Weekend paradox passes*
+|Requires 1050 time machines
+|*50 unvigintillion cookies*
+|Time machines cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0807.png[Temporal synchronization]
+|*Temporal synchronization*
+|Requires 1100 time machines
+|*5 duovigintillion cookies*
+|Time machines are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0808.png[Department of When grants]
+|*Department of When grants*
+|Requires 1150 time machines
+|*500 duovigintillion cookies*
+|Time machines cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0809.png[Chronological mastery]
+|*Chronological mastery*
+|Requires 1200 time machines
+|*50 trevigintillion cookies*
+|Time machines are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0810.png[Antique warranty loopholes]
+|*Antique warranty loopholes*
+|Requires 1250 time machines
+|*5 quattuorvigintillion cookies*
+|Time machines cost *5%* less
+
+|===
+
+===== Antimatter Condenser
+
+[cols="^1,3,4,3,6", options="header"]
+|===
+|Icon |Upgrade Name |Unlock Condition |Base Price |Description
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1100.png[Certified negamatter cans]
+|*Certified negamatter cans*
+|Requires 750 antimatter condensers
+|*500 septendecillion cookies*
+|Antimatter condensers cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1101.png[Particle synthesis]
+|*Particle synthesis*
+|Requires 800 antimatter condensers
+|*50 octodecillion cookies*
+|Antimatter condensers are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1102.png[Matter swap rebates]
+|*Matter swap rebates*
+|Requires 850 antimatter condensers
+|*5 novemdecillion cookies*
+|Antimatter condensers cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1103.png[Matter transmutation]
+|*Matter transmutation*
+|Requires 900 antimatter condensers
+|*500 novemdecillion cookies*
+|Antimatter condensers are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1104.png[Low-idle annihilators]
+|*Low-idle annihilators*
+|Requires 950 antimatter condensers
+|*50 vigintillion cookies*
+|Antimatter condensers cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1105.png[Quantum baking]
+|*Quantum baking*
+|Requires 1000 antimatter condensers
+|*5 unvigintillion cookies*
+|Antimatter condensers are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1106.png[Grad-lab particle labor]
+|*Grad-lab particle labor*
+|Requires 1050 antimatter condensers
+|*500 unvigintillion cookies*
+|Antimatter condensers cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1107.png[Particle optimization]
+|*Particle optimization*
+|Requires 1100 antimatter condensers
+|*50 duovigintillion cookies*
+|Antimatter condensers are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1108.png[Institute endowment match]
+|*Institute endowment match*
+|Requires 1150 antimatter condensers
+|*5 trevigintillion cookies*
+|Antimatter condensers cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1109.png[Matter manipulation]
+|*Matter manipulation*
+|Requires 1200 antimatter condensers
+|*500 trevigintillion cookies*
+|Antimatter condensers are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1110.png[Void-zone incentives]
+|*Void-zone incentives*
+|Requires 1250 antimatter condensers
+|*50 quattuorvigintillion cookies*
+|Antimatter condensers cost *5%* less
+
+|===
+
+===== Prism
+
+[cols="^1,3,4,3,6", options="header"]
+|===
+|Icon |Upgrade Name |Unlock Condition |Base Price |Description
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1200.png[Lens co-op exchange]
+|*Lens co-op exchange*
+|Requires 750 prisms
+|*50 octodecillion cookies*
+|Prisms cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1201.png[Light crystallization]
+|*Light crystallization*
+|Requires 800 prisms
+|*5 novemdecillion cookies*
+|Prisms are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1202.png[Spectral seconds]
+|*Spectral seconds*
+|Requires 850 prisms
+|*500 novemdecillion cookies*
+|Prisms cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1203.png[Spectral baking]
+|*Spectral baking*
+|Requires 900 prisms
+|*50 vigintillion cookies*
+|Prisms are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1204.png[Sleep-mode rainbows]
+|*Sleep-mode rainbows*
+|Requires 950 prisms
+|*5 unvigintillion cookies*
+|Prisms cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1205.png[Optical alchemy]
+|*Optical alchemy*
+|Requires 1000 prisms
+|*500 unvigintillion cookies*
+|Prisms are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1206.png[Apprentice refractioneers]
+|*Apprentice refractioneers*
+|Requires 1050 prisms
+|*50 duovigintillion cookies*
+|Prisms cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1207.png[Luminous confectionery]
+|*Luminous confectionery*
+|Requires 1100 prisms
+|*5 trevigintillion cookies*
+|Prisms are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1208.png[Arts-of-Optics grants]
+|*Arts-of-Optics grants*
+|Requires 1150 prisms
+|*500 trevigintillion cookies*
+|Prisms cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1209.png[Radiant gastronomy]
+|*Radiant gastronomy*
+|Requires 1200 prisms
+|*50 quattuorvigintillion cookies*
+|Prisms are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1210.png[Rainbow renewal credits]
+|*Rainbow renewal credits*
+|Requires 1250 prisms
+|*5 quinvigintillion cookies*
+|Prisms cost *5%* less
+
+|===
+
+===== Chancemaker
+
+[cols="^1,3,4,3,6", options="header"]
+|===
+|Icon |Upgrade Name |Unlock Condition |Base Price |Description
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1700.png[Misprinted fortunes]
+|*Misprinted fortunes*
+|Requires 750 chancemakers
+|*5 novemdecillion cookies*
+|Chancemakers cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1701.png[Probability manipulation]
+|*Probability manipulation*
+|Requires 800 chancemakers
+|*500 novemdecillion cookies*
+|Chancemakers are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1702.png[Reroll refund policy]
+|*Reroll refund policy*
+|Requires 850 chancemakers
+|*50 vigintillion cookies*
+|Chancemakers cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1703.png[Fortune optimization]
+|*Fortune optimization*
+|Requires 900 chancemakers
+|*5 unvigintillion cookies*
+|Chancemakers are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1704.png[Economy-grade omens]
+|*Economy-grade omens*
+|Requires 950 chancemakers
+|*500 unvigintillion cookies*
+|Chancemakers cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1705.png[Serendipity engineering]
+|*Serendipity engineering*
+|Requires 1000 chancemakers
+|*50 duovigintillion cookies*
+|Chancemakers are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1706.png[Volunteer augury nights]
+|*Volunteer augury nights*
+|Requires 1050 chancemakers
+|*5 trevigintillion cookies*
+|Chancemakers cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1707.png[Random enhancement]
+|*Random enhancement*
+|Requires 1100 chancemakers
+|*500 trevigintillion cookies*
+|Chancemakers are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1708.png[Lottery board matching]
+|*Lottery board matching*
+|Requires 1150 chancemakers
+|*50 quattuorvigintillion cookies*
+|Chancemakers cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1709.png[Luck amplification]
+|*Luck amplification*
+|Requires 1200 chancemakers
+|*5 quinvigintillion cookies*
+|Chancemakers are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1710.png[Lucky district waivers]
+|*Lucky district waivers*
+|Requires 1250 chancemakers
+|*500 quinvigintillion cookies*
+|Chancemakers cost *5%* less
+
+|===
+
+===== Fractal Engine
+
+[cols="^1,3,4,3,6", options="header"]
+|===
+|Icon |Upgrade Name |Unlock Condition |Base Price |Description
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1800.png[Iteration liquidation]
+|*Iteration liquidation*
+|Requires 750 fractal engines
+|*500 novemdecillion cookies*
+|Fractal engines cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1801.png[Infinite recursion]
+|*Infinite recursion*
+|Requires 800 fractal engines
+|*50 vigintillion cookies*
+|Fractal engines are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1802.png[Self-similar spare parts]
+|*Self-similar spare parts*
+|Requires 850 fractal engines
+|*5 unvigintillion cookies*
+|Fractal engines cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1803.png[Self-similar baking]
+|*Self-similar baking*
+|Requires 900 fractal engines
+|*500 unvigintillion cookies*
+|Fractal engines are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1804.png[Recursion rebates]
+|*Recursion rebates*
+|Requires 950 fractal engines
+|*50 duovigintillion cookies*
+|Fractal engines cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1805.png[Fractal optimization]
+|*Fractal optimization*
+|Requires 1000 fractal engines
+|*5 trevigintillion cookies*
+|Fractal engines are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1806.png[Autogenerator residencies]
+|*Autogenerator residencies*
+|Requires 1050 fractal engines
+|*500 trevigintillion cookies*
+|Fractal engines cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1807.png[Recursive enhancement]
+|*Recursive enhancement*
+|Requires 1100 fractal engines
+|*50 quattuorvigintillion cookies*
+|Fractal engines are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1808.png[Grant-funded proofs]
+|*Grant-funded proofs*
+|Requires 1150 fractal engines
+|*5 quinvigintillion cookies*
+|Fractal engines cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1809.png[Fractal gastronomy]
+|*Fractal gastronomy*
+|Requires 1200 fractal engines
+|*500 quinvigintillion cookies*
+|Fractal engines are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1810.png[Infinite-lot variances]
+|*Infinite-lot variances*
+|Requires 1250 fractal engines
+|*50 sexvigintillion cookies*
+|Fractal engines cost *5%* less
+
+|===
+
+===== Javascript Console
+
+[cols="^1,3,4,3,6", options="header"]
+|===
+|Icon |Upgrade Name |Unlock Condition |Base Price |Description
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1900.png[Refurb dev boards]
+|*Refurb dev boards*
+|Requires 750 javascript consoles
+|*50 vigintillion cookies*
+|Javascript consoles cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1901.png[Code optimization]
+|*Code optimization*
+|Requires 800 javascript consoles
+|*5 unvigintillion cookies*
+|Javascript consoles are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1902.png[Compiler credit program]
+|*Compiler credit program*
+|Requires 850 javascript consoles
+|*500 unvigintillion cookies*
+|Javascript consoles cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1903.png[Programmatic baking]
+|*Programmatic baking*
+|Requires 900 javascript consoles
+|*50 duovigintillion cookies*
+|Javascript consoles are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1904.png[Idle-friendly runtimes]
+|*Idle-friendly runtimes*
+|Requires 950 javascript consoles
+|*5 trevigintillion cookies*
+|Javascript consoles cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1905.png[Algorithmic enhancement]
+|*Algorithmic enhancement*
+|Requires 1000 javascript consoles
+|*500 trevigintillion cookies*
+|Javascript consoles are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1906.png[Peer-review co-ops]
+|*Peer-review co-ops*
+|Requires 1050 javascript consoles
+|*50 quattuorvigintillion cookies*
+|Javascript consoles cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1907.png[Computational gastronomy]
+|*Computational gastronomy*
+|Requires 1100 javascript consoles
+|*5 quinvigintillion cookies*
+|Javascript consoles are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1908.png[Open-source grants]
+|*Open-source grants*
+|Requires 1150 javascript consoles
+|*500 quinvigintillion cookies*
+|Javascript consoles cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1909.png[Digital confectionery]
+|*Digital confectionery*
+|Requires 1200 javascript consoles
+|*50 sexvigintillion cookies*
+|Javascript consoles are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1910.png[Cloud credit vouchers]
+|*Cloud credit vouchers*
+|Requires 1250 javascript consoles
+|*5 septenvigintillion cookies*
+|Javascript consoles cost *5%* less
+
+|===
+
+===== Idleverse
+
+[cols="^1,3,4,3,6", options="header"]
+|===
+|Icon |Upgrade Name |Unlock Condition |Base Price |Description
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2000.png[Interdimensional tax breaks]
+|*Interdimensional tax breaks*
+|Requires 750 idleverses
+|*6 unvigintillion cookies*
+|Idleverses cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2001.png[Reality real estate]
+|*Reality real estate*
+|Requires 800 idleverses
+|*600 unvigintillion cookies*
+|Idleverses are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2002.png[Reality consolidation discounts]
+|*Reality consolidation discounts*
+|Requires 850 idleverses
+|*60 duovigintillion cookies*
+|Idleverses cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2003.png[Dimensional franchising]
+|*Dimensional franchising*
+|Requires 900 idleverses
+|*6 trevigintillion cookies*
+|Idleverses are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2004.png[Cosmic bulk purchasing]
+|*Cosmic bulk purchasing*
+|Requires 950 idleverses
+|*600 trevigintillion cookies*
+|Idleverses cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2005.png[Cosmic supply chains]
+|*Cosmic supply chains*
+|Requires 1000 idleverses
+|*60 quattuorvigintillion cookies*
+|Idleverses are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2006.png[Multiverse supplier networks]
+|*Multiverse supplier networks*
+|Requires 1050 idleverses
+|*6 quinvigintillion cookies*
+|Idleverses cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2007.png[Reality marketplaces]
+|*Reality marketplaces*
+|Requires 1100 idleverses
+|*600 quinvigintillion cookies*
+|Idleverses are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2008.png[Dimensional economies of scale]
+|*Dimensional economies of scale*
+|Requires 1150 idleverses
+|*60 sexvigintillion cookies*
+|Idleverses cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2009.png[Multiverse headquarters]
+|*Multiverse headquarters*
+|Requires 1200 idleverses
+|*6 septenvigintillion cookies*
+|Idleverses are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2010.png[Reality monopoly pricing]
+|*Reality monopoly pricing*
+|Requires 1250 idleverses
+|*600 septenvigintillion cookies*
+|Idleverses cost *5%* less
+
+|===
+
+===== Cortex Baker
+
+[cols="^1,3,4,3,6", options="header"]
+|===
+|Icon |Upgrade Name |Unlock Condition |Base Price |Description
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2100.png[Neural bulk purchasing]
+|*Neural bulk purchasing*
+|Requires 750 cortex bakers
+|*950 unvigintillion cookies*
+|Cortex bakers cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2101.png[Neural plasticity]
+|*Neural plasticity*
+|Requires 800 cortex bakers
+|*95 duovigintillion cookies*
+|Cortex bakers are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2102.png[Synaptic wholesale networks]
+|*Synaptic wholesale networks*
+|Requires 850 cortex bakers
+|*9.5 trevigintillion cookies*
+|Cortex bakers cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2103.png[Synaptic pruning]
+|*Synaptic pruning*
+|Requires 900 cortex bakers
+|*950 trevigintillion cookies*
+|Cortex bakers are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2104.png[Cerebral mass production]
+|*Cerebral mass production*
+|Requires 950 cortex bakers
+|*95 quattuorvigintillion cookies*
+|Cortex bakers cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2105.png[Cognitive load balancing]
+|*Cognitive load balancing*
+|Requires 1000 cortex bakers
+|*9.5 quinvigintillion cookies*
+|Cortex bakers are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2106.png[Mind monopoly pricing]
+|*Mind monopoly pricing*
+|Requires 1050 cortex bakers
+|*950 quinvigintillion cookies*
+|Cortex bakers cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2107.png[Metacognitive awareness]
+|*Metacognitive awareness*
+|Requires 1100 cortex bakers
+|*95 sexvigintillion cookies*
+|Cortex bakers are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2108.png[Neural economies of scale]
+|*Neural economies of scale*
+|Requires 1150 cortex bakers
+|*9.5 septenvigintillion cookies*
+|Cortex bakers cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2109.png[Neural synchronization]
+|*Neural synchronization*
+|Requires 1200 cortex bakers
+|*950 septenvigintillion cookies*
+|Cortex bakers are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2110.png[Synaptic supply dominance]
+|*Synaptic supply dominance*
+|Requires 1250 cortex bakers
+|*95 octovigintillion cookies*
+|Cortex bakers cost *5%* less
+
+|===
+
+===== You
+
+[cols="^1,3,4,3,6", options="header"]
+|===
+|Icon |Upgrade Name |Unlock Condition |Base Price |Description
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2200.png[Clone factory economies]
+|*Clone factory economies*
+|Requires 750 You
+|*27 duovigintillion cookies*
+|You cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2201.png[Mitotic mastery]
+|*Mitotic mastery*
+|Requires 800 You
+|*2.7 trevigintillion cookies*
+|You are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2202.png[Replica production lines]
+|*Replica production lines*
+|Requires 850 You
+|*270 trevigintillion cookies*
+|You cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2203.png[Epigenetic programming]
+|*Epigenetic programming*
+|Requires 900 You
+|*27 quattuorvigintillion cookies*
+|You are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2204.png[Mirror manufacturing mastery]
+|*Mirror manufacturing mastery*
+|Requires 950 You
+|*2.7 quinvigintillion cookies*
+|You cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2205.png[Cellular differentiation]
+|*Cellular differentiation*
+|Requires 1000 You
+|*270 quinvigintillion cookies*
+|You are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2206.png[Twin tycoon pricing]
+|*Twin tycoon pricing*
+|Requires 1050 You
+|*27 sexvigintillion cookies*
+|You cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2207.png[Telomere regeneration]
+|*Telomere regeneration*
+|Requires 1100 You
+|*2.7 septenvigintillion cookies*
+|You are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2208.png[Doppelganger discount networks]
+|*Doppelganger discount networks*
+|Requires 1150 You
+|*270 septenvigintillion cookies*
+|You cost *5%* less
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2209.png[Quantum entanglement]
+|*Quantum entanglement*
+|Requires 1200 You
+|*27 octovigintillion cookies*
+|You are *8%* more efficient
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2210.png[Clone supply dominance]
+|*Clone supply dominance*
+|Requires 1250 You
+|*2.7 novemvigintillion cookies*
+|You cost *5%* less
+
+|===
