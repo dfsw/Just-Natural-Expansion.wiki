@@ -25,17 +25,17 @@ Fill your business plan with promotions, stunts, feature improvements, back alle
 </thead>
 <tbody>
 <tr>
-<td width="48"><a href="/assets/generated-icons/SheetCustom1809.png"><img src="/assets/generated-icons/SheetCustom1809.png" alt="Popularity factor" width="48" height="48"></a></td>
+<td width="48"><a href="https://github.com/dfsw/Just-Natural-Expansion/blob/main/assets/generated-icons/SheetCustom1809.png"><img src="https://github.com/dfsw/Just-Natural-Expansion/blob/main/assets/generated-icons/SheetCustom1809.png" alt="Popularity factor" width="48" height="48"></a></td>
 <td><strong>Popularity factor</strong></td>
 <td>Have <strong>Hype</strong>, <strong>Commitment</strong>, <strong>Reputation</strong>, and <strong>Word of Mouth</strong> over 950 at once in the Downline minigame.</td>
 </tr>
 <tr>
-<td width="48"><a href="/assets/generated-icons/SheetCustom1810.png"><img src="/assets/generated-icons/SheetCustom1810.png" alt="Big tent factor" width="48" height="48"></a></td>
+<td width="48"><a href="https://github.com/dfsw/Just-Natural-Expansion/blob/main/assets/generated-icons/SheetCustom1810.png"><img src="https://github.com/dfsw/Just-Natural-Expansion/blob/main/assets/generated-icons/SheetCustom1810.png" alt="Big tent factor" width="48" height="48"></a></td>
 <td><strong>Big tent factor</strong></td>
 <td>Have <strong>25,000 players</strong> at one time in the Downline minigame.</td>
 </tr>
 <tr>
-<td width="48"><a href="/assets/generated-icons/SheetCustom1808.png"><img src="/assets/generated-icons/SheetCustom1808.png" alt="Factorial factor" width="48" height="48"></a></td>
+<td width="48"><a href="https://github.com/dfsw/Just-Natural-Expansion/blob/main/assets/generated-icons/SheetCustom1808.png"><img src="https://github.com/dfsw/Just-Natural-Expansion/blob/main/assets/generated-icons/SheetCustom1808.png" alt="Factorial factor" width="48" height="48"></a></td>
 <td><strong>Factorial factor</strong></td>
 <td>Release the <strong>Fractal Engine minigame</strong> 5 times in the Downline minigame in one ascension.</td>
 </tr>
