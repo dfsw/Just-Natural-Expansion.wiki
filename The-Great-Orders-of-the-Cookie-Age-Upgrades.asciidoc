@@ -1,11 +1,9 @@
 == The Great Orders of the Cookie Age
 
-[NOTE]
-====
-Long before ovens were kindled and sugar knew its name, there arose six Orders—bakers, mystics, and crumb-guardians whose deeds shaped the fate of cookies forevermore. Each sworn to a creed, each guarding secrets older than the dough itself.
 
-— Transcribed by Crumblekeeper Thryce, 3rd Sifter of the Sacred Pantry
-====
+_Long before ovens were kindled and sugar knew its name, there arose six Orders—bakers, mystics, and crumb-guardians whose deeds shaped the fate of cookies forevermore. Each sworn to a creed, each guarding secrets older than the dough itself._
+
+_~ Transcribed by Crumblekeeper Thryce, 3rd Sifter of the Sacred Pantry_
 
 [cols="1,3,4,3,4", options="header"]
 |===
