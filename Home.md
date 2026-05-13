@@ -26,7 +26,7 @@ You can find [>>installation directions here.<<](https://github.com/dfsw/Just-Na
     * [Uncategorized Upgrades](https://github.com/dfsw/Just-Natural-Expansion/wiki/Generic-Upgrades)
     * [Kitten Upgrades](https://github.com/dfsw/Just-Natural-Expansion/wiki/Kitten-Upgrades)
     * [Great Orders of the Cookie Age Upgrades](https://github.com/dfsw/Just-Natural-Expansion/wiki/The-Great-Orders-of-the-Cookie-Age-Upgrades)
-    * [Heavenly Upgrades](https://github.com/dfsw/Just-Natural-Expansion/wiki/Kitten-Upgrades)
+    * [Heavenly Upgrades](https://github.com/dfsw/Just-Natural-Expansion/wiki/Heavenly-Upgrades)
 * Puzzle Packs
     * [Mysteries of the Cookie Age](https://github.com/dfsw/Just-Natural-Expansion/wiki/Mysteries-of-the-Cookie-Age)
 * [Minigames](https://github.com/dfsw/Just-Natural-Expansion/wiki/Minigames)
