@@ -75,6 +75,14 @@ toggle_Switcher_Module();
  *              harvest lumps, or click on-screen golden cookies
  */
 sweet_Runtime_Swizzler();
+
+/**
+ * alchemy_Buffer_Consumer(slot)
+ * @param {number} slot - Potion brew slot to consume
+ * @description Consume a potion from the Alchemy Lab minigame
+ */
+brewSlot_Dispatch_Handler(slot)
+
 ----
 
 === Terminal Minigame Achievements
