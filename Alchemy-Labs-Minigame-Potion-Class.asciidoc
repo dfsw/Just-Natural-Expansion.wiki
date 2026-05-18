@@ -8,9 +8,9 @@ A brief video demo of the Potions Class minigame. Click to view on YouTube.
 
 Reaching level 1 Alchemy Labs unlocks the Potions Class minigame, a bubbling little lesson in questionable chemistry, irresponsible experimentation, and drinking things that absolutely should have been labeled more clearly. Search across Cookie Clicker's world to collect rare reagents, then combine them into powerful potions with helpful effects, risky misbrews, and the occasional horrible mistake.
 
-Potions Class revolves around discovery. Reagents can be found by experiencing the world and interacting with various parts of the game. Every reagent has its own source and flavor, and every potion requires exactly three different reagents.
+Potions Class revolves not just around discovery but leveraging your potion making skills to build better combos or bend the physics of the game to your demand. Reagents can be found by experiencing the world and interacting with various parts of the game. The minigame launches with a single potion and three reagents unlocked. Every reagent has its own source and flavor, and every potion requires exactly three different and unique reagents.
 
-Mix carefully. A correct recipe unlocks a potion, but you still must take the risk and try it before you will know its true effects. A failed mixture may still teach you something, the best alchemists learn to read the bubbles, the smoke, and the screaming.
+Mix carefully. A correct recipe unlocks a potion, but you still must take the risk and try it before you will know its true effects. A failed mixture may still teach you something, the best alchemists learn to read the bubbles, the smoke, and the screaming from their unpaid lab assistants.
 
 === Brewing Potions
 
@@ -20,7 +20,9 @@ Potions Class consists of three parts:
 * *Potion recipes* - Discoverable combinations of reagents.
 * *Brew slots* - Up to three potions can be brewed or stored at once.
 
-Selecting a known potion will begin brewing it if you have the required reagents and an open brew slot. Brewing takes time, and once started, a potion cannot be canceled. When a potion finishes brewing, selecting it from its brew slot drinks it.
+Selecting a known potion will queue it for brewing it if you have the required reagents. Brewing takes time, and once started, a potion cannot be canceled. Each potion has its own brewing time and discovering new potions always takes 5 minutes of in game time.
+
+When a potion finishes brewing, click it from its brew slot drinks it.
 
 === Discovering Recipes
 
@@ -32,13 +34,15 @@ When experimenting with unknown mixtures, failed attempts can still give hints t
 * Some mixtures contain ingredients that belong together in another potion or even multiple other recipes.
 * A correct mixture unlocks the potion permanently, when you ascend you will hold onto memory of all the potions you have learned.
 
-When you fail to discover a new potion you may be returned some of your reagents to try again with another mix. If you attempt to run the same brewing experiment twice the game will remind you of the previous results.
+_When you fail to discover a new potion you may be returned some of your reagents to try again with another blend. If you attempt to run the same brewing experiment twice the game will remind you of the previous results._
 
 === Potion Misbrews
 
-Most potions have a chance to misbrew. A misbrew consumes the potion and applies the listed negative effect instead of the intended effect. Most potions have a 20% chance of misbrewing though some have different odds. The misbrew chances are calculated on use not when brewed, any potions that effect the chance of misbrew takes that chance into account when consumed.
+Most potions have a chance to misbrew. A misbrew consumes the potion and applies the listed negative effect instead of the intended "positive" effect. Most potions have a 20% chance of misbrewing though some may have different odds. The misbrew chances are calculated on use not when brewed, any potions that affects the chance of misbrewing takes that chance into account when the potion is consumed.
 
 === Potions Class Achievements
+
+Potions Class introduces 4 new achievements that you can earn, these achievements respect the overall mod setting of Shadow or Normal achievements. 
 
 [cols="^1,2,6", options="header"]
 |===
@@ -63,7 +67,9 @@ Most potions have a chance to misbrew. A misbrew consumes the potion and applies
 
 = Spoilers Below
 
-The following sections detail what reagents and potions exist in the minigame, but not how to make those potions. While there is hope that players find the process of discover fun, at least more fun than the garden, the following will let you know what exists in the game. I also understand that many players will want to skip that part and the info below will help.
+The following sections detail what reagents and potions exist in the minigame, however not how to make those potions. While I have a lot of hope that players find the process of discovery fun, at least more fun than mutation discovery in the garden minigame, the following tables let you know what exists. 
+
+I also understand that many players will want to skip that part and the info below will help.
 
 ++++
 <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br>
@@ -71,7 +77,7 @@ The following sections detail what reagents and potions exist in the minigame, b
 
 === Reagents
 
-Reagents are collected by performing actions throughout the game. Once unlocked you will retain knowledge of reagents throughout accessions, however your collected reagents will reset when you ascend.
+Reagents are collected by performing actions throughout the game. Once unlocked you will retain knowledge of reagents throughout accessions, however your collected reagents will reset when you ascend. You may store up to 5 of each type of reagent at a time. 
 
 [cols="^1,2,6", options="header"]
 |===
