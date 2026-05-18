@@ -1,0 +1,426 @@
+= COMING SOON!
+
+== Alchemy Labs Minigame: Potions Class
+
+image::https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg[Potions Class Minigame Demo,link=https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE]
+
+A brief video demo of the Potions Class minigame. Click to view on YouTube.
+
+Reaching level 1 Alchemy Labs unlocks the Potions Class minigame, a bubbling little lesson in questionable chemistry, irresponsible experimentation, and drinking things that absolutely should have been labeled more clearly. Search across Cookie Clicker's world to collect rare reagents, then combine them into powerful potions with helpful effects, risky misbrews, and the occasional horrible mistake.
+
+Potions Class revolves around discovery. Reagents can be found by experiencing the world and interacting with various parts of the game. Every reagent has its own source and flavor, and every potion requires exactly three different reagents.
+
+Mix carefully. A correct recipe unlocks a potion, but you still must take the risk and try it before you will know its true effects. A failed mixture may still teach you something, the best alchemists learn to read the bubbles, the smoke, and the screaming.
+
+=== Brewing Potions
+
+Potions Class consists of three parts:
+
+* *Reagents* - Ingredients gathered from actions throughout Cookie Clicker.
+* *Potion recipes* - Discoverable combinations of reagents.
+* *Brew slots* - Up to three potions can be brewed or stored at once.
+
+Selecting a known potion will begin brewing it if you have the required reagents and an open brew slot. Brewing takes time, and once started, a potion cannot be canceled. When a potion finishes brewing, selecting it from its brew slot drinks it.
+
+=== Discovering Recipes
+
+Each potion recipe uses exactly three unique reagents. Ingredient order does not matter.
+
+When experimenting with unknown mixtures, failed attempts can still give hints to what is still unknown:
+
+* Some mixtures are clearly useless, none of the used reagents pair together in any recipe.
+* Some mixtures contain ingredients that belong together in another potion or even multiple other recipes.
+* A correct mixture unlocks the potion permanently, when you ascend you will hold onto memory of all the potions you have learned.
+
+When you fail to discover a new potion you may be returned some of your reagents to try again with another mix. If you attempt to run the same brewing experiment twice the game will remind you of the previous results.
+
+=== Potion Misbrews
+
+Most potions have a chance to misbrew. A misbrew consumes the potion and applies the listed negative effect instead of the intended effect. Most potions have a 20% chance of misbrewing though some have different odds. The misbrew chances are calculated on use not when brewed, any potions that effect the chance of misbrew takes that chance into account when consumed.
+
+=== Potions Class Achievements
+
+[cols="^1,2,6", options="header"]
+|===
+|Icon |Achievement |Requirement
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1125.png[The whole pantry]
+|*The whole pantry*
+|Unlock all reagents in the Potions Class minigame.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1525.png[The complete works of questionable medicine]
+|*The complete works of questionable medicine*
+|Unlock all potions in the Potions Class minigame.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0026.png[Stir crazy]
+|*Stir crazy*
+|Brew 250 successful potions in the Potions Class minigame.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1325.png[Hoardiculturalist]
+|*Hoardiculturalist*
+|Collect 1000 reagents in the Potions Class minigame.
+|===
+
+= Spoilers Below
+
+The following sections detail what reagents and potions exist in the minigame, but not how to make those potions. While there is hope that players find the process of discover fun, at least more fun than the garden, the following will let you know what exists in the game. I also understand that many players will want to skip that part and the info below will help.
+
+++++
+<br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br>
+++++
+
+=== Reagents
+
+Reagents are collected by performing actions throughout the game. Once unlocked you will retain knowledge of reagents throughout accessions, however your collected reagents will reset when you ascend.
+
+[cols="^1,2,6", options="header"]
+|===
+|Icon |Reagent |How to Find
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1125.png[Nectar of Effort]
+|*Nectar of Effort*
+|Clicking the big cookie will sometimes reward you with the nectar of effort.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3014.png[Dragon Scales]
+|*Dragon Scales*
+|Vigorously petting your dragon has a chance to break off a scale.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0233.png[Golden Flour]
+|*Golden Flour*
+|Golden cookies will occasionally leave behind some of their special flour when collected.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1716.png[Captured Auroras]
+|*Captured Auroras*
+|Swap dragon auras for a chance to capture an aurora.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1412.png[Divine Extraction]
+|*Divine Extraction*
+|Swap gods in the Pantheon for a chance to capture some divine extraction.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1325.png[Rabbit's Foot]
+|*Rabbit's Foot*
+|Collected by clicking on rabbit cookies during Easter.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3203.png[Cat's Whiskers]
+|*Cat's Whiskers*
+|Found on some spooky kitten cookies during the Halloween season.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1606.png[Culture of Time]
+|*Culture of Time*
+|Culture of time is found by advancing through seasons, naturally or artificially. It may also randomly appear as time passes.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2916.png[Pure Cane Sugar]
+|*Pure Cane Sugar*
+|Gain sugar lumps by any means for a chance to find pure cane sugar.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1225.png[Tuft of Reindeer Fur]
+|*Tuft of Reindeer Fur*
+|Each reindeer you find will have a chance to leave you with a tuft of their magical fur.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1614.png[Distilled Greed]
+|*Distilled Greed*
+|Hire brokers, buy, or sell stocks in the Stock Market for a chance to collect distilled greed.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1508.png[Sample of Goo]
+|*Sample of Goo*
+|Each wrinkler popped has a chance to leave behind a sample of, well let's just say “goo”.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1425.png[Wrath Sugar]
+|*Wrath Sugar*
+|Wrath cookies will occasionally leave behind the deep red sugar used in their baking.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1806.png[Magical Blight]
+|*Magical Blight*
+|Experience spell backfires in Grimoire for a chance to capture pure magical blight.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1416.png[Magical Infusion]
+|*Magical Infusion*
+|Successfully cast spells in Grimoire for a chance to harvest magical infusion.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0034.png[Terra]
+|*Terra*
+|Harvesting mature plants and changing soil will leave you with terra.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0413.png[Flower Petals]
+|*Flower Petals*
+|Found by harvesting mature Shimmerlily, Nursetulip, Chimrose, Everdaisy, or any clover variant in the Garden.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0019.png[Roots]
+|*Roots*
+|Found by harvesting mature Cocoroots, Queenbeets, or Duketater in the Garden.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1424.png[Fungus Culture]
+|*Fungus Culture*
+|Found by harvesting any mature fungus in the Garden.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1907.png[Immortal Essence]
+|*Immortal Essence*
+|Found by harvesting any mature immortal plant in the Garden.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1706.png[Extract of Entrepreneurship]
+|*Extract of Entrepreneurship*
+|Performing any actions in the Downline has a chance to reward you with extract of entrepreneurship.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2024.png[Technojuice]
+|*Technojuice*
+|Run programs in the Terminal for a chance to find pure technojuice.
+|===
+
+=== Potions
+
+Potions are unlocked by discovering their three-reagent recipes. Once discovered, they can be brewed whenever the required reagents and an open brew slot are available. Your knowledge of potion recipes retains throughout ascensions.
+
+[cols="^1,2,4,4", options="header"]
+|===
+|Icon |Potion |Effect |Misbrew
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0626.png[Oil of Hephaestus]
+|*Oil of Hephaestus*
+|Clicking is 15% more powerful for 3 minutes.
+|Clicking is 50% less powerful for 10 minutes.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0936.png[Arcana of the Finger]
+|*Arcana of the Finger*
+|Cursors are 20% more effective for 15 minutes.
+|Cursors are 50% less effective for 30 minutes.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1226.png[Tincture of Purpose]
+|*Tincture of Purpose*
+|+30% CpS for 2 minutes.
+|-70% CpS for 10 minutes.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0931.png[Infusion of Chance]
+|*Infusion of Chance*
+|Random drops, including reagents, are 30% more common for 30 minutes.
+|Random drops are 50% less common for an hour.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2325.png[Ointment of Plenty]
+|*Ointment of Plenty*
+|Reagents drop 100% more often for 10 minutes.
+|Reagent drops are 50% less common for 30 minutes.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2226.png[Ether of Serendipity]
+|*Ether of Serendipity*
+|+50% CpS for 1 minute.
+|-50% CpS for 1 minute.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0807.png[Tonic of Ebisu]
+|*Tonic of Ebisu*
+|Golden cookies appear 10% more often for 15 minutes.
+|Golden cookies appear 30% less often for an hour.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0607.png[Distillate of Kala]
+|*Distillate of Kala*
+|Golden cookie effects last 15% longer for 15 minutes.
+|Golden cookie effects last 30% less for 30 minutes.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1026.png[Cordial of Tyche]
+|*Cordial of Tyche*
+|Rare golden cookie chances are increased for 15 minutes.
+|Rare golden cookie chances are decreased for 30 minutes.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1525.png[Vapor of Luck]
+|*Vapor of Luck*
+|Additional golden cookies may randomly appear for 10 minutes.
+|Rare golden cookie chances are decreased for an hour.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0932.png[Ichor of Destiny]
+|*Ichor of Destiny*
+|Causes an uncollected fortune to appear immediately.
+|A fortune you already own is lost and must be collected again.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0934.png[Transmutation of Dough]
+|*Transmutation of Dough*
+|Summon a random golden cookie.
+|A random positive buff is ended immediately.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2326.png[Ember of Dragon Fire]
+|*Ember of Dragon Fire*
+|Golden cookie gains are increased by 10% for an hour.
+|Golden cookie gains are reduced by 30% for an hour.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0929.png[Ambrosia of the Leech]
+|*Ambrosia of the Leech*
+|Wrinkler consumption is increased by 20% for 15 minutes.
+|2 wrinklers explode instantly without giving any cookies in return.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1426.png[Nectar of Summoning]
+|*Nectar of Summoning*
+|Wrinklers spawn 100% faster for 10 minutes.
+|Wrinklers suck 50% less for 30 minutes.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2026.png[Philter of Worms]
+|*Philter of Worms*
+|Summon 6 wrinklers instantly.
+|Wrinklers spawn 50% less often for 15 minutes.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1326.png[Emulsion of Sinful Greed]
+|*Emulsion of Sinful Greed*
+|Your chances of summoning a shiny wrinkler are tripled for 30 minutes.
+|The amount your wrinklers have already sucked is reduced by 20%.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1825.png[Venom of the Basilisk]
+|*Venom of the Basilisk*
+|Wrinklers explode with 10% more cookies for 30 seconds.
+|All wrinklers explode with 10% less cookies instantly.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2225.png[Poison of the Matriarchs]
+|*Poison of the Matriarchs*
+|Summon a random wrath cookie.
+|Golden cookies appear 30% less for 10 minutes.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1826.png[Toxin of Elders]
+|*Toxin of Elders*
+|Wrath cookies appear 20% more often for 10 minutes.
+|Wrath cookies appear 50% less for an hour.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0826.png[Corruption of Sin]
+|*Corruption of Sin*
+|Negative wrath cookie effects are reduced for 30 minutes.
+|Negative wrath cookie effects are increased for an hour.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0407.png[Potion of Gaia]
+|*Potion of Gaia*
+|Plant mutation rate is increased for 15 minutes.
+|20% of your plants die.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1526.png[Precipitate of Chronos]
+|*Precipitate of Chronos*
+|The Garden ticks 10 times.
+|Plant effects are reduced by 50% for 30 minutes.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0426.png[Tears of Landis]
+|*Tears of Landis*
+|Reroll your currently growing sugar lump type.
+|Your current sugar lump is botched and lost.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2025.png[Resin of the Cane]
+|*Resin of the Cane*
+|Your current sugar lump grows 1 hour faster.
+|Your current sugar lump grows 4 hours slower.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0108.png[Vitae of the Mother]
+|*Vitae of the Mother*
+|Milk is 3% more powerful for 15 minutes.
+|Milk is 15% weaker for an hour.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0917.png[Mercury of Age]
+|*Mercury of Age*
+|Grandmas are 25% more effective for 15 minutes.
+|Grandmas are 50% as effective for an hour.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2125.png[Balm of Merlin]
+|*Balm of Merlin*
+|Mana recharges faster for 10 minutes.
+|Mana recharges slower for 20 minutes.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0907.png[Liqueur of Rincewind]
+|*Liqueur of Rincewind*
+|Cast a random Grimoire spell for free.
+|Lose 50% of your current magic.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0926.png[Extract of Cadence]
+|*Extract of Cadence*
+|All existing buffs last 1 minute longer.
+|All existing buff durations are halved.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1925.png[Salve of Fortune]
+|*Salve of Fortune*
+|Potions misbrew 80% less for an hour.
+|This potion does not misbrew.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1726.png[Syrup of Insight]
+|*Syrup of Insight*
+|Highlight two potion ingredients that go together in an unknown potion.
+|Unknown potions take twice as long to discover for an hour.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0326.png[Spirit of Protection]
+|*Spirit of Protection*
+|The Shimmering veil's reinforced membrane has a 90% chance to not shatter for 30 seconds.
+|The Shimmering veil shatters instantly.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1625.png[Shadow of Remorse]
+|*Shadow of Remorse*
+|Remove a random negative buff.
+|Gain a random negative potion effect.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1007.png[Elixir of Chaos]
+|*Elixir of Chaos*
+|Trigger a random potion effect with half the normal misbrew chance.
+|Trigger a random negative potion effect.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0927.png[Serum of Progress]
+|*Serum of Progress*
+|Upgrades are 5% cheaper for 3 minutes.
+|Upgrades are 20% more expensive for an hour.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0926.png[Concoction of the Mason]
+|*Concoction of the Mason*
+|Buildings are 5% cheaper for 3 minutes.
+|Buildings are 20% more expensive for an hour.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0726.png[Bloom of Industry]
+|*Bloom of Industry*
+|Buildings are 10% more effective for 10 minutes.
+|Buildings are 30% less effective for 30 minutes.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1725.png[Blood of the Craftsman]
+|*Blood of the Craftsman*
+|Gain 10 random free buildings that you already own at least one of.
+|Lose 50 random buildings.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0026.png[Concentrate of Saturn]
+|*Concentrate of Saturn*
+|Gain 1 hour of CpS, capped at 8% of your bank.
+|Lose 2 hours of CpS.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1626.png[Essence of Cheer]
+|*Essence of Cheer*
+|Changing seasons is 80% cheaper for 1 minute.
+|Changing seasons is 300% more expensive for 30 minutes.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2126.png[Decoction of Winter]
+|*Decoction of Winter*
+|Reindeer are 25% more common for an hour.
+|Reindeer do not spawn for an hour.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0226.png[Catalyst of Yule]
+|*Catalyst of Yule*
+|Unlock a random seasonal drop.
+|Lose a random seasonal drop.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1926.png[Whisper of Boreas]
+|*Whisper of Boreas*
+|Reindeer gains are increased by 20% for 30 minutes.
+|Reindeer gains are reduced by 50% for an hour.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0126.png[Breath of Growth]
+|*Breath of Growth*
+|Newly started Downline actions last twice as long for 60 seconds.
+|A random Downline action is stopped immediately.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0935.png[Reduction of Silica]
+|*Reduction of Silica*
+|Remove 2 hours of cooldown from Terminal.
+|Add 4 hours of cooldown to Terminal.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0526.png[Draught of Urgency]
+|*Draught of Urgency*
+|Potions brew 25% faster for 2 hours.
+|Potions brew 50% slower for 2 hours.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0707.png[Solvent of Substitution]
+|*Solvent of Substitution*
+|Gain 5 random reagents you have unlocked.
+|Lose 3 random reagents.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0925.png[Unguent of Hades]
+|*Unguent of Hades*
+|Lose 10% of your bank.
+|Gain a sugar lump.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1126.png[Suspension of Hallucinogenic]
+|*Suspension of Hallucinogenic*
+|Double the effectiveness of a random building for 15 minutes.
+|The effectiveness of a random building is reduced by half for an hour.
+|===
