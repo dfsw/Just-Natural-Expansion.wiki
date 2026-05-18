@@ -176,257 +176,357 @@ Reagents are collected by performing actions throughout the game. Once unlocked 
 
 Potions are unlocked by discovering their three-reagent recipes. Once discovered, they can be brewed whenever the required reagents and an open brew slot are available. Your knowledge of potion recipes retains throughout ascensions.
 
-[cols="^1,2,4,4", options="header"]
+[cols="^1,2,^1,^1,4,4", options="header"]
 |===
-|Icon |Potion |Effect |Misbrew
+|Icon |Potion |Brew Time |Misbrew Chance |Effect |Misbrew
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0626.png[Oil of Hephaestus]
 |*Oil of Hephaestus*
+|15 minutes
+|20%
 |Clicking is 15% more powerful for 3 minutes.
 |Clicking is 50% less powerful for 10 minutes.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0936.png[Arcana of the Finger]
 |*Arcana of the Finger*
+|45 minutes
+|20%
 |Cursors are 20% more effective for 15 minutes.
 |Cursors are 50% less effective for 30 minutes.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1226.png[Tincture of Purpose]
 |*Tincture of Purpose*
+|2 hours
+|20%
 |+30% CpS for 2 minutes.
 |-70% CpS for 10 minutes.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0931.png[Infusion of Chance]
 |*Infusion of Chance*
+|45 minutes
+|20%
 |Random drops, including reagents, are 30% more common for 30 minutes.
 |Random drops are 50% less common for an hour.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2325.png[Ointment of Plenty]
 |*Ointment of Plenty*
+|1 hour
+|20%
 |Reagents drop 100% more often for 10 minutes.
 |Reagent drops are 50% less common for 30 minutes.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2226.png[Ether of Serendipity]
 |*Ether of Serendipity*
+|50 minutes
+|50%
 |+50% CpS for 1 minute.
 |-50% CpS for 1 minute.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0807.png[Tonic of Ebisu]
 |*Tonic of Ebisu*
+|1 hour
+|20%
 |Golden cookies appear 10% more often for 15 minutes.
 |Golden cookies appear 30% less often for an hour.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0607.png[Distillate of Kala]
 |*Distillate of Kala*
+|1 hour 30 minutes
+|20%
 |Golden cookie effects last 15% longer for 15 minutes.
 |Golden cookie effects last 30% less for 30 minutes.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1026.png[Cordial of Tyche]
 |*Cordial of Tyche*
+|2 hours
+|20%
 |Rare golden cookie chances are increased for 15 minutes.
 |Rare golden cookie chances are decreased for 30 minutes.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1525.png[Vapor of Luck]
 |*Vapor of Luck*
+|4 hours
+|20%
 |Additional golden cookies may randomly appear for 10 minutes.
 |Rare golden cookie chances are decreased for an hour.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0932.png[Ichor of Destiny]
 |*Ichor of Destiny*
+|45 minutes
+|20%
 |Causes an uncollected fortune to appear immediately.
 |A fortune you already own is lost and must be collected again.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0934.png[Transmutation of Dough]
 |*Transmutation of Dough*
+|3 hours
+|20%
 |Summon a random golden cookie.
 |A random positive buff is ended immediately.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2326.png[Ember of Dragon Fire]
 |*Ember of Dragon Fire*
+|1 hour
+|20%
 |Golden cookie gains are increased by 10% for an hour.
 |Golden cookie gains are reduced by 30% for an hour.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0929.png[Ambrosia of the Leech]
 |*Ambrosia of the Leech*
+|30 minutes
+|20%
 |Wrinkler consumption is increased by 20% for 15 minutes.
 |2 wrinklers explode instantly without giving any cookies in return.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1426.png[Nectar of Summoning]
 |*Nectar of Summoning*
+|25 minutes
+|20%
 |Wrinklers spawn 100% faster for 10 minutes.
 |Wrinklers suck 50% less for 30 minutes.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2026.png[Philter of Worms]
 |*Philter of Worms*
+|1 hour
+|20%
 |Summon 6 wrinklers instantly.
 |Wrinklers spawn 50% less often for 15 minutes.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1326.png[Emulsion of Sinful Greed]
 |*Emulsion of Sinful Greed*
+|4 hours
+|20%
 |Your chances of summoning a shiny wrinkler are tripled for 30 minutes.
 |The amount your wrinklers have already sucked is reduced by 20%.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1825.png[Venom of the Basilisk]
 |*Venom of the Basilisk*
+|30 minutes
+|20%
 |Wrinklers explode with 10% more cookies for 30 seconds.
 |All wrinklers explode with 10% less cookies instantly.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2225.png[Poison of the Matriarchs]
 |*Poison of the Matriarchs*
+|30 minutes
+|20%
 |Summon a random wrath cookie.
 |Golden cookies appear 30% less for 10 minutes.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1826.png[Toxin of Elders]
 |*Toxin of Elders*
+|45 minutes
+|20%
 |Wrath cookies appear 20% more often for 10 minutes.
 |Wrath cookies appear 50% less for an hour.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0826.png[Corruption of Sin]
 |*Corruption of Sin*
+|1 hour 30 minutes
+|20%
 |Negative wrath cookie effects are reduced for 30 minutes.
 |Negative wrath cookie effects are increased for an hour.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0407.png[Potion of Gaia]
 |*Potion of Gaia*
+|1 hour
+|20%
 |Plant mutation rate is increased for 15 minutes.
 |20% of your plants die.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1526.png[Precipitate of Chronos]
 |*Precipitate of Chronos*
+|2 hours
+|20%
 |The Garden ticks 10 times.
 |Plant effects are reduced by 50% for 30 minutes.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0426.png[Tears of Landis]
 |*Tears of Landis*
+|6 hours
+|20%
 |Reroll your currently growing sugar lump type.
 |Your current sugar lump is botched and lost.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2025.png[Resin of the Cane]
 |*Resin of the Cane*
+|8 hours
+|20%
 |Your current sugar lump grows 1 hour faster.
 |Your current sugar lump grows 4 hours slower.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0108.png[Vitae of the Mother]
 |*Vitae of the Mother*
+|3 hours
+|20%
 |Milk is 3% more powerful for 15 minutes.
 |Milk is 15% weaker for an hour.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0917.png[Mercury of Age]
 |*Mercury of Age*
+|1 hour
+|20%
 |Grandmas are 25% more effective for 15 minutes.
 |Grandmas are 50% as effective for an hour.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2125.png[Balm of Merlin]
 |*Balm of Merlin*
+|1 hour
+|20%
 |Mana recharges faster for 10 minutes.
 |Mana recharges slower for 20 minutes.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0907.png[Liqueur of Rincewind]
 |*Liqueur of Rincewind*
+|3 hours
+|20%
 |Cast a random Grimoire spell for free.
 |Lose 50% of your current magic.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0926.png[Extract of Cadence]
 |*Extract of Cadence*
+|50 minutes
+|20%
 |All existing buffs last 1 minute longer.
 |All existing buff durations are halved.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1925.png[Salve of Fortune]
 |*Salve of Fortune*
+|1 hour
+|0%
 |Potions misbrew 80% less for an hour.
 |This potion does not misbrew.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1726.png[Syrup of Insight]
 |*Syrup of Insight*
+|45 minutes
+|20%
 |Highlight two potion ingredients that go together in an unknown potion.
 |Unknown potions take twice as long to discover for an hour.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0326.png[Spirit of Protection]
 |*Spirit of Protection*
+|20 minutes
+|20%
 |The Shimmering veil's reinforced membrane has a 90% chance to not shatter for 30 seconds.
 |The Shimmering veil shatters instantly.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1625.png[Shadow of Remorse]
 |*Shadow of Remorse*
+|1 hour 30 minutes
+|20%
 |Remove a random negative buff.
 |Gain a random negative potion effect.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1007.png[Elixir of Chaos]
 |*Elixir of Chaos*
+|50 minutes
+|10%
 |Trigger a random potion effect with half the normal misbrew chance.
 |Trigger a random negative potion effect.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0927.png[Serum of Progress]
 |*Serum of Progress*
+|30 minutes
+|20%
 |Upgrades are 5% cheaper for 3 minutes.
 |Upgrades are 20% more expensive for an hour.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0926.png[Concoction of the Mason]
 |*Concoction of the Mason*
+|15 minutes
+|20%
 |Buildings are 5% cheaper for 3 minutes.
 |Buildings are 20% more expensive for an hour.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0726.png[Bloom of Industry]
 |*Bloom of Industry*
+|1 hour
+|20%
 |Buildings are 10% more effective for 10 minutes.
 |Buildings are 30% less effective for 30 minutes.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1725.png[Blood of the Craftsman]
 |*Blood of the Craftsman*
+|4 hours 30 minutes
+|25%
 |Gain 10 random free buildings that you already own at least one of.
 |Lose 50 random buildings.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0026.png[Concentrate of Saturn]
 |*Concentrate of Saturn*
+|2 hours 30 minutes
+|20%
 |Gain 1 hour of CpS, capped at 8% of your bank.
 |Lose 2 hours of CpS.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1626.png[Essence of Cheer]
 |*Essence of Cheer*
+|1 hour
+|20%
 |Changing seasons is 80% cheaper for 1 minute.
 |Changing seasons is 300% more expensive for 30 minutes.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2126.png[Decoction of Winter]
 |*Decoction of Winter*
+|15 minutes
+|20%
 |Reindeer are 25% more common for an hour.
 |Reindeer do not spawn for an hour.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0226.png[Catalyst of Yule]
 |*Catalyst of Yule*
+|1 hour
+|20%
 |Unlock a random seasonal drop.
 |Lose a random seasonal drop.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1926.png[Whisper of Boreas]
 |*Whisper of Boreas*
+|45 minutes
+|20%
 |Reindeer gains are increased by 20% for 30 minutes.
 |Reindeer gains are reduced by 50% for an hour.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0126.png[Breath of Growth]
 |*Breath of Growth*
+|25 minutes
+|20%
 |Newly started Downline actions last twice as long for 60 seconds.
 |A random Downline action is stopped immediately.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0935.png[Reduction of Silica]
 |*Reduction of Silica*
+|45 minutes
+|20%
 |Remove 2 hours of cooldown from Terminal.
 |Add 4 hours of cooldown to Terminal.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0526.png[Draught of Urgency]
 |*Draught of Urgency*
+|30 minutes
+|20%
 |Potions brew 25% faster for 2 hours.
 |Potions brew 50% slower for 2 hours.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0707.png[Solvent of Substitution]
 |*Solvent of Substitution*
+|1 hour
+|20%
 |Gain 5 random reagents you have unlocked.
 |Lose 3 random reagents.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0925.png[Unguent of Hades]
 |*Unguent of Hades*
+|3 hours
+|10%
 |Lose 10% of your bank.
 |Gain a sugar lump.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1126.png[Suspension of Hallucinogenic]
 |*Suspension of Hallucinogenic*
+|25 minutes
+|20%
 |Double the effectiveness of a random building for 15 minutes.
 |The effectiveness of a random building is reduced by half for an hour.
 |===
