@@ -8,7 +8,7 @@ A brief video demo of the Potions Class minigame. Click to view on YouTube.
 
 Reaching level 1 Alchemy Labs unlocks the Potions Class minigame, a bubbling little lesson in questionable chemistry, irresponsible experimentation, and drinking things that absolutely should have been labeled more clearly. Search across Cookie Clicker's world to collect rare reagents, then combine them into powerful potions with helpful effects, risky misbrews, and the occasional horrible mistake.
 
-Potions Class revolves not just around discovery but leveraging your potion making skills to build better combos or bend the physics of the game to your demand. Reagents can be found by experiencing the world and interacting with various parts of the game. The minigame launches with a single potion and three reagents unlocked. Every reagent has its own source and flavor, and every potion requires exactly three different and unique reagents.
+Potions Class revolves not just around discovery but leveraging your potion making skills to build better combos or bend the physics of the game to your demand. Reagents can be found by experiencing the world and interacting with various parts of the game. The minigame launches with a single potion and three reagents unlocked. Every reagent has its own source and every potion requires exactly three different and unique reagents.
 
 Mix carefully. A correct recipe unlocks a potion, but you still must take the risk and try it before you will know its true effects. A failed mixture may still teach you something, the best alchemists learn to read the bubbles, the smoke, and the screaming from their unpaid lab assistants.
 
