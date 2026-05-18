@@ -30,8 +30,9 @@ You can find [>>installation directions here.<<](https://github.com/dfsw/Just-Na
 * Puzzle Packs
     * [Mysteries of the Cookie Age](https://github.com/dfsw/Just-Natural-Expansion/wiki/Mysteries-of-the-Cookie-Age)
 * [Minigames](https://github.com/dfsw/Just-Natural-Expansion/wiki/Minigames)
-    * [Javascript Console: Terminal](https://github.com/dfsw/Just-Natural-Expansion/wiki/Javascript-Console-Minigame-Terminal)
+    * [Alchemy Lab: Potions Class](https://github.com/dfsw/Just-Natural-Expansion/wiki/Alchemy-Labs-Minigame-Potion-Class)
     * [Fractal Engine: Downline](https://github.com/dfsw/Just-Natural-Expansion/wiki/Fractal-Engine-Minigame-Downline)
+    * [Javascript Console: Terminal](https://github.com/dfsw/Just-Natural-Expansion/wiki/Javascript-Console-Minigame-Terminal)
 * [Official Discord Server](https://github.com/dfsw/Just-Natural-Expansion/wiki/JNE-Discord-Server)
 * [Version History](https://github.com/dfsw/Just-Natural-Expansion/wiki/Version-History)
 
