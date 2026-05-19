@@ -1,5 +1,5 @@
 == Alchemy Labs Minigame: Potions Class
-image::https://img.youtube.com/vi/xqo0uBV_0eg/0.jpg[Potions Class Minigame Demo,link=https://www.youtube.com/watch?v= xqo0uBV_0eg]
+image::https://img.youtube.com/vi/xqo0uBV_0eg/0.jpg[Potions Class Minigame Demo,link=https://www.youtube.com/watch?v=xqo0uBV_0eg]
 
 A brief video demo of the Potions Class minigame. Click to view on YouTube.
 
