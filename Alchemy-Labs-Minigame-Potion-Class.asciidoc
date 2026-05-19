@@ -1,8 +1,6 @@
-= COMING SOON!
-
 == Alchemy Labs Minigame: Potions Class
 
-image::https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg[Potions Class Minigame Demo,link=https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE]
+image::https://img.youtube.com/vi/K8FsrAiUw_c/0.jpg[Potions Class Minigame Demo,link=https://www.youtube.com/watch?v=K8FsrAiUw_c]
 
 A brief video demo of the Potions Class minigame. Click to view on YouTube.
 
