@@ -13,7 +13,7 @@ Just Natural Expansion Seeks to complete the 20 mini games for Cookie Clicker un
 7. [Temples - Vanilla Pantheon](https://cookieclicker.wiki.gg/wiki/Minigames#Pantheon)
 8. [Wizard Towers - Vanilla Grimoire](https://cookieclicker.wiki.gg/wiki/Minigames#Grimoire)
 9. Shipments - JNE Planned
-10. Alchemy Labs - **JNE Potions Class (In Development)** 
+10. [Alchemy Labs - JNE Potions Class](https://github.com/dfsw/Just-Natural-Expansion/wiki/Alchemy-Labs-Minigame-Potion-Class)
 11. [Portals - Vanilla Dungeons (In Development)](https://cookieclicker.wiki.gg/wiki/Dungeons)
 12. Time Machines
 13. Antimatter Condensers
