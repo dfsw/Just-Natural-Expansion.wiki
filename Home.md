@@ -4,7 +4,7 @@ Here you will find all the compiled information available on Just Natural Expans
 
 You can find [>>installation directions here.<<](https://github.com/dfsw/Just-Natural-Expansion/wiki/Installation-Directions)
 
-Frequently asked questions:
+**Frequently asked questions:**
 1. [When should I begin using Just Natural Expansion](https://github.com/dfsw/Just-Natural-Expansion/wiki/When-to-install-Just-Natural-Expansion)
 
 # Content 
