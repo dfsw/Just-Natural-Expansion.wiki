@@ -4,6 +4,11 @@ Here you will find all the compiled information available on Just Natural Expans
 
 You can find [>>installation directions here.<<](https://github.com/dfsw/Just-Natural-Expansion/wiki/Installation-Directions)
 
+Frequently asked questions:
+1. [When should I begin using Just Natural Expansion](https://github.com/dfsw/Just-Natural-Expansion/wiki/When-to-install-Just-Natural-Expansion)
+
+# Content 
+
 * Achievements
     * [Challenge Achievements](https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements#challenge-achievements)
     * [Vanilla Minigame Achievements](https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements#minigame-achievements)
@@ -33,6 +38,9 @@ You can find [>>installation directions here.<<](https://github.com/dfsw/Just-Na
     * [Alchemy Lab: Potions Class](https://github.com/dfsw/Just-Natural-Expansion/wiki/Alchemy-Labs-Minigame-Potion-Class)
     * [Fractal Engine: Downline](https://github.com/dfsw/Just-Natural-Expansion/wiki/Fractal-Engine-Minigame-Downline)
     * [Javascript Console: Terminal](https://github.com/dfsw/Just-Natural-Expansion/wiki/Javascript-Console-Minigame-Terminal)
+
+# Information 
+
 * [Official Discord Server](https://github.com/dfsw/Just-Natural-Expansion/wiki/JNE-Discord-Server)
 * [Version History](https://github.com/dfsw/Just-Natural-Expansion/wiki/Version-History)
 
