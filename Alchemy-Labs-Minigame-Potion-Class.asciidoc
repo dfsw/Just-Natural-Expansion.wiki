@@ -114,7 +114,7 @@ Reagents are collected by performing actions throughout the game. Once unlocked 
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2916.png[Pure Cane Sugar]
 |*Pure Cane Sugar*
-|Gain sugar lumps by any means for a chance to find pure cane sugar.
+|Gain or spend sugar lumps through any manner for a chance to find pure cane sugar..
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1225.png[Tuft of Reindeer Fur]
 |*Tuft of Reindeer Fur*
@@ -188,8 +188,8 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |*Arcana of the Finger*
 |45 minutes
 |20%
-|Cursors are 20% more effective for 15 minutes.
-|Cursors are 50% less effective for 30 minutes.
+|Cursors are 20% more effective for the next 15 minutes.
+|Cursors are 50% less effective for the next 30 minutes.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1226.png[Tincture of Purpose]
 |*Tincture of Purpose*
@@ -202,15 +202,15 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |*Infusion of Chance*
 |45 minutes
 |20%
-|Random drops, including reagents, are 30% more common for 30 minutes.
+|Random drops (including reagents) are 30% more common for 30 minutes.
 |Random drops are 50% less common for an hour.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2325.png[Ointment of Plenty]
 |*Ointment of Plenty*
 |1 hour
 |20%
-|Reagents drop 100% more often for 10 minutes.
-|Reagent drops are 50% less common for 30 minutes.
+|Reagents drop 100% more often for the next 10 minutes.
+|Reagent drops are 50% less common for the next 30 minutes.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2226.png[Ether of Serendipity]
 |*Ether of Serendipity*
@@ -244,7 +244,7 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |*Vapor of Luck*
 |4 hours
 |20%
-|Additional golden cookies may randomly appear for 10 minutes.
+|Additional golden cookies may randomly appear for the next 10 minutes.
 |Rare golden cookie chances are decreased for an hour.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0932.png[Ichor of Destiny]
@@ -272,8 +272,8 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |*Ambrosia of the Leech*
 |30 minutes
 |20%
-|Wrinkler consumption is increased by 20% for 15 minutes.
-|2 wrinklers explode instantly without giving any cookies in return.
+|Wrinkler consumption increased by 20% for 15 minutes.
+|2 wrinklers explode instantly while not giving any cookies in return.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1426.png[Nectar of Summoning]
 |*Nectar of Summoning*
@@ -287,13 +287,13 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |1 hour
 |20%
 |Summon 6 wrinklers instantly.
-|Wrinklers spawn 50% less often for 15 minutes.
+|Wrinklers spawn 50% less often for the next 15 minutes.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1326.png[Emulsion of Sinful Greed]
 |*Emulsion of Sinful Greed*
 |4 hours
 |20%
-|Your chances of summoning a shiny wrinkler are tripled for 30 minutes.
+|Your chances of summoning a shiny wrinkler are tripled for the next 30 minutes.
 |The amount your wrinklers have already sucked is reduced by 20%.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1825.png[Venom of the Basilisk]
@@ -308,7 +308,7 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |30 minutes
 |20%
 |Summon a random wrath cookie.
-|Golden cookies appear 30% less for 10 minutes.
+|Golden cookies appear 30% less for the next 10 minutes.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1826.png[Toxin of Elders]
 |*Toxin of Elders*
@@ -321,8 +321,8 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |*Corruption of Sin*
 |1 hour 30 minutes
 |20%
-|Negative wrath cookie effects are reduced for 30 minutes.
-|Negative wrath cookie effects are increased for an hour.
+|Negative wrath cookie effects reduced for 30 minutes.
+|Negative wrath cookie effects increased for an hour.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0407.png[Potion of Gaia]
 |*Potion of Gaia*
@@ -382,16 +382,16 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0926.png[Extract of Cadence]
 |*Extract of Cadence*
-|50 minutes
+|90 minutes
 |20%
-|All existing buffs last 1 minute longer.
+|All existing buff durations are tripled up to a maximum of 1 minute longer.
 |All existing buff durations are halved.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1925.png[Salve of Fortune]
 |*Salve of Fortune*
 |1 hour
 |0%
-|Potions misbrew 80% less for an hour.
+|Potions misbrew 80% less for the next hour.
 |This potion does not misbrew.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1726.png[Syrup of Insight]
@@ -399,28 +399,28 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |45 minutes
 |20%
 |Highlight two potion ingredients that go together in an unknown potion.
-|Unknown potions take twice as long to discover for an hour.
+|Unknown potions take twice as long to discover for the next hour.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0326.png[Spirit of Protection]
 |*Spirit of Protection*
 |20 minutes
 |20%
-|The Shimmering veil's reinforced membrane has a 90% chance to not shatter for 30 seconds.
-|The Shimmering veil shatters instantly.
+|The shimmering veil's reinforced membrane has a 90% chance to not shatter for the next 30 seconds.
+|The shimmering veil shatters instantly.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1625.png[Shadow of Remorse]
 |*Shadow of Remorse*
-|1 hour 30 minutes
+|90 minutes
 |20%
 |Remove a random negative buff.
 |Gain a random negative potion effect.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1007.png[Elixir of Chaos]
 |*Elixir of Chaos*
-|50 minutes
+|30 minutes
 |10%
-|Trigger a random potion effect with half the normal misbrew chance.
-|Trigger a random negative potion effect.
+|A completely random potion effect with half the normal misbrew chance. This may trigger a potion you have not yet discovered.
+|A random negative potion effect.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0927.png[Serum of Progress]
 |*Serum of Progress*
@@ -447,7 +447,7 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |*Blood of the Craftsman*
 |4 hours 30 minutes
 |25%
-|Gain 10 random free buildings that you already own at least one of.
+|Gain 10 random free buildings (that you already own at least one of).
 |Lose 50 random buildings.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0026.png[Concentrate of Saturn]
@@ -461,15 +461,15 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |*Essence of Cheer*
 |1 hour
 |20%
-|Changing seasons is 80% cheaper for 1 minute.
-|Changing seasons is 300% more expensive for 30 minutes.
+|Changing seasons is 80% cheaper for the next minute, and 5 seasons previously switched this ascension are forgotten.
+|Changing seasons is 300% more expensive for the next 30 minutes.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2126.png[Decoction of Winter]
 |*Decoction of Winter*
 |15 minutes
 |20%
-|Reindeer are 25% more common for an hour.
-|Reindeer do not spawn for an hour.
+|Reindeer are 25% more common for the next hour.
+|Reindeer do not spawn for the next hour.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0226.png[Catalyst of Yule]
 |*Catalyst of Yule*
@@ -490,21 +490,21 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |25 minutes
 |20%
 |Newly started Downline actions last twice as long for 60 seconds.
-|A random Downline action is stopped immediately.
+|A random downline action is stopped immediately.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0935.png[Reduction of Silica]
 |*Reduction of Silica*
 |45 minutes
 |20%
-|Remove 2 hours of cooldown from Terminal.
-|Add 4 hours of cooldown to Terminal.
+|Remove 2 hours of cooldown from terminal.
+|Adds 4 hours of cooldown to terminal.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0526.png[Draught of Urgency]
 |*Draught of Urgency*
 |30 minutes
 |20%
-|Potions brew 25% faster for 2 hours.
-|Potions brew 50% slower for 2 hours.
+|Potions brew 25% faster for the next 2 hours.
+|Potions brew 50% slower for the next 2 hours.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0707.png[Solvent of Substitution]
 |*Solvent of Substitution*
@@ -524,6 +524,6 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |*Suspension of Hallucinogenic*
 |25 minutes
 |20%
-|Double the effectiveness of a random building for 15 minutes.
-|The effectiveness of a random building is reduced by half for an hour.
+|Doubles the effectiveness of a random building for the next 15 minutes.
+|The effectiveness of a random building is reduced by half for the next hour.
 |===
