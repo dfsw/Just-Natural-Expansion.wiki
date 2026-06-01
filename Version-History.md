@@ -1,5 +1,32 @@
 ## Changelog
 
+
+### Version 0.5.2
+* Fixed a bug in Potions Class that could allow you to get a 6th reagent if you had unused items in the brew area.
+* Fixed a bug in Potions Class that could forget a discovered potion if a save was reloaded while it was in a "use to discover" state.
+* Tweaked multiple reagent drop rates, mostly to be more generous.
+* Tweaked some potion brew times; this wasn't as generous.
+* Drop conditions for the Pure Cane Sugar reagent have been updated.
+* The total number of potions consumed now appears in the Potions Class UI.
+* The "unknown potions you can make with current reagents" label now properly understands discovered but unused potions.
+* Essence of Cheer potion is now neater and more interesting.
+* Extract of Cadence is now a bit less overpowered, but still crazy strong.
+* Fixed a bug with Reduction of Silica that caused terminal cooldown to be cancelled instead of reduced.
+* Slimy Pheromones heavenly upgrade has been slightly nerfed.
+* Downline prestige speed-up has been toned down a little.
+* Downline now shows bar direction hint indicators to give an idea of rise/fall.
+* Downline now provides 1 action slot per level up to level 10, with a minimum of 3 slots.
+* Fixed a bug that could forget the purchased status of plant heavenly upgrades.
+* Fixed an ascension-related exploit for Morroween.
+* Fixed a bug that could prevent some reindeer-related achievements from being awarded.
+* Mod upgrades now count toward vanilla "total number of upgrades owned" achievements.
+* Additional bug fixes and stability improvements.
+
+### **Major Version 0.5.0 - Potions Class, an Alchemy Labs Minigame**
+* Introducing the third new Just Natural Expansion minigame! Enter the [Alchemy Labs Potions Class](https://github.com/dfsw/Just-Natural-Expansion/wiki/Alchemy-Labs-Minigame-Potion-Class) and learn to gather rare reagents, brew powerful potions, and discover dozens of strange new recipes. Search throughout the world for more than 20 exotic ingredients, experiment with unusual mixtures, and uncover an entirely new branch of cookie science. Potions Class unlocks at level 1 Alchemy Labs when minigames are enabled in the Options menu.
+* Terminal minigame support for Potions Class. 
+* For a certain Mysteries of the Cookie Age puzzle "heart" now accepts two different meanings, thank you for the feedback!
+
 ### Version 0.4.5
 * Fixed a bug in Downline that would pretty much always give a user 10 action slots regardless of building level.  
 * Downline now supports Reality Bending for a 1/10th Supreme Intellect bonus to its gameplay. 
