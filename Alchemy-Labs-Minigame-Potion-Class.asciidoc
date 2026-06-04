@@ -55,7 +55,7 @@ Potions Class introduces 4 new achievements that you can earn, these achievement
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0026.png[Stir crazy]
 |*Stir crazy*
-|Brew 250 successful potions in the Potions Class minigame.
+|Consume 250 successful potions in the Potions Class minigame.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1325.png[Hoardiculturalist]
 |*Hoardiculturalist*
