@@ -39,7 +39,7 @@ You can find [>>installation directions here.<<](https://github.com/dfsw/Just-Na
     * [Fractal Engine: Downline](https://github.com/dfsw/Just-Natural-Expansion/wiki/Fractal-Engine-Minigame-Downline)
     * [Javascript Console: Terminal](https://github.com/dfsw/Just-Natural-Expansion/wiki/Javascript-Console-Minigame-Terminal)
 * Holiday Seasons
-    * Lunar New Year
+    * [Lunar New Year](https://github.com/dfsw/Just-Natural-Expansion/wiki/Lunar-New-Year)
 
 # Information 
 
