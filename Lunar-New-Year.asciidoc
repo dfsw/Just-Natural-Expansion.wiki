@@ -6,8 +6,6 @@ The Lunar New Year is a special holiday season in Just Natural Expansion, celebr
 
 Lunar New Year can be triggered manually by purchasing the Lunar biscuit upgrade (With Season Switcher purchased), or it occurs automatically during the real-world Lunar New Year period in January or February (depending on the lunar cycle). 
 
-Each season features a randomly selected zodiac animal that determines the season's buff effects. The zodiac year is randomly selected based on the number of times seasons have been changed as well as your game seed, meaning it cannot be changed with savescumming. The zodiac year will remain in effect for the entire length of the holiday. Restarting the season will randomly select a new zodiac. 
-
 === Lanterns
 
 Lanterns are one of the features of the Lunar New Year season. These glowing red lanterns float upward from the bottom of the screen, swaying gently as they rise. Click them before they fade away to collect a reward. Lanterns will play a meditation bell sound if you have a sound for golden cookies selected in the Cookie Sound Selector (vanilla heavenly upgrade).
@@ -16,9 +14,11 @@ Lanterns are one of the features of the Lunar New Year season. These glowing red
 * *Reward* - Clicking a lantern grants cookies equal to 1 minute of CpS (minimum 168 cookies).
 * *Appearance* - There are three different lantern designs to discover.
 
-=== Zodiac Animals
+=== Zodiacs
 
 Each Lunar New Year season is ruled by one of twelve zodiac animals. The zodiac is determined randomly when the season begins and remains constant for that season's duration. Each animal provides a unique buff effect that applies throughout the season.
+
+Each season features a randomly selected zodiac animal that determines the season's buff effects. The zodiac year is randomly selected based on the number of times seasons have been changed as well as your game seed, meaning it cannot be changed with savescumming. The zodiac year will remain in effect for the entire length of the holiday. Restarting the season will randomly select a new zodiac. 
 
 [cols="^1,2", options="header"]
 |===
