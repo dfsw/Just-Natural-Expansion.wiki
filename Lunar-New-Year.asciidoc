@@ -1,0 +1,122 @@
+== COMING SOON!
+
+== Lunar New Year Season
+
+The Lunar New Year is a special holiday season in Just Natural Expansion, celebrating the traditional Chinese New Year with floating lanterns, zodiac blessings, and festive prosperity. During this season, glowing lanterns rise across the screen, each carrying cookies(and good fortune). The year is ruled by one of twelve zodiac animals, each bestowing unique blessings upon your bakery.
+
+Lunar New Year can be triggered manually by purchasing the Lunar biscuit upgrade (With Season Switcher purchased), or it occurs automatically during the real-world Lunar New Year period in January or February (depending on the lunar cycle). 
+
+Each season features a randomly selected zodiac animal that determines the season's buff effects. The zodiac year is randomly selected based on the number of times seasons have been changed as well as your game seed, meaning it cannot be changed with savescumming. The zodiac year will remain in effect for the entire length of the holiday. Restarting the season will randomly select a new zodiac. 
+
+=== Lanterns
+
+Lanterns are one of the features of the Lunar New Year season. These glowing red lanterns float upward from the bottom of the screen, swaying gently as they rise. Click them before they fade away to collect a reward. Lanterns will play a meditation bell sound if you have a sound for golden cookies selected in the Cookie Sound Selector (vanilla heavenly upgrade).
+
+* *Spawn time* - Lanterns spawn every few minutes, and can be affected by zodiac effects, potions, and Selebrak, Spirit of Festivities.
+* *Reward* - Clicking a lantern grants cookies equal to 1 minute of CpS (minimum 168 cookies).
+* *Appearance* - There are three different lantern designs to discover.
+
+=== Zodiac Animals
+
+Each Lunar New Year season is ruled by one of twelve zodiac animals. The zodiac is determined randomly when the season begins and remains constant for that season's duration. Each animal provides a unique buff effect that applies throughout the season.
+
+[cols="^1,2", options="header"]
+|===
+|Zodiac Year |Zodiac Effect
+
+|Rat
+|*Random Drops are 15% more common*
+
+|Ox
+|*Buildings and Upgrades are 5% cheaper*
+
+|Tiger
+|*Clicking is 10% more powerful*
+
+|Rabbit
+|*Kittens are 1% more effective*
+
+|Dragon
+|*Golden Cookies have a small chance to award a Dragon Flight*
+
+|Snake
+|*Wrinklers' appetite is 5% greater*
+
+|Horse
+|*Golden Cookies have a small chance to award a Dragon Harvest*
+
+|Sheep
+|*Lanterns move 50% slower*
+
+|Monkey
+|*Lanterns move 20% slower, are 20% more valuable, and appear 20% more often*
+
+|Rooster
+|*Lanterns are 50% more valuable*
+
+|Dog
+|*Lanterns appear 50% more often*
+
+|Pig
+|*Golden Cookies appear 7% more often*
+|===
+
+=== Automatic Activation
+
+Lunar New Year activates automatically during the real world Lunar New Year period. The game calculates the approximate date using the Metonic cycle, which means it will not always be accurate to the day but will generally be close. 
+
+* *Season window* - 3 days before and 3 days after the calculated Lunar New Year date
+* *Valentine's handling* - If the Lunar New Year window overlaps with Cookie Clickers Valentine's Season (February 10-15), the season window shifts to avoid conflict and Valentines day will begin and end as expected. 
+
+The automatic activation can be disabled by turning off the Extra Seasons mod setting.
+
+=== Lunar New Year Achievements
+
+Lunar New Year introduces 3 new achievements that you can earn. These achievements respect the overall mod setting of Shadow or Normal achievements.
+
+[cols="^1,2,6", options="header"]
+|===
+|Icon |Achievement |Requirement
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0912.png[Yi Lu Fa]
+|*Yi Lu Fa*
+|Click 168 lanterns across all ascensions.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1216.png[For My Whole Life]
+|*For My Whole Life*
+|Click 1,314 lanterns across all ascensions.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1011.png[Everything Everywhere All at Once]
+|*Everything Everywhere All at Once*
+|Experience every Lunar Zodiac for at least 2 hours continuously.
+|===
+
+=== Mini Game Interactions
+
+Two potions from https://github.com/dfsw/Just-Natural-Expansion/wiki/Alchemy-Labs-Minigame-Potion-Class[Potions Class] have been updated to also effect lanterns 
+
+* *Decoction of Winter* - Increases Reindeer and lantern spawn rate by 25% (or decreases by 100% if misbrewed)
+* *Whisper of Boreas* - Increases Reindeer and lantern rewards by 20% (or decreases by 50% if misbrewed)
+
+Switching to the Lunar New Year season has also been added to https://github.com/dfsw/Just-Natural-Expansion/wiki/Javascript-Console-Minigame-Terminal[Terminal Minigame]
+
+=== Selebrak, Spirit of Festivities
+
+Selebrak is the seasons god in the Pantheon. When slotted, Selebrak boosts Lunar New Year effects but also increases the cost of switching seasons. The higher the god level, the stronger the zodiac buffs but the lower the season switch penalty.
+
+[cols="^1,2,6", options="header"]
+|===
+|Slot|Zodiac Effect Boost |Lantern Spawn Rate
+
+|Diamond slot
+|+10% zodiac effect strength
+|15% faster lantern spawns
+
+|Ruby slot
+|+6% zodiac effect strength
+|10% faster lantern spawns
+
+|Jade slot
+|+3% zodiac effect strength
+|5% faster lantern spawns
+|===
