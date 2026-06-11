@@ -1,22 +1,20 @@
 == Lunar New Year Season
 
-The Lunar New Year is a special holiday season in Just Natural Expansion, celebrating the traditional Chinese New Year with floating lanterns, zodiac blessings, and festive prosperity. During this season, glowing lanterns rise across the screen, each carrying cookies(and good fortune). The year is ruled by one of twelve zodiac animals, each bestowing unique blessings upon your bakery.
+Lunar New Year is a special holiday season in Just Natural Expansion, celebrating the traditional Chinese New Year with floating lanterns, zodiac blessings, and all the festive prosperity that makes this holiday so special across the world. During this season, glowing lanterns rise across the screen, each carrying cookies(and good fortune). The year is governed by one of twelve zodiac animals, each bestowing unique blessings upon your bakery.
 
 Lunar New Year can be triggered manually by purchasing the Lunar biscuit upgrade (With Season Switcher purchased), or it occurs automatically during the real-world Lunar New Year period in January or February (depending on the lunar cycle). 
 
 === Lanterns
 
-Lanterns are one of the features of the Lunar New Year season. These glowing red lanterns float upward from the bottom of the screen, swaying gently as they rise. Click them before they fade away to collect a reward. Lanterns will play a meditation bell sound if you have a sound for golden cookies selected in the Cookie Sound Selector (vanilla heavenly upgrade).
+Lanterns are one of the core features of Lunar New Year. These glowing red lanterns float upward from the bottom of the screen, swaying gently as they rise, think of them like vertical reindeer during the Christmas Season. Click them before they fade away to collect some cookies for your quickness. Lantern spawning will play a meditation bell sound if you have a sound for golden cookies selected in the Cookie Sound Selector (vanilla heavenly upgrade).
 
-* *Spawn time* - Lanterns spawn every few minutes, and can be affected by zodiac effects, potions, and Selebrak, Spirit of Festivities.
-* *Reward* - Clicking a lantern grants cookies equal to 1 minute of CpS (minimum 168 cookies).
-* *Appearance* - There are three different lantern designs to discover.
+Lanterns spawn every few minutes, and their timing can be affected by zodiac effects, potions, and even Selebrak the Spirit of Festivities. Clicking a lantern grants cookies equal to 1 minute of CpS (minimum 168 cookies). There are three different lantern designs to discover.
 
 === Zodiacs
 
-Each Lunar New Year season is ruled by one of twelve zodiac animals. The zodiac is determined randomly when the season begins and remains constant for that season's duration. Each animal provides a unique buff effect that applies throughout the season.
+Each Lunar New Year season is ruled by one of twelve zodiac animals. The zodiac is determined randomly when the season begins and remains constant for that season's duration. Each animal/year provides a unique buff effect that applies over the course of the season.
 
-Each season features a randomly selected zodiac animal that determines the season's buff effects. The zodiac year is randomly selected based on the number of times seasons have been changed as well as your game seed, meaning it cannot be changed with savescumming. The zodiac year will remain in effect for the entire length of the holiday. Restarting the season will randomly select a new zodiac. 
+The zodiac year is randomly selected based on the number of times seasons have been changed as well as your game seed, meaning it cannot be changed with savescumming. The zodiac year will remain in effect for the entire length of the holiday. Restarting the season will randomly select a new zodiac. 
 
 [cols="^1,2", options="header"]
 |===
@@ -59,18 +57,18 @@ Each season features a randomly selected zodiac animal that determines the seaso
 |*Golden Cookies appear 7% more often*
 |===
 
-=== Automatic Activation
+=== Activation
 
 Lunar New Year activates automatically during the real world Lunar New Year period. The game calculates the approximate date using the Metonic cycle, which means it will not always be accurate to the day but will generally be close. 
 
 * *Season window* - 3 days before and 3 days after the calculated Lunar New Year date
 * *Valentine's handling* - If the Lunar New Year window overlaps with Cookie Clickers Valentine's Season (February 10-15), the season window shifts to avoid conflict and Valentines day will begin and end as expected. 
 
-The automatic activation can be disabled by turning off the Extra Seasons mod setting.
+Automatic activation can be disabled by turning off the Extra Seasons mod setting. When activated the season can be switched using the Season Switcher assuming you own the upgrade. 
 
 === Lunar New Year Achievements
 
-Lunar New Year introduces 3 new achievements that you can earn. These achievements respect the overall mod setting of Shadow or Normal achievements.
+Lunar New Year introduces 3 new achievements. These achievements respect the overall mod setting of Shadow or Normal achievements.
 
 [cols="^1,2,6", options="header"]
 |===
@@ -100,7 +98,7 @@ Switching to the Lunar New Year season has also been added to https://github.com
 
 === Selebrak, Spirit of Festivities
 
-Selebrak is the seasons god in the Pantheon. When slotted, Selebrak boosts Lunar New Year effects but also increases the cost of switching seasons. The higher the god level, the stronger the zodiac buffs but the lower the season switch penalty.
+When Selebrak is slotted, he boosts Lunar New Year effects as well as lantern spawn times. 
 
 [cols="^1,2,6", options="header"]
 |===
