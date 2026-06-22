@@ -5,7 +5,7 @@
 
 This story add-on layers an occult mystery over your Cookie Clicker run: riddles to solve, ciphers to break, puzzles to test your wits, and secret rites to perform—**all inside the world you’re already playing**.
 
-** Important: Mysteries of the Cookie Age can be fully completed against the vanilla game with all other Just Natural Expansion features turned off, please keep this in mind when completing puzzles **
+**Important: Mysteries of the Cookie Age can be fully completed against the vanilla game with all other Just Natural Expansion features turned off, please keep this in mind when completing puzzles**
 
 ### What to expect *(spoiler-free)*
 - **Diegetic puzzles:** Clues arrive in-world and puzzles are solved in game, no separated gameplay or isolated minigames, just careful observation and precise actions.
