@@ -1,7 +1,9 @@
 == Achievements
 
 === Challenge Achievements
-_Note: Yes, these challenges are all doable, and no, none of them are absurdly impossible (No https://lookas123.github.io/ECM/[ECM Style] Here). But don’t expect a free ride. These achievements will not hold your hand, and they will not go easy on you. Think of them less as a grind and more as puzzles that demand clever planning, precise timing, and maybe a lucky cookie or a well-placed upgrade. This is late-game content meant to extend your playtime, not something to finish in a single week. Several people have now completed all challenge achievements!_
+_Note: Yes, these challenges are all doable, and no, none of them are absurdly impossible, but don’t expect a free ride. These achievements will not hold your hand, and they will not go easy on you. Think of them less as a grind and more as puzzles that demand clever planning, precise timing, and maybe a lucky cookie or a well-placed upgrade. This is late-game content meant to extend your playtime, not something to finish in a single week._ 
+
+*Several people have now completed all challenge achievements*!
 
 ===== Requires Born Again Mode
 
@@ -302,6 +304,15 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1817.png[Ghost Reindeer]
 | *Ghost Reindeer*
 | Pop a reindeer during *Halloween season*
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0912.png[Yi Lu Fa]
+|*Yi Lu Fa*
+|Click 168 lanterns across all ascensions.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1216.png[For My Whole Life]
+|*For My Whole Life*
+|Click 1,314 lanterns across all ascensions.
+
 
 |===
 
