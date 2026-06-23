@@ -183,7 +183,7 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2715.png[Botanical Perfection]
 | *Botanical Perfection*
-| Have one of every type of plant in the mature stage at once
+| Have one of every type of (Vanilla) plant in the mature stage at once
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0019.png[Duketater Salad]
 | *Duketater Salad*
