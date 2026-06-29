@@ -106,7 +106,7 @@ Reagents are collected by performing actions throughout the game. Once unlocked 
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3203.png[Cat's Whiskers]
 |*Cat's Whiskers*
-|Found on some spooky kitten cookies during the Halloween season.
+|Found on some spooky kitten cookies (Steam does not have kitten cookies yet, normal Golden Cookies during Halloween will drop) during the Halloween season.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1606.png[Culture of Time]
 |*Culture of Time*
