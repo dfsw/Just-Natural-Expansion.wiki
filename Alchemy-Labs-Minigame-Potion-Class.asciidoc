@@ -468,8 +468,8 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |*Decoction of Winter*
 |15 minutes
 |20%
-|Reindeer are 25% more common for the next hour.
-|Reindeer do not spawn for the next hour.
+|Reindeer and lanterns are 25% more common for the next hour.
+|Reindeer and lanterns do not spawn for the next hour.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0226.png[Catalyst of Yule]
 |*Catalyst of Yule*
@@ -482,8 +482,8 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |*Whisper of Boreas*
 |45 minutes
 |20%
-|Reindeer gains are increased by 20% for 30 minutes.
-|Reindeer gains are reduced by 50% for an hour.
+|Reindeer and lanterns gains are increased by 20% for 30 minutes.
+|Reindeer and lanterns gains are reduced by 50% for an hour.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0126.png[Breath of Growth]
 |*Breath of Growth*
