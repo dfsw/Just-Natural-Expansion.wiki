@@ -73,7 +73,7 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0009.png[Second Life, First Click]
 | *Second Life, First Click*
-| Click a naturally spawning golden cookie within *120 seconds* of ascending
+| Click a *naturally spawning* golden cookie within *120 seconds* of ascending
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1207.png[We dont need no heavenly chips]
 | *We dont need no heavenly chips*
