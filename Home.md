@@ -28,7 +28,6 @@ You can find [>>installation directions here.<<](https://github.com/dfsw/Just-Na
     * [Building Upgrades](https://github.com/dfsw/Just-Natural-Expansion/wiki/Building-Upgrades)
     * [Building Biscuits](https://github.com/dfsw/Just-Natural-Expansion/wiki/Building-Count-Reward-Biscuits)
     * [Cookie Upgrades](https://github.com/dfsw/Just-Natural-Expansion/wiki/Cookies-Upgrades-(Non%E2%80%90Heavenly-Upgrade-Version))
-    * [Uncategorized Upgrades](https://github.com/dfsw/Just-Natural-Expansion/wiki/Generic-Upgrades)
     * [Kitten Upgrades](https://github.com/dfsw/Just-Natural-Expansion/wiki/Kitten-Upgrades)
     * [Great Orders of the Cookie Age Upgrades](https://github.com/dfsw/Just-Natural-Expansion/wiki/The-Great-Orders-of-the-Cookie-Age-Upgrades)
     * [Heavenly Upgrades](https://github.com/dfsw/Just-Natural-Expansion/wiki/Heavenly-Upgrades)
