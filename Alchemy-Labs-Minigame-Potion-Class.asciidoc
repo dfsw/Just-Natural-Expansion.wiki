@@ -544,7 +544,7 @@ Each time you experience a Fever Nightmare, you will lose all memory of your pot
 
 Entering a Fever Nightmare will not reset your reagents. Reagent knowledge and recipes will continue to persist throughout ascensions as normal. 
 
-There are 10 Prestige Potions in total, so you must experience 10 Fever Nightmares to unlock them all. *You may only have one of each type of Prestige Potion brewing or ready to use at a time. *
+There are 10 Prestige Potions in total, so you must experience 10 Fever Nightmares to unlock them all. *You may only have one of each type of Prestige Potion brewing or ready to use at a time.*
 
 _Be warned: once you have experienced a Fever Nightmare, no one else will be able to help you with potion recipes, as they will be randomized and unique to your game._
 
