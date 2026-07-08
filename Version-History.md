@@ -1,5 +1,27 @@
 ## Changelog
 
+### Major Version 0.6.0 - Potions, Balance, and Bugs!
+* Potions Lab now has its own Prestige system, accessible after unlocking all potions, if you can find the slightly hidden access. There’s a lot more to discover, and even more alchemy fun awaits.
+* Refactored a bunch of stuff to hopefully make compatibility with other mods more stable, so we see fewer crashes, lockups, and performance issues. It is still recommended to load Just Natural Expansion last in your mod list if you are running multiple mods. While this makes things more stable, it touches a lot of different code points. I believe I have tested thoroughly, but please report anything that is not working right.
+* Fixed a bug with Balm of Merlin not applying correctly.
+* Updated the tooltip for Sparkling Sugar Cane and made it a little less cheeseable.
+* Fixed some potential exploit mechanics around the Bingo Center Slot Machines that CursedSliver ruined for everyone.
+* Hopefully, the bug where Guilded Allure shows up twice on reload has been fixed, though it has always been kind of a pain to reproduce exactly how to get it to break for testing.
+* Downline Rebranding has had its requirements reduced. There’s really no reason Rebranding has requirements other than to hide the action until the player has started a run.
+* Minor Downline balance tweaks.
+* Multiple fixes and improvements to running in Born Again mode.
+* The building upgrades that provide cost discounts are now more powerful. The vanilla game is very stingy with handing out building discounts, so I have always been very careful about providing discounts that are too powerful here.
+* The building upgrades that provide efficiency boosts are now more powerful as well. These should have been more powerful from the start.
+* Removed some mod achievements that weren’t really useful or fun, such as ascending X times or cursor ownership. Also added a couple of new ones.
+* Revised Make X from Clicking achievements to be more in line with expected game progression. This means you may be awarded some achievements as soon as the new version loads.
+* Seasonal Reindeer achievements have been combined into a single achievement for finding a reindeer in all non-Christmas seasons. If you have already earned any of these achievements, your progress is remembered.
+* Minor bug fixes, improvements, and balance tweaks.
+* Remember to back up your save frequently!
+
+### Version 0.5.8
+* Fix for data loss issue with heavenly upgrades. If you lost purchase status for heavenly upgrades ping DFSW on discord and I can restore them for you. Sorry about that!
+
+
 ### Version 0.5.7
 * Fixed a bug with God of All Gods that would only track the time a god was slotted when they became unslotted. 
 * Eagled eyed Downline players may find its now slightly easier to see how much boredom an action is creating. 
