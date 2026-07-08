@@ -19,7 +19,7 @@ Potions Class consists of three parts:
 
 Selecting a known potion will queue it for brewing it if you have the required reagents. Brewing takes time, and once started, a potion cannot be canceled. Each potion has its own brewing time and discovering new potions always takes 5 minutes of in game time.
 
-When a potion finishes brewing, click it from its brew slot drinks it.
+When a potion finishes brewing, clicking it from its brew slot drinks it. 
 
 === Discovering Recipes
 
@@ -35,11 +35,11 @@ _When you fail to discover a new potion you may be returned some of your reagent
 
 === Potion Misbrews
 
-Most potions have a chance to misbrew. A misbrew consumes the potion and applies the listed negative effect instead of the intended "positive" effect. Most potions have a 20% chance of misbrewing though some may have different odds. The misbrew chances are calculated on use not when brewed, any potions that affects the chance of misbrewing takes that chance into account when the potion is consumed.
+Most potions have a chance to misbrew. A misbrew consumes the potion and applies the listed negative effect instead of the intended "positive" effect. Most potions have a 20% chance of misbrewing though some may have different odds. The misbrew chances are calculated when used, not when brewed, any potions that affects the chance of misbrewing takes that chance into account when the potion is consumed.
 
 === Potions Class Achievements
 
-Potions Class introduces 4 new achievements that you can earn, these achievements respect the overall mod setting of Shadow or Normal achievements. 
+Potions Class introduces 6 new achievements that you can earn, these achievements respect the overall mod setting of Shadow or Normal achievements.
 
 [cols="^1,2,6", options="header"]
 |===
@@ -59,14 +59,22 @@ Potions Class introduces 4 new achievements that you can earn, these achievement
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1325.png[Hoardiculturalist]
 |*Hoardiculturalist*
-|Collect 1000 reagents in the Potions Class minigame.
+|Collect 1500 reagents in the Potions Class minigame.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0227.png[Advanced Placement Alchemy]
+|*Advanced Placement Alchemy*
+|Discover all 10 prestige potions in the Potions Class minigame.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1011.png[Fever without dawn]
+|*Fever without dawn*
+|Unlock 50 potions within 8 hours of a fever nightmare.
 |===
 
 = Spoilers Below
 
-The following sections detail what reagents and potions exist in the minigame, however not how to make those potions. While I have a lot of hope that players find the process of discovery fun, at least more fun than mutation discovery in the garden minigame, the following tables let you know what exists. 
+The following sections detail what reagents and potions exist in the minigame, however not how to make those potions. While I have a lot of hope that players find the process of discovery fun, at least more fun than mutation discovery in the garden minigame.
 
-I also understand that many players will want to skip that part and the info below will help.
+I also understand that many players will want to skip the surprise of what potions exist and what they do, the information below will spoil that and provide details about the names, artwork, and functionality of all potions and reagents found in Potions Class. 
 
 ++++
 <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br>
@@ -74,7 +82,7 @@ I also understand that many players will want to skip that part and the info bel
 
 === Reagents
 
-Reagents are collected by performing actions throughout the game. Once unlocked you will retain knowledge of reagents throughout accessions, however your collected reagents will reset when you ascend. You may store up to 5 of each type of reagent at a time. 
+Reagents are collected by performing actions throughout the game. Once unlocked you will retain knowledge of reagents throughout accessions, however your collected(stored) reagents will reset when you ascend. You may store up to 5 of each type of reagent at a time.
 
 [cols="^1,2,6", options="header"]
 |===
@@ -102,11 +110,11 @@ Reagents are collected by performing actions throughout the game. Once unlocked 
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1325.png[Rabbit's Foot]
 |*Rabbit's Foot*
-|Collected by clicking on rabbit cookies during Easter.
+|Collected by clicking on rabbit cookies (Golden/Wrath Cookies) during Easter.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3203.png[Cat's Whiskers]
 |*Cat's Whiskers*
-|Found on some spooky kitten cookies (Steam does not have kitten cookies yet, normal Golden Cookies during Halloween will drop) during the Halloween season.
+|Found on some spooky kitten cookies (Golden/Wrath Cookies - Steam does not yet use kitten artwork for these) during the Halloween season.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1606.png[Culture of Time]
 |*Culture of Time*
@@ -126,7 +134,7 @@ Reagents are collected by performing actions throughout the game. Once unlocked 
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1508.png[Sample of Goo]
 |*Sample of Goo*
-|Each wrinkler popped has a chance to leave behind a sample of, well let's just say “goo”.
+|Each wrinkler popped has a chance to leave behind a sample of, well let's just say "goo".
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1425.png[Wrath Sugar]
 |*Wrath Sugar*
@@ -526,4 +534,91 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |20%
 |Doubles the effectiveness of a random building for the next 15 minutes.
 |The effectiveness of a random building is reduced by half for the next hour.
+|===
+
+=== Fever Nightmare (Prestige Potions)
+
+Prestige Potions are a special class of powerful potions available only to players who have experienced a Fever Nightmare in Potions Class. You will gain access to begin a Fever Nightmares each time you have unlocked all available potions. 
+
+Each time you experience a Fever Nightmare, you will lose all memory of your potion recipes and any potions you have stored will be lost. Afterward, the recipe for every potion will be randomized, and one Prestige Potion will be permanently unlocked at random. 
+
+Entering a Fever Nightmare will not reset your reagents. Reagent knowledge and recipes will continue to persist throughout ascensions as normal. 
+
+There are 10 Prestige Potions in total, so you must experience 10 Fever Nightmares to unlock them all. *You may only have one of each type of Prestige Potion brewing or ready to use at a time. *
+
+_Be warned: once you have experienced a Fever Nightmare, no one else will be able to help you with potion recipes, as they will be randomized and unique to your game._
+
+[cols="^1,2,^1,^1,4,4", options="header"]
+|===
+|Icon |Potion |Brew Time |Misbrew Chance |Effect |Misbrew
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0027.png[Wassail of Bedlam]
+|*Wassail of Bedlam*
+|40 minutes
+|20%
+|Immediately spawn 3 wrinklers (if able), 3 lanterns, and 3 reindeer regardless of season.
+|Randomly switches between 3 different seasons sequentially, each at full cost.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0327.png[Liniment of Warlocks]
+|*Liniment of Warlocks*
+|3 hours
+|20%
+|If you have at least 50% mana remaining, restore your mana to full.
+|Lose all your mana.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0427.png[Nepenthe of Undoing]
+|*Nepenthe of Undoing*
+|1 hour 30 minutes
+|20%
+|Remove up to 6 positive buff effects, gain +100% CpS for each removed for 10 minutes per buff removed.
+|Positive buff effects are removed with no CpS benefit.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0927.png[Poultice of Overgrowth]
+|*Poultice of Overgrowth*
+|45 minutes
+|20%
+|Any reagent found is doubled for the next 30 minutes.
+|The chance to find reagents is reduced by half for 60 minutes.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0727.png[Hydrosol of Refraction]
+|*Hydrosol of Refraction*
+|4 hours
+|30%
+|Clicking a golden cookie has a 30% chance to summon another (storms and chains excluded) for the next 20 seconds.
+|Golden cookies appear 50% less often for the next 5 minutes.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0527.png[Retort of Logic]
+|*Retort of Logic*
+|30 minutes
+|20%
+|Fill all empty potion slots with ready-to-use Elixirs of Chaos.
+|Empty all your potion slots.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0627.png[Attar of the Gambler]
+|*Attar of the Gambler*
+|2 hours
+|30%
+|Spawns a golden cookie with a chance of Dragon Harvest and Dragon Flight. Results of the golden cookie are predetermined when brewed.
+|Spawns a golden cookie. The results contain Clots instead of Dragon Harvest and Dragon Flight.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0827.png[Alkahest of the Pantry]
+|*Alkahest of the Pantry*
+|1 hour
+|20%
+|Lose all your stored reagents and gain an equal number of random unlocked ones back.
+|Lose all your stored reagents and gain only half the amount of random ones back.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0127.png[Oxymel of Insanity]
+|*Oxymel of Insanity*
+|1 hour 30 minutes
+|0%
+|Every second, CpS flips between +100% or -90% for 60 seconds.
+|This potion does not misbrew.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0227.png[Dew of Secrets]
+|*Dew of Secrets*
+|30 minutes
+|20%
+|Begins a 18-hour brew with a 50% chance of discovering a random unknown potion.
+|You forget this potion and its recipe is randomized.
 |===
