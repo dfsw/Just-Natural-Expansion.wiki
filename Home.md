@@ -21,7 +21,6 @@ You can find [>>installation directions here.<<](https://github.com/dfsw/Just-Na
     * [Golden Cookie Achievements](https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements#golden-cookie-achievements)
     * [Grandmapocalypse Achievements](https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements#cookies-baked-in-ascension-achievements)
     * [Building Ownership Achievements](https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements#building-ownership-achievements)
-    * [Reincarnation Achievements](https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements#reincarnation-achievements)
     * [Building Achievements](https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements#building-achievements-by-building)
 
 * Upgrades
