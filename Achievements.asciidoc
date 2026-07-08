@@ -75,8 +75,8 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 | *Second Life, First Click*
 | Click a *naturally spawning* golden cookie within *120 seconds* of ascending
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1207.png[We dont need no heavenly chips]
-| *We dont need no heavenly chips*
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1207.png[We don't need no heavenly chips]
+| *We don't need no heavenly chips*
 | Own at least *333 of every building type*, without owning the 'Heavenly chip secret' upgrade
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2305.png[Precision Nerd]
@@ -110,10 +110,6 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 | Icon
 | Achievement Name
 | Requirement
-
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1706.png[Doughfolio Debut]
-| *Doughfolio Debut*
-| Have *$25 million* in stock market profits across all ascensions
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2607.png[Crumb Fund Manager]
 | *Crumb Fund Manager*
@@ -289,21 +285,9 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 | *Reindeer apocalypse*
 | Pop *5,000 reindeer* across all ascensions
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1816.png[Cupid's Reindeer]
-| *Cupid's Reindeer*
-| Pop a reindeer during *Valentine's Day season*
-
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1815.png[Business Reindeer]
-| *Business Reindeer*
-| Pop a reindeer during *Business Day season*
-
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1814.png[Bundeer]
-| *Bundeer*
-| Pop a reindeer during *Easter season*
-
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1817.png[Ghost Reindeer]
-| *Ghost Reindeer*
-| Pop a reindeer during *Halloween season*
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2215.png[Seasonal Affective Deerorder]
+| *Seasonal Affective Deerorder*
+| Pop at least *one* reindeer during *all non-Christmas seasons*
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0912.png[Yi Lu Fa]
 |*Yi Lu Fa*
@@ -313,7 +297,10 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 |*For My Whole Life*
 |Click 1,314 lanterns across all ascensions.
 
-
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1011.png[Everything Everywhere All at Once]
+|*Everything Everywhere All at Once*
+| Experience every Lunar Zodiac for at least 2 hours continuously
+    
 |===
 
 - See also *Holiday Hoover* and *Merry Mayhem*
@@ -354,6 +341,10 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 | *In the Shadows*
 | Unlock all vanilla shadow achievements, except that one.
 
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2627.png[Have your sugar and eat it too]
+| *Have your sugar and eat it too*
+| Have every building reach *level 10*
+
 |===
 
 - See also *The Final Challenger*
@@ -382,6 +373,10 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 | *Combo Hacker*
 | Have *12 buffs* active at once
 
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2019.png[Up Up Down Down, Shame Shame]
+| *Up Up Down Down, Shame Shame*
+| Have *15 buffs* active at once
+
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2302.png[Frenzy frenzy]
 | *Frenzy frenzy*
 | Have all three frenzy buffs active at once
@@ -406,39 +401,39 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0012.png[Beyond the speed of dough]
 | *Beyond the speed of dough*
-| Bake *1 octodecillion* per second
+| Bake *100 octodecillion* per second
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0112.png[Speed of sound]
 | *Speed of sound*
-| Bake *10 octodecillion* per second
+| Bake *1 novemdecillion* per second
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0212.png[Speed of light]
 | *Speed of light*
-| Bake *100 octodecillion* per second
+| Bake *10 novemdecillion* per second
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0312.png[Faster than light]
 | *Faster than light*
-| Bake *1 novemdecillion* per second
+| Bake *100 novemdecillion* per second
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0412.png[Speed of thought]
 | *Speed of thought*
-| Bake *10 novemdecillion* per second
+| Bake *1 vigintillion* per second
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0512.png[Faster than speed of thought]
 | *Faster than speed of thought*
-| Bake *100 novemdecillion* per second
+| Bake *10 vigintillion* per second
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0612.png[Plaid]
 | *Plaid*
-| Bake *1 vigintillion* per second
+| Bake *100 vigintillion* per second
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0712.png[Somehow faster than plaid]
 | *Somehow faster than plaid*
-| Bake *10 vigintillion* per second
+| Bake *1 unvigintillion* per second
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0812.png[Transcending the very concept of speed itself]
 | *Transcending the very concept of speed itself*
-| Bake *100 vigintillion* per second
+| Bake *10 unvigintillion* per second
 
 |===
 
@@ -468,23 +463,31 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0901.png[Click to the Future]
 | *Click to the Future*
-| Make *1 duovigintillion* from clicking
+| Make *1 unvigintillion* from clicking
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0902.png[Clickety Clique]
 | *Clickety Clique*
-| Make *1 quattuorvigintillion* from clicking
+| Make *1 duovigintillion* from clicking
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0903.png[Clickonomicon]
 | *Clickonomicon*
-| Make *1 sexvigintillion* from clicking
+| Make *1 trevigintillion* from clicking
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0904.png[Clicks and Stones]
 | *Clicks and Stones*
-| Make *1 octovigintillion* from clicking
+| Make *1 quattuorvigintillion* from clicking
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0905.png[Click It Till You Make It]
 | *Click It Till You Make It*
-| Make *1 trigintillion* from clicking
+| Make *1 quinvigintillion* from clicking
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0906.png[One Does Not Simply Click Once]
+| *One Does Not Simply Click Once*
+| Make *1 sexvigintillion* from clicking
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0907.png[Lord of the Clicks]
+| *Lord of the Clicks*
+| Make *1 septvigintillion* from clicking
 
 |===
 
@@ -608,11 +611,11 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0112.png[The Flour Flood]
 | *The Flour Flood*
-| Bake *1 quattuorvigintillion cookies* in one ascension
+| Bake *10 quattuorvigintillion cookies* in one ascension
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0212.png[The Ovenverse]
 | *The Ovenverse*
-| Bake *100 quattuorvigintillion cookies* in one ascension
+| Bake *1 quinvigintillion cookies* in one ascension
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0312.png[The Crumb Crusade]
 | *The Crumb Crusade*
@@ -620,11 +623,11 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0412.png[The Final Batch]
 | *The Final Batch*
-| Bake *1 sexvigintillion cookies* in one ascension
+| Bake *100 quinvigintillion cookies* in one ascension
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0512.png[The Ultimate Ascension]
 | *The Ultimate Ascension*
-| Bake *100 sexvigintillion cookies* in one ascension
+| Bake *1 septenvigintillion cookies* in one ascension
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0612.png[The Transcendent Rise]
 | *The Transcendent Rise*
@@ -750,36 +753,9 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 | *Ghost Town Tycoon*
 | Sell *100,000 buildings* in one ascension
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2627.png[Have your sugar and eat it too]
-| *Have your sugar and eat it too*
-| Have every building reach *level 10*
-
 |===
 
 - See also *The Final Countdown*, *Back to Basic Bakers*, *Modest Portfolio*, *Difficult Decisions*, and *Treading water*
-
-=== Reincarnation Achievements
-
-[cols="1,3,3", options="header"]
-|===
-| Icon
-| Achievement Name
-| Requirement
-
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1716.png[Ascension master]
-| *Ascension master*
-| Ascend *250 times*
-
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1715.png[Ascension legend]
-| *Ascension legend*
-| Ascend *500 times*
-
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1714.png[Ascension deity]
-| *Ascension deity*
-| Ascend *999 times*
-
-|===
-
 
 == Building Achievements by Building
 
@@ -797,43 +773,19 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0001.png[Hand over fist]
 | *Hand over fist*
-| Own *1,150 cursors*
+| Own *1,200 cursors*
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0002.png[Finger guns]
-| *Finger guns*
-| Own *1,250 cursors*
-
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0003.png[Thumbs up, buttercup]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0002.png[Thumbs up, buttercup]
 | *Thumbs up, buttercup*
 | Own *1,300 cursors*
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0004.png[Pointer sisters]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0003.png[Pointer sisters]
 | *Pointer sisters*
 | Own *1,400 cursors*
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0005.png[Knuckle sandwich]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0004.png[Knuckle sandwich]
 | *Knuckle sandwich*
-| Own *1,450 cursors*
-
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0006.png[Phalanx formation]
-| *Phalanx formation*
-| Own *1,550 cursors*
-
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0007.png[Manual override]
-| *Manual override*
-| Own *1,600 cursors*
-
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0008.png[Clickbaiter-in-chief]
-| *Clickbaiter-in-chief*
-| Own *1,700 cursors*
-
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0009.png[With flying digits]
-| *With flying digits*
-| Own *1,750 cursors*
-
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0010.png[Palm before the storm]
-| *Palm before the storm*
-| Own *1,850 cursors*
+| Own *1,500 cursors*
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0021.png[Click II: the sequel]
 | *Click II: the sequel*
