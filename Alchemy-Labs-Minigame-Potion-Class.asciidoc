@@ -264,8 +264,8 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0934.png[Transmutation of Dough]
 |*Transmutation of Dough*
-|3 hours
-|20%
+|4 hours
+|30%
 |Summon a random golden cookie.
 |A random positive buff is ended immediately.
 
@@ -392,7 +392,7 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |*Extract of Cadence*
 |90 minutes
 |20%
-|All existing buff durations are tripled up to a maximum of 1 minute longer.
+|Triples the remaining duration of all active buffs. Each buff can gain no more than 1 additional minute in total from this effect, regardless of how many separate potions are used.
 |All existing buff durations are halved.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1925.png[Salve of Fortune]
@@ -420,7 +420,7 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |*Shadow of Remorse*
 |90 minutes
 |20%
-|Remove a random negative buff.
+|Remove a random negative buff. (A negative buff is defined as any buff that adds the red aura around the Big Cookie)
 |Gain a random negative potion effect.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1007.png[Elixir of Chaos]
@@ -455,7 +455,7 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |*Blood of the Craftsman*
 |4 hours 30 minutes
 |25%
-|Gain 10 random free buildings (that you already own at least one of).
+|Gain 10 random free buildings (that you already own at least one of, per ascension you can gain a maximum of 50 of each building type using this potion).
 |Lose 50 random buildings.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0026.png[Concentrate of Saturn]
@@ -523,7 +523,7 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0925.png[Unguent of Hades]
 |*Unguent of Hades*
-|3 hours
+|8 hours
 |10%
 |Lose 10% of your bank.
 |Gain a sugar lump.
@@ -570,7 +570,7 @@ _Be warned: once you have experienced a Fever Nightmare, no one else will be abl
 |*Nepenthe of Undoing*
 |1 hour 30 minutes
 |20%
-|Remove up to 6 positive buff effects, gain +100% CpS for each removed for 10 minutes per buff removed.
+|Remove up to 6 positive buff effects, gain +100% CpS for each removed for 10 minutes per buff removed. 
 |Positive buff effects are removed with no CpS benefit.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0927.png[Poultice of Overgrowth]
@@ -613,7 +613,7 @@ _Be warned: once you have experienced a Fever Nightmare, no one else will be abl
 |1 hour 30 minutes
 |0%
 |Every second, CpS flips between +100% or -90% for 60 seconds.
-|This potion does not misbrew.
+|Does not misbrew.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0227.png[Dew of Secrets]
 |*Dew of Secrets*
