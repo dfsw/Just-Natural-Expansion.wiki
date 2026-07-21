@@ -61,7 +61,7 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2515.png[I feel the need for seed]
 | *I feel the need for seed*
-| Unlock all garden seeds within *5 days* of your last garden sacrifice. Look this one is tricky, if you reload or load a save the 5 day timer is invalidated, so you cant load in a completed garden.
+| Unlock all garden seeds within *5 days* of your last garden sacrifice. Look this one is tricky, if you reload or load a save the 5 day timer is invalidated, so you can't load in a completed garden.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1804.png[Holiday Hoover]
 | *Holiday Hoover*
@@ -147,35 +147,35 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0034.png[Seedless to eternity]
 | *Seedless to eternity*
-| Convert a complete seed log into sugar lumps by sacrificing your garden to the sugar hornets *5 times*
+| Convert a complete seed log into sugar lumps by sacrificing your garden to the sugar hornets *5 times*.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0134.png[Seedless to infinity]
 | *Seedless to infinity*
-| Convert a complete seed log into sugar lumps by sacrificing your garden to the sugar hornets *10 times*
+| Convert a complete seed log into sugar lumps by sacrificing your garden to the sugar hornets *10 times*.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0234.png[Seedless to beyond]
 | *Seedless to beyond*
-| Convert a complete seed log into sugar lumps by sacrificing your garden to the sugar hornets *25 times*
+| Convert a complete seed log into sugar lumps by sacrificing your garden to the sugar hornets *25 times*.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0402.png[Greener, aching thumb]
 | *Greener, aching thumb*
-| Harvest *2,000 mature garden plants* across all ascensions
+| Harvest *2,000 mature garden plants* across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0410.png[Greenest, aching thumb]
 | *Greenest, aching thumb*
-| Harvest *3,000 mature garden plants* across all ascensions
+| Harvest *3,000 mature garden plants* across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0417.png[Photosynthetic prodigy]
 | *Photosynthetic prodigy*
-| Harvest *5,000 mature garden plants* across all ascensions
+| Harvest *5,000 mature garden plants* across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0418.png[Garden master]
 | *Garden master*
-| Harvest *7,500 mature garden plants* across all ascensions
+| Harvest *7,500 mature garden plants* across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0419.png[Plant whisperer]
 | *Plant whisperer*
-| Harvest *10,000 mature garden plants* across all ascensions
+| Harvest *10,000 mature garden plants* across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2715.png[Botanical Perfection]
 | *Botanical Perfection*
@@ -183,11 +183,11 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0019.png[Duketater Salad]
 | *Duketater Salad*
-| Harvest *12 mature Duketaters* simultaneously
+| Harvest *12 mature Duketaters* simultaneously.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0334.png[Fifty Shades of Clay]
 | *Fifty Shades of Clay*
-| Change the soil type of your Garden *100 times* in one ascension
+| Change the soil type of your Garden *100 times* in one ascension.
 
 |===
 
@@ -323,7 +323,7 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2007.png[Beyond Prestige]
 | *Beyond Prestige*
-| Own all *129 original heavenly upgrades*
+| Own all *129* original heavenly upgrades
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1814.png[Kitten jamboree]
 | *Kitten jamboree*
@@ -401,39 +401,39 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0012.png[Beyond the speed of dough]
 | *Beyond the speed of dough*
-| Bake *100 octodecillion* per second
+| Bake *100 octodecillion Cookies* per second
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0112.png[Speed of sound]
 | *Speed of sound*
-| Bake *1 novemdecillion* per second
+| Bake *1 novemdecillion Cookies* per second
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0212.png[Speed of light]
 | *Speed of light*
-| Bake *10 novemdecillion* per second
+| Bake *10 novemdecillion Cookies* per second
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0312.png[Faster than light]
 | *Faster than light*
-| Bake *100 novemdecillion* per second
+| Bake *100 novemdecillion Cookies* per second
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0412.png[Speed of thought]
 | *Speed of thought*
-| Bake *1 vigintillion* per second
+| Bake *1 vigintillion Cookies* per second
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0512.png[Faster than speed of thought]
 | *Faster than speed of thought*
-| Bake *10 vigintillion* per second
+| Bake *10 vigintillion Cookies* per second
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0612.png[Plaid]
 | *Plaid*
-| Bake *100 vigintillion* per second
+| Bake *100 vigintillion Cookies* per second
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0712.png[Somehow faster than plaid]
 | *Somehow faster than plaid*
-| Bake *1 unvigintillion* per second
+| Bake *1 unvigintillion Cookies* per second
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0812.png[Transcending the very concept of speed itself]
 | *Transcending the very concept of speed itself*
-| Bake *10 unvigintillion* per second
+| Bake *10 unvigintillion Cookies* per second
 
 |===
 
@@ -447,47 +447,43 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0908.png[Click of the Titans]
 | *Click of the Titans*
-| Generate *1 year of raw CPS* in a single cookie click
+| Generate *1 year of raw CpS* in a single cookie click.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1230.png[Buff Finger]
 | *Buff Finger*
-| Click the cookie *250,000 times* across all ascensions
+| Click the cookie *250,000 times* across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1012.png[News ticker addict]
 | *News ticker addict*
-| Click on the news ticker *1,000 times* in one ascension
+| Click on the news ticker *1,000 times* in one ascension.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0900.png[Clickbait & Switch]
 | *Clickbait & Switch*
-| Make *1 vigintillion* from clicking
+| Make *1 vigintillion* from clicking.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0901.png[Click to the Future]
 | *Click to the Future*
-| Make *1 unvigintillion* from clicking
+| Make *1 unvigintillion* from clicking.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0902.png[Clickety Clique]
-| *Clickety Clique*
-| Make *1 duovigintillion* from clicking
+| Make *1 duovigintillion* from clicking.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0903.png[Clickonomicon]
 | *Clickonomicon*
-| Make *1 trevigintillion* from clicking
+| Make *1 trevigintillion* from clicking.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0904.png[Clicks and Stones]
-| *Clicks and Stones*
-| Make *1 quattuorvigintillion* from clicking
+| Make *1 quattuorvigintillion* from clicking.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0905.png[Click It Till You Make It]
 | *Click It Till You Make It*
-| Make *1 quinvigintillion* from clicking
+| Make *1 quinvigintillion* from clicking.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0906.png[One Does Not Simply Click Once]
-| *One Does Not Simply Click Once*
-| Make *1 sexvigintillion* from clicking
+| Make *1 sexvigintillion* from clicking.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0907.png[Lord of the Clicks]
-| *Lord of the Clicks*
-| Make *1 septvigintillion* from clicking
+| Make *1 septenvigintillion* from clicking.
 
 |===
 
@@ -505,39 +501,39 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2117.png[Wrinkler eradicator]
 | *Wrinkler eradicator*
-| Burst *2,666 wrinklers* across all ascensions
+| Burst *2,666 wrinklers* across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2118.png[Wrinkler extinction event]
 | *Wrinkler extinction event*
-| Burst *6,666 wrinklers* across all ascensions
+| Burst *6,666 wrinklers* across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2219.png[Wrinkler apocalypse]
 | *Wrinkler apocalypse*
-| Burst *16,666 wrinklers* across all ascensions
+| Burst *16,666 wrinklers* across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2218.png[Wrinkler armageddon]
 | *Wrinkler armageddon*
-| Burst *26,666 wrinklers* across all ascensions
+| Burst *26,666 wrinklers* across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2113.png[Rare specimen collector]
 | *Rare specimen collector*
-| Burst *2 shiny wrinklers* across all ascensions
+| Burst *2 shiny wrinklers* across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2114.png[Endangered species hunter]
 | *Endangered species hunter*
-| Burst *5 shiny wrinklers* across all ascensions
+| Burst *5 shiny wrinklers* across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2115.png[Extinction event architect]
 | *Extinction event architect*
-| Burst *10 shiny wrinklers* across all ascensions
+| Burst *10 shiny wrinklers* across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2319.png[Golden wrinkler]
 | *Golden wrinkler*
-| Burst a wrinkler worth *6.66 years of CPS*
+| Burst a wrinkler worth *6.66 years of CpS*
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2318.png[Wrinkler Rush]
 | *Wrinkler Rush*
-| Pop a wrinkler within *15 minutes and 30 seconds* of ascending
+| Pop a wrinkler within *15 minutes and 30 seconds* of ascending.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2119.png[Wrinkler Windfall]
 | *Wrinkler Windfall*
@@ -545,19 +541,19 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0209.png[Deep elder nap]
 | *Deep elder nap*
-| Quash the grandmatriarchs one way or another *666 times* across all ascensions
+| Quash the grandmatriarchs one way or another *666 times* across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2018.png[Warm-Up Ritual]
 | *Warm-Up Ritual*
-| Click *66 wrath cookies* across all ascensions
+| Click *66 wrath cookies* across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2017.png[Deal of the Slightly Damned]
 | *Deal of the Slightly Damned*
-| Click *666 wrath cookies* across all ascensions
+| Click *666 wrath cookies* across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2016.png[Baker of the Beast]
 | *Baker of the Beast*
-| Click *6,666 wrath cookies* across all ascensions
+| Click *6,666 wrath cookies* across all ascensions.
 
 |===
 
@@ -571,27 +567,27 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0013.png[Find a penny, pick it up]
 | *Find a penny, pick it up*
-| Click *17,777 golden cookies* across all ascensions
+| Click *17,777 golden cookies* across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0113.png[Four-leaf overkill]
 | *Four-leaf overkill*
-| Click *37,777 golden cookies* across all ascensions
+| Click *37,777 golden cookies* across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0213.png[Rabbit's footnote]
 | *Rabbit's footnote*
-| Click *47,777 golden cookies* across all ascensions
+| Click *47,777 golden cookies* across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0313.png[Knock on wood]
 | *Knock on wood*
-| Click *57,777 golden cookies* across all ascensions
+| Click *57,777 golden cookies* across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0413.png[Jackpot jubilee]
 | *Jackpot jubilee*
-| Click *67,777 golden cookies* across all ascensions
+| Click *67,777 golden cookies* across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0513.png[Black cat's seventh paw]
 | *Black cat's seventh paw*
-| Click *77,777 golden cookies* across all ascensions
+| Click *77,777 golden cookies* across all ascensions.
 
 |===
 
@@ -607,31 +603,31 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0012.png[The Doughpocalypse]
 | *The Doughpocalypse*
-| Bake *10 trevigintillion cookies* in one ascension
+| Bake *10 trevigintillion cookies* in one ascension.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0112.png[The Flour Flood]
 | *The Flour Flood*
-| Bake *10 quattuorvigintillion cookies* in one ascension
+| Bake *10 quattuorvigintillion cookies* in one ascension.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0212.png[The Ovenverse]
 | *The Ovenverse*
-| Bake *1 quinvigintillion cookies* in one ascension
+| Bake *1 quinvigintillion cookies* in one ascension.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0312.png[The Crumb Crusade]
 | *The Crumb Crusade*
-| Bake *10 quinvigintillion cookies* in one ascension
+| Bake *10 quinvigintillion cookies* in one ascension.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0412.png[The Final Batch]
 | *The Final Batch*
-| Bake *100 quinvigintillion cookies* in one ascension
+| Bake *100 quinvigintillion cookies* in one ascension.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0512.png[The Ultimate Ascension]
 | *The Ultimate Ascension*
-| Bake *1 septenvigintillion cookies* in one ascension
+| Bake *1 septenvigintillion cookies* in one ascension.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0612.png[The Transcendent Rise]
 | *The Transcendent Rise*
-| Bake *10 septenvigintillion cookies* in one ascension
+| Bake *10 septenvigintillion cookies* in one ascension.
 
 |===
 
@@ -645,15 +641,15 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0011.png[Dante's unwaking dream]
 | *Dante's unwaking dream*
-| Forfeit *1 novemdecillion cookies* total across all ascensions
+| Forfeit *1 novemdecillion cookies* total across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0111.png[The abyss gazes back]
 | *The abyss gazes back*
-| Forfeit *1 vigintillion cookies* total across all ascensions
+| Forfeit *1 vigintillion cookies* total across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0211.png[Charon's final toll]
 | *Charon's final toll*
-| Forfeit *1 unvigintillion cookies* total across all ascensions
+| Forfeit *1 unvigintillion cookies* total across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0311.png[Cerberus's third head]
 | *Cerberus's third head*
@@ -661,39 +657,39 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0411.png[Minos's eternal judgment]
 | *Minos's eternal judgment*
-| Forfeit *1 trevigintillion cookies* total across all ascensions
+| Forfeit *1 trevigintillion cookies* total across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0511.png[The river Styx flows backward]
 | *The river Styx flows backward*
-| Forfeit *1 quattuorvigintillion cookies* total across all ascensions
+| Forfeit *1 quattuorvigintillion cookies* total across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0611.png[Ixion's wheel spins faster]
 | *Ixion's wheel spins faster*
-| Forfeit *1 quinvigintillion cookies* total across all ascensions
+| Forfeit *1 quinvigintillion cookies* total across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0711.png[Sisyphus's boulder crumbles]
 | *Sisyphus's boulder crumbles*
-| Forfeit *1 sexvigintillion cookies* total across all ascensions
+| Forfeit *1 sexvigintillion cookies* total across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0811.png[Tantalus's eternal thirst]
 | *Tantalus's eternal thirst*
-| Forfeit *1 septenvigintillion cookies* total across all ascensions
+| Forfeit *1 septenvigintillion cookies* total across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0911.png[The ninth circle's center]
 | *The ninth circle's center*
-| Forfeit *1 octovigintillion cookies* total across all ascensions
+| Forfeit *1 octovigintillion cookies* total across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1011.png[Lucifer's frozen tears]
 | *Lucifer's frozen tears*
-| Forfeit *1 novemvigintillion cookies* total across all ascensions
+| Forfeit *1 novemvigintillion cookies* total across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1111.png[Beyond the void's edge]
 | *Beyond the void's edge*
-| Forfeit *1 trigintillion cookies* total across all ascensions
+| Forfeit *1 trigintillion cookies* total across all ascensions.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1211.png[The final descent's end]
 | *The final descent's end*
-| Forfeit *1 untrigintillion cookies* total across all ascensions
+| Forfeit *1 untrigintillion cookies* total across all ascensions.
 
 |===
 
@@ -731,7 +727,7 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2212.png[Building behemoth]
 | *Building behemoth*
-| Own *15,000 buildings*
+| Own *15,000 buildings.*
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2213.png[Construction colossus]
 | *Construction colossus*
@@ -739,19 +735,19 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2214.png[Architectural apex]
 | *Architectural apex*
-| Own *25,000 buildings*
+| Own *25,000 buildings.*
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2826.png[Asset Liquidator]
 | *Asset Liquidator*
-| Sell *25,000 buildings* in one ascension
+| Sell *25,000 buildings* in one ascension.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1509.png[Flip City]
 | *Flip City*
-| Sell *50,000 buildings* in one ascension
+| Sell *50,000 buildings* in one ascension.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3233.png[Ghost Town Tycoon]
 | *Ghost Town Tycoon*
-| Sell *100,000 buildings* in one ascension
+| Sell *100,000 buildings* in one ascension.
 
 |===
 
