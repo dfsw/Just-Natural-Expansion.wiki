@@ -2203,10 +2203,10 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1919.png[Identity custodian]
 | *Identity custodian*
-| Reach *level 15* Yous
+| Reach *level 15* You
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1920.png[First Person Plural]
 | *First Person Plural*
-| Reach *level 20* Yous
+| Reach *level 20* You
 
 |===
