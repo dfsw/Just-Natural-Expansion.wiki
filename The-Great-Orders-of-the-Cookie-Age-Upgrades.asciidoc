@@ -13,37 +13,37 @@ _~ Transcribed by Crumblekeeper Thryce, 3rd Sifter of the Sacred Pantry_
 | Base Price
 | Description
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1413.png[Order of the Golden Crumb]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0015.png[Order of the Golden Crumb]
 | *Order of the Golden Crumb*
 | Requires https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements#completionist-achievements[Vanilla Star achievement]
 | 250 years of base CpS, but no less than *1 duovigintillion cookies*
 | Golden cookies appear *5%* more often.
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1513.png[Order of the Impossible Batch]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0115.png[Order of the Impossible Batch]
 | *Order of the Impossible Batch*
 | Requires the https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements#can-be-done-in-any-mode[Final Challenger achievement]
 | 250 years of base CpS, but no less than *1 duovigintillion cookies*
 | Golden cookies appear *5%* more often.
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1813.png[Order of the Shining Spoon]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0215.png[Order of the Shining Spoon]
 | *Order of the Shining Spoon*
 | Requires all https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements#combo-achievements[Combo achievements]
 | 250 years of base CpS, but no less than *1 duovigintillion cookies*
 | Golden cookie effects last *5%* longer.
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1713.png[Order of the Cookie Eclipse]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0315.png[Order of the Cookie Eclipse]
 | *Order of the Cookie Eclipse*
 | Requires all https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements#grandmapocalypse-achievements[Grandmapocalypse achievements]
 | 250 years of base CpS, but no less than *1 duovigintillion cookies*
 | Golden cookie effects last *5%* longer.
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1613.png[Order of the Enchanted Whisk]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0415.png[Order of the Enchanted Whisk]
 | *Order of the Enchanted Whisk*
 | Requires all https://github.com/dfsw/Just-Natural-Expansion/wiki/Achievements#grimoire[Grimoire achievements]
 | 250 years of base CpS, but no less than *1 duovigintillion cookies*
 | Frenzy, Click Frenzy, and Elder Frenzy buffs are *5%* more powerful.
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1913.png[Order of the Eternal Cookie]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0515.png[Order of the Eternal Cookie]
 | *Order of the Eternal Cookie*
 | Requires all previous Great Orders of the Cookie Age upgrades
 | 1,000 years of base CpS, but no less than *1 trevigintillion cookies*
