@@ -205,11 +205,11 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 | *Archwizard*
 | Cast *1,999 spells* across all ascensions
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2014.png[Spellmaster]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0516.png[Spellmaster]
 | *Spellmaster*
 | Cast *2,999 spells* across all ascensions
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2013.png[Cookieomancer]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1615.png[Cookieomancer]
 | *Cookieomancer*
 | Cast *3,999 spells* across all ascensions
 
@@ -459,35 +459,35 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0900.png[Clickbait & Switch]
 | *Clickbait & Switch*
-| Make *1 vigintillion* from clicking.
+| Make *1 vigintillion Cookies* from clicking.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0901.png[Click to the Future]
 | *Click to the Future*
-| Make *1 unvigintillion* from clicking.
+| Make *1 unvigintillion Cookies* from clicking.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0902.png[Clickety Clique]
 | *Clickety Clique*
-| Make *1 duovigintillion* from clicking.
+| Make *1 duovigintillion Cookies* from clicking.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0903.png[Clickonomicon]
 | *Clickonomicon*
-| Make *1 trevigintillion* from clicking.
+| Make *1 trevigintillion Cookies* from clicking.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0904.png[Clicks and Stones]
 | *Clicks and Stones*
-| Make *1 quattuorvigintillion* from clicking.
+| Make *1 quattuorvigintillion Cookies* from clicking.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0905.png[Click It Till You Make It]
 | *Click It Till You Make It*
-| Make *1 quinvigintillion* from clicking.
+| Make *1 quinvigintillion Cookies* from clicking.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0906.png[One Does Not Simply Click Once]
 | *One Does Not Simply Click Once*
-| Make *1 sexvigintillion* from clicking.
+| Make *1 sexvigintillion Cookies* from clicking.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0907.png[Lord of the Clicks]
 | *Lord of the Clicks*
-| Make *1 septenvigintillion* from clicking.
+| Make *1 septenvigintillion Cookies* from clicking.
 
 |===
 
