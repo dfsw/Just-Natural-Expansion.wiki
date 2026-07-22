@@ -40,7 +40,7 @@ The upgrades are organized into six distinct trees, each focusing on a different
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 35 quadrillion
 |Buildings are *10%* cheaper.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1317.png[Turtles all the way down]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1217.png[Turtles all the way down]
 |*Turtles all the way down*
 |Self employed realtor, Wholesale discount club
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 250 quadrillion
@@ -82,13 +82,13 @@ The upgrades are organized into six distinct trees, each focusing on a different
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 500 quintillion
 |You gain *1% CpS* for each building *level 20* or higher.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1135.png[Mega clicks]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0907.png[Mega clicks]
 |*Mega clicks*
 |Box of overpriced donuts
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 500 quintillion
 |*1%* of cookie clicks are mega clicks and are *10x* more powerful than regular old clicks.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0909.png[Lucky mega clicks]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0908.png[Lucky mega clicks]
 |*Lucky mega clicks*
 |Mega clicks
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 5 sextillion
@@ -246,7 +246,7 @@ The upgrades are organized into six distinct trees, each focusing on a different
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 25 quadrillion
 |Resurrect Abomination spell has a *1%* chance to summon a shiny wrinkler.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0616.png[Abra-Ka-Wiggle]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0516.png[Abra-Ka-Wiggle]
 |*Abra-Ka-Wiggle*
 |Skitter skatter skrum ahh
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 250 quadrillion
@@ -288,7 +288,7 @@ The upgrades are organized into six distinct trees, each focusing on a different
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 800 quadrillion
 |Adds a switch to toggle on *Winklers* (note: *not* Wrinklers).
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3005.png[Slimy pheromones]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1826.png[Slimy pheromones]
 |*Slimy pheromones*
 |Alakazoodle evil noodle, Species bounceback
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 5 quintillion
@@ -530,7 +530,7 @@ The upgrades are organized into six distinct trees, each focusing on a different
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 5 sextillion
 |Show the expected result of a *Golden Cookie 25%* of the time.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1023.png[Improved golden cookie predictor]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1014.png[Improved golden cookie predictor]
 |*Improved golden cookie predictor*
 |Tweaked golden cookie predictor
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 50 sextillion
@@ -554,7 +554,7 @@ The upgrades are organized into six distinct trees, each focusing on a different
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 200 sextillion
 |A golden cookie spawns at the *bottom* of every hour.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1513.png[Positive feedback loop]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2217.png[Positive feedback loop]
 |*Positive feedback loop*
 |Six bells, Even more unlucky luckier
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 500 sextillion
