@@ -292,7 +292,7 @@ The upgrades are organized into six distinct trees, each focusing on a different
 |*Slimy pheromones*
 |Alakazoodle evil noodle, Species bounceback
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 5 quintillion
-|If you have a shiny wrinkler on your cookie, you are *5x* as likely to attract another.
+|If you have a shiny wrinkler on your cookie, you are *3x* as likely to attract another.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1512.png[Cockroaches]
 |*Cockroaches*
