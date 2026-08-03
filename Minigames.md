@@ -5,7 +5,7 @@ Just Natural Expansion Seeks to complete the 20 mini games for Cookie Clicker un
 ## Minigames 
 
 1. Cursors - JNE Planned
-2. Grandmas - **JNE Planned (In Development)**
+2. Grandmas - **JNE Nightfall (In Development)**
 3. [Farms - Vanilla Garden](https://cookieclicker.wiki.gg/wiki/Minigames#Garden)
 4. Mines - JNE Planned
 5. Factories - JNE Planned
