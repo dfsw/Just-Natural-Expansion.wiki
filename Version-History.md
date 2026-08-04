@@ -1,5 +1,30 @@
 ## Changelog
 
+### Version 0.6.6
+* Improvements to the save/load systems to prevent data loses in edges cases where things go terribly wrong. 
+* There was a bug that didn't always unlock the freebie potion in Potions Class on a fresh install, that has been fixed. This only applies to unlocks before Fever Nightmares. 
+* Order of the Enchanted Whisk Upgrade could mistaken reapply its buff multiple times. This has been fixed. 
+* I feel the need for seed achievement is now more forgiving and sadly more cheesable. 
+* Stat menu items that exists for tracking specifically for one off achievements are now hidden when the achievement has been earned. 
+* Added a sugar lump spending action to the Potions Class minigame that lets you speed up brewing and discovery, tied to existing minigame cooldowns. 
+* Just Natural Expansion heavenly upgrade plant restore logic that overwrites empty garden spots with custom plants on load now also considers Meddleweed to be the same as an empty tile. In short you shouldn't lose custom plants to weeds on loads anymore. 
+* Fixes on certain puzzles that broke when user was save scumming. 
+* Minor bug fixes. 
+
+
+### Version 0.6.5
+* Fixes a crash that could occur if Lunar New Year expired while the game wasn't running. 
+
+### Version 0.6.4
+* Fixed a bug that could lose minigame save data in certain network failure events. 
+* Fix for the toggle for Cookie Calculations Heavenly Upgrade not showing on Steam. 
+* Reworked the logic for items that affect the mana regen rate in Grimoire to be more centralized and therefore hopefully more stable.
+* Potion discovery time has been reduced from 5 minutes to 3 minutes. 
+* Minor bug fixes, performance improvements, and other fixes. 
+
+### Version 0.6.3
+* Compatibility adjustments for certain third party mods.  
+
 ### Version 0.6.2
 * Lots of new/updated art as the ground work is being laid for the next major version. 
 * Fixed several upgrade/achievement descriptions that had typos or other issues in them. 
