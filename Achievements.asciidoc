@@ -61,7 +61,7 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2515.png[I feel the need for seed]
 | *I feel the need for seed*
-| Unlock all garden seeds within *5 days* of your last garden sacrifice. Look this one is tricky, if you reload or load a save the 5 day timer is invalidated, so you can't load in a completed garden.
+| Unlock all garden seeds within *5 days* of your last garden sacrifice.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1804.png[Holiday Hoover]
 | *Holiday Hoover*
