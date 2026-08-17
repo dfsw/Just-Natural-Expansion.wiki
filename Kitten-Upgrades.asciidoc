@@ -43,19 +43,19 @@ Expansion Kittens are the knock-off brand: cute, cuddly, and noticeably worse at
 | *900 vigintillion cookies*
 | Provides small production bonus
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1008.png[Kitten janitors]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1605.png[Kitten janitors]
 | *Kitten janitors*
 | Requires 750 achievements
 | *900 unvigintillion cookies*
 | Provides small production bonus
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1009.png[Kitten coffee fetchers]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1606.png[Kitten coffee fetchers]
 | *Kitten coffee fetchers*
 | Requires 800 achievements
 | *900 duovigintillion cookies*
 | Provides small production bonus
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1010.png[Kitten personal assistants]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1607.png[Kitten personal assistants]
 | *Kitten personal assistants*
 | Requires 850 achievements
 | *900 trevigintillion cookies*
