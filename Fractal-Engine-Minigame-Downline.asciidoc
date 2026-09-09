@@ -16,7 +16,7 @@ Fill your business plan with promotions, stunts, feature improvements, back alle
 |===
 |Icon |Achievement |Requirement
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1806.png[Popularity factor]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1805.png[Popularity factor]
 |*Popularity factor*
 |Have *Hype*, *Commitment*, *Reputation*, and *Word of Mouth* over 950 at once in the Downline minigame.
 
@@ -24,7 +24,7 @@ Fill your business plan with promotions, stunts, feature improvements, back alle
 |*Big tent factor*
 |Have *25,000 players* at one time in the Downline minigame.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1808.png[Factorial factor]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1810.png[Factorial factor]
 |*Factorial factor*
 |Release the *Fractal Engine minigame* 5 times in the Downline minigame in one ascension.
 |===
