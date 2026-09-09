@@ -530,7 +530,7 @@ The upgrades are organized into six distinct trees, each focusing on a different
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 5 sextillion
 |Show the expected result of a *Golden Cookie 25%* of the time.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1014.png[Improved golden cookie predictor]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1714.png[Improved golden cookie predictor]
 |*Improved golden cookie predictor*
 |Tweaked golden cookie predictor
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 50 sextillion
