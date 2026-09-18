@@ -4,15 +4,15 @@ Installing mods and add-ons for Cookie Clicker can feel intimidating if you’ve
 
 #### Web (Preferred)
 
-##### [CookieClickerModManager](https://github.com/klattmose/CookieClickerModManager) - Recommended
+##### Option 1: [CookieClickerModManager](https://github.com/klattmose/CookieClickerModManager) - Recommended
 `https://cdn.jsdelivr.net/gh/dfsw/Just-Natural-Expansion@latest/JustNaturalExpansion.js`
 
-##### [Bookmarklet](https://www.freecodecamp.org/news/what-are-bookmarklets/)
+##### Option 2: [Bookmarklet](https://www.freecodecamp.org/news/what-are-bookmarklets/)
 ```javascript
 javascript:(function(){Game.LoadMod('https://cdn.jsdelivr.net/gh/dfsw/Just-Natural-Expansion@latest/JustNaturalExpansion.js');})();
 ```
 
-##### Direct Console Loading
+##### Option 3: Direct Console Loading
 
 Copy and paste the following into your web browser console. 
 
