@@ -79,4 +79,18 @@ Expansion Kittens are the knock-off brand: cute, cuddly, and noticeably worse at
 | *900 sexvigintillion cookies*
 | Provides small production bonus
 
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1813.png[Kitten founders]
+| *Kitten equity partners*
+| Requires 1,050 achievements
+| *900 septenvigintillion cookies*
+| Provides small production bonus
+
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1814.png[Kitten founders]
+| *Kitten senators*
+| Requires 1,100 achievements
+| *900 octovigintillion cookies*
+| Provides small production bonus
+
+
 |===
