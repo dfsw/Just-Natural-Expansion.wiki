@@ -518,25 +518,25 @@ The upgrades are organized into six distinct trees, each focusing on a different
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 300 quintillion
 |Ruin cookies are found *10%* less often in wrath cookies.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0317.png[Golden cookie predictor]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1613.png[Golden cookie predictor]
 |*Golden cookie predictor*
 |Golden stopwatch
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 500 quintillion
 |Show the expected result of a *Golden Cookie 10%* of the time.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0417.png[Tweaked golden cookie predictor]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1713.png[Tweaked golden cookie predictor]
 |*Tweaked golden cookie predictor*
 |Golden cookie predictor
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 5 sextillion
 |Show the expected result of a *Golden Cookie 25%* of the time.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1714.png[Improved golden cookie predictor]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1513.png[Improved golden cookie predictor]
 |*Improved golden cookie predictor*
 |Tweaked golden cookie predictor
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 50 sextillion
 |Show the expected result of a *Golden Cookie 50%* of the time.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0917.png[Perfected golden cookie predictor]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1413.png[Perfected golden cookie predictor]
 |*Perfected golden cookie predictor*
 |Improved golden cookie predictor
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 80 sextillion
