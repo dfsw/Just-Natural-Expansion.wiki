@@ -39,6 +39,10 @@ You can find [>>installation directions here.<<](https://github.com/dfsw/Just-Na
 * Holiday Seasons
     * [Lunar New Year](https://github.com/dfsw/Just-Natural-Expansion/wiki/Lunar-New-Year)
 
+* Challenge Modes 
+    * [Puzzle Mode](https://github.com/dfsw/Just-Natural-Expansion/wiki/Challenge-Modes)
+    * [Accomplishmint](https://github.com/dfsw/Just-Natural-Expansion/wiki/Challenge-Modes)
+
 # Information 
 
 * [Official Discord Server](https://github.com/dfsw/Just-Natural-Expansion/wiki/JNE-Discord-Server)
