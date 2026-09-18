@@ -40,8 +40,8 @@ You can find [>>installation directions here.<<](https://github.com/dfsw/Just-Na
     * [Lunar New Year](https://github.com/dfsw/Just-Natural-Expansion/wiki/Lunar-New-Year)
 
 * Challenge Modes 
-    * [Puzzle Mode](https://github.com/dfsw/Just-Natural-Expansion/wiki/Challenge-Modes)
-    * [Accomplishmint](https://github.com/dfsw/Just-Natural-Expansion/wiki/Challenge-Modes)
+    * [Puzzle Mode](https://github.com/dfsw/Just-Natural-Expansion/wiki/Challenge-Modes#-puzzle-mode)
+    * [Accomplishmint](https://github.com/dfsw/Just-Natural-Expansion/wiki/Challenge-Modes#-accomplishmint)
 
 # Information 
 
