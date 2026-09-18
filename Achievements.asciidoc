@@ -300,6 +300,14 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1011.png[Everything Everywhere All at Once]
 |*Everything Everywhere All at Once*
 | Experience every Lunar Zodiac for at least 2 hours continuously
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0025.png[Reel fortunate]
+|*Reel fortunate*
+| Catch *777* fish.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0125.png[Fast and the flounderous]
+|*Fast and the flounderous*
+| Catch *3* fish within *3 seconds*.
     
 |===
 
@@ -344,6 +352,10 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2627.png[Have your sugar and eat it too]
 | *Have your sugar and eat it too*
 | Have every building reach *level 10*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0917.png[Ready set go]
+| *Ready set go*
+| Earn *321 achievements* in the *Accomplishmint challenge* mode.
 
 |===
 
