@@ -1,0 +1,67 @@
+== Challenge Modes
+
+Just Natural Expansion adds two new challenge modes to the ascension screen, sitting alongside the vanilla mode Born again. Challenge modes are started by selecting their icon in the ascension prompt before reincarnating. Both modes are self-contained runs; when the run ends your game is restored to the state it was in before the challenge began, so you can play freely without risking your save.
+
+=== image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0717.png[Accomplishmint,48,48] Puzzle Mode
+
+Puzzle mode sets up the game with everything needed to attempt the https://github.com/dfsw/Just-Natural-Expansion/wiki/Mysteries-of-the-Cookie-Age[Mysteries of the Cookie Age] puzzles, no matter how far along your save is. All requirements are automatically granted to you during your next ascension, meaning anyone who can ascend can now complete the puzzles.
+
+No prestige is earned during a puzzle run, and no achievements may be obtained outside of the Cookie Age puzzle achievements. Puzzle progress is saved between ascensions, so you can re-ascend and keep working. Ascend again in any other mode to return to normal gameplay.
+
+==== Restrictions
+
+* The garden cannot be *sacrificed* while in Puzzle mode
+* Cookies earned during the run do not count toward your stats, and *no prestige* is earned
+* No achievements can be won other than the six Mysteries of the Cookie Age puzzle achievements
+
+=== image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0917.png[Accomplishmint,48,48] Accomplishmint
+
+Accomplishmint temporarily resets *every achievement to unwon* and gives you a *60 minute* window to win back as many as you can, against a version of Cookie Clicker that has been sped up to keep things exciting. A timer beneath your bakery name tracks the remaining time and how many achievements you have won.
+
+When time expires the game pauses so you can take a moment to admire your accomplishments, then ascend when ready. No prestige, sugar, or achievement progress is retained from this ascension. Your highest score is tracked and shown on the ascension mode's tooltip.
+
+[cols="^2,5", options="header"]
+|===
+| Item | Change
+
+|Cookies
+|CpS and cookies per click are *10x* more powerful
+
+|Golden Cookies
+|Spawn *4x* as often
+
+|Sugar Lumps
+|Start with 3 lumps, all sugar lumps are normal, sugar grows in 5 minutes
+
+|Research
+|Completes in *60 seconds*
+
+|Garden
+|Ticks every *60 seconds*
+
+|Grimoire
+|Magic regenerates *10x* faster
+
+|Potions
+|Brew *4x* faster
+
+|Random Drops
+|*3x* more common
+|===
+
+==== Misc Notes
+
+* All heavenly upgrades are earned for free at the start of the run, except Starter kit, Starter kitchen, Sugar predictor, Sugar insight, and Positive feedback loop, which are disabled. Permanent upgrade slots are also unavailable.
+* https://github.com/dfsw/Just-Natural-Expansion/wiki/Mysteries-of-the-Cookie-Age[Mysteries of the Cookie Age] is not available during Accomplishmint.
+* A handful of achievements cannot be won during the run and do not count toward your score: Keeper of the conservatory, The whole pantry, Beyond the Leaderboard, and Third-party.
+
+==== Accomplishmint Achievement
+
+[cols="^1,2,6", options="header"]
+|===
+|Icon |Achievement |Requirement
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0917.png[Ready set go]
+|*Ready set go*
+|Earn *321 achievements* in a single Accomplishmint run.
+|===
