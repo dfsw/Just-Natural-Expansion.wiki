@@ -13,6 +13,9 @@ javascript:(function(){Game.LoadMod('https://cdn.jsdelivr.net/gh/dfsw/Just-Natur
 ```
 
 ##### Direct Console Loading
+
+Copy and paste the following into your web browser console. 
+
 ```javascript
 Game.LoadMod('https://cdn.jsdelivr.net/gh/dfsw/Just-Natural-Expansion@latest/JustNaturalExpansion.js');
 ```
