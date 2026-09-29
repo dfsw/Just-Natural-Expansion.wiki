@@ -16,9 +16,9 @@ No prestige is earned during a puzzle run, and no achievements may be obtained o
 
 === image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0917.png[Accomplishmint,48,48] Accomplishmint
 
-Accomplishmint temporarily resets *every achievement to unwon* and gives you a *60 minute* window to win back as many as you can, against a version of Cookie Clicker that has been sped up to keep things exciting. A timer beneath your bakery name tracks the remaining time and how many achievements you have won.
+Accomplishmint temporarily resets *every achievement to unwon* and gives you a *60 minute* window to win back as many as you can, against a version of Cookie Clicker that has been sped up to keep things exciting. 
 
-When time expires the game pauses so you can take a moment to admire your accomplishments, then ascend when ready. No prestige, sugar, or achievement progress is retained from this ascension. Your highest score is tracked and shown on the ascension mode's tooltip.
+When time expires you can take a moment to admire your accomplishments, then ascend when ready. No prestige, sugar, or achievement progress is retained from this ascension. Your highest score is tracked and shown on the ascension mode's tooltip.
 
 [cols="^2,5", options="header"]
 |===
