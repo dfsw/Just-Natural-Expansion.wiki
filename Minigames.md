@@ -23,7 +23,7 @@ Just Natural Expansion Seeks to complete the 20 mini games for Cookie Clicker un
 17. [Javascript Consoles - JNE Terminal](https://github.com/dfsw/Just-Natural-Expansion/wiki/Javascript-Console-Minigame-Terminal)
 18. Idleverses - JNE Planned
 19. Cortext Bakers
-20. Yous - **JNE Clone Escape (In Development)**
+20. Yous - [JNE Clone Escape (In Development)](https://github.com/dfsw/Just-Natural-Expansion/wiki/Yous-Minigame-Clone-Escape)
 
 ## Status  
 * Links to the minigame indicates they have been released. 
