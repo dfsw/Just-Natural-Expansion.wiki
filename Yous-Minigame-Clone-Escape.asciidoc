@@ -230,7 +230,7 @@ Cases are filed under five difficulties of increasing severity, each worth a dif
 |===
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1208.png[Difficulty 1] |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1106.png[Difficulty 2] |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1107.png[Difficulty 3] |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1108.png[Difficulty 4] |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2906.png[Difficulty 5]
 
-|*2* |*4* |*6* |*8* |*10*
+|*2* points |*4* points |*6* points |*8* points |*10* points
 |===
 
 Higher difficulties unlock strictly in order, and only your performance at your current highest tier counts toward your promotion, though you may earn rewards at any level.
