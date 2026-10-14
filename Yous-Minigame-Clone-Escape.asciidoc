@@ -249,7 +249,7 @@ Your score determines which reward tier your prize is rolled from. Difficult cas
 |===
 |Score |Tier 1 |Tier 2 |Tier 3 |Tier 4 |Tier 5
 
-|10+
+|10
 |0%
 |0%
 |0%
