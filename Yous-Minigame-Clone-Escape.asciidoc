@@ -8,27 +8,475 @@ Thanks to modern safeguards, rigorous oversight, and our industry-leading contai
 
 Occasionally, however, for reasons entirely unrelated to clone containment, members of the general population may need to be verified as authentic. This is a completely non-intrusive process involving minimal inconvenience or discomfort to those involved.
 
-In these exceedingly rare and entirely hypothetical circumstances, our highly trained and experienced Recovery Teams locate individuals in need of routine authentication and bring them to _Clone Recovery & Sorting®_ in convenient groups of 20. From time to time, you may be asked to step in and assist with one of these purely precautionary hypothetical training cases with absolutely no real world implications whatsoever.
-
-That’s where you come in!
+In these exceedingly rare and entirely hypothetical circumstances, our highly trained and experienced Recovery Teams locate individuals in need of routine authentication and bring them to _Clone Recovery & Sorting®_ in oddly convenient groups of 20. From time to time, you may be asked to step in and assist with one of these purely precautionary hypothetical training cases with absolutely no real world implications whatsoever.
 
 As a temporary Clone Sorter, your job is to determine which suspects are authentic and which require reintegration. No previous experience or specialized training is required. Our veteran sorting staff have successfully processed thousands of purely hypothetical training cases just like these.
 
-We have ways of getting the information you need. As an investigation progresses, you’ll receive clues about the suspects in front of you. When you’re certain about someone, mark them as a *clone* or *authentic*. Get it right and you may uncover additional information that helps you classify the rest.
+We have ways of getting the information you need. As an investigation progresses, you’ll receive clues about the suspects in front of you. When you’re *certain* about someone, mark them as a *clone* or *authentic*. Get it right and you may uncover additional information that helps you classify the rest.
 
-Early assignments are generally straightforward, with clues that can identify or eliminate suspects directly. Do well and you’ll be cleared for more difficult purely hypothetical cases. The clues become less specific and begin to overlap. One clue might not tell you much at all, but combined with something you learned earlier, it may be enough to narrow things down. Keep comparing what you know, eliminate what’s impossible, and eventually there will be nowhere left for a clone to hide.
+Early assignments are generally straightforward, with clues that can identify or eliminate suspects directly. Do well and you’ll be cleared for more difficult purely hypothetical cases. One clue might not tell you much at all, but combined with something you learned earlier, it may be enough to narrow things down. Keep comparing what you know, eliminate what’s impossible, and eventually there will be nowhere left for a clone to hide.
 
 Not that a clone could ever find its way into the general population to begin with.
 
 Accuracy is mandatory, guesses are never allowed. No clone may remain in the general population, not that a clone could ever find its way into the general population to begin with, and no authentic person may be incorrectly detained. Fortunately, every case has exactly one logical solution. Mistakes are therefore entirely preventable and are the sole responsibility of the Clone Sorter who makes them.
 
-Compensation is based on the complexity of your assignment and the quality of your work. Difficult cases pay better. Incorrect classifications and requests for additional assistance may reduce your final reward. Management believes this provides employees with a healthy incentive to think carefully before making decisions.
-
-Once all 20 individuals have been properly classified, your exercise is complete. Should another entirely hypothetical authentication requirement arise, you may be asked to return and assist again.
-
-_Clone Recovery & Sorting®_ has maintained a perfect containment record throughout its 37 years of continuous recovery operations.
+_Clone Recovery & Sorting®_ has maintained a perfect containment record throughout its astounding 3 years of semi-continuous recovery operations.
 
 With your help, we intend to keep it that way.
 
 *Clone Recovery & Sorting®* +
 _There is nothing to worry about._
+
+=== How to Play
+
+Each case lines up 20 suspects in a grid of columns (lettered A-D) and rows (numbered 1-5). Every suspect is secretly a Clone or an Authentic. The intel report begins with one free piece of information, and correctly sorting reveals additional clues When all 20 have been processed, the case can be submitted for final compensation.
+
+Click a suspect and choose *Clone* or *Authentic*, but only when the clues *prove* it, until it is 100% logically assured an answer is not allowed. Attempting to sort a suspect before the evidence is sound will count against your final score. Click a suspect's corner to cycle colored tags for your own notes, hover a clue to light up everyone it references, and click a clue to dim it when you don't need it anymore. 
+
+==== Supervisor!
+
+When you're stuck, the *Supervisor!* button calls over your supervisor, who begrudgingly points out one suspect the clues can already prove by lighting up their card and underlining the exact clues that prove their identity. Supervisor help will be marked against your final score, it is better to try and figure it out yourself. 
+
+==== Clue Grammar
+
+Clues are written in a shared vocabulary. Each entry names what the diagram highlights - 🟦 marks a suspect the clue names, 🟨 marks the cells the keyword covers, and 🟩 / 🟥 show Authentics and Clones
+
+[cols="2,6,^3", options="header"]
+|===
+|Keyword |Meaning |Example
+
+|*Row*
+|A horizontal line of 4 suspects, numbered 1 through 5.
+a|_Row 3_ +
+⬛⬛⬛⬛ +
+⬛⬛⬛⬛ +
+🟨🟨🟨🟨 +
+⬛⬛⬛⬛ +
+⬛⬛⬛⬛
+
+|*Column*
+|A vertical line of 5 suspects, lettered A through D.
+a|_Column A_ +
+🟨⬛⬛⬛ +
+🟨⬛⬛⬛ +
+🟨⬛⬛⬛ +
+🟨⬛⬛⬛ +
+🟨⬛⬛⬛
+
+|*Edges*
+|Everyone on the outer border of the group - row 1, row 5, column A, and column D - 14 suspects in all.
+a|_The edges_ +
+🟨🟨🟨🟨 +
+🟨⬛⬛🟨 +
+🟨⬛⬛🟨 +
+🟨⬛⬛🟨 +
+🟨🟨🟨🟨
+
+|*Corners*
+|The 4 corner positions: A1, D1, A5, and D5.
+a|_The corners_ +
+🟨⬛⬛🟨 +
+⬛⬛⬛⬛ +
+⬛⬛⬛⬛ +
+⬛⬛⬛⬛ +
+🟨⬛⬛🟨
+
+|*Neighbors*
+|Everyone touching a suspect, including diagonally. Suspects in the middle have 8 neighbors, suspects on the edges have 5, and corners have 3.
+a|_C2's neighbors_ +
+⬛🟨🟨🟨 +
+⬛🟨🟦🟨 +
+⬛🟨🟨🟨 +
+⬛⬛⬛⬛ +
+⬛⬛⬛⬛
+
+|*Directly above / below / left / right*
+|The single neighboring cell in that direction.
+a|_Directly above B3_ +
+⬛⬛⬛⬛ +
+⬛🟨⬛⬛ +
+⬛🟦⬛⬛ +
+⬛⬛⬛⬛ +
+⬛⬛⬛⬛
+
+|*Above / below*
+|Every cell in the same column above or below the named suspect.
+a|_Below C2_ +
+⬛⬛⬛⬛ +
+⬛⬛🟦⬛ +
+⬛⬛🟨⬛ +
+⬛⬛🟨⬛ +
+⬛⬛🟨⬛
+
+|*Left / right of*
+|Every cell in the same row in that direction.
+a|_Right of B2_ +
+⬛⬛⬛⬛ +
+⬛🟦🟨🟨 +
+⬛⬛⬛⬛ +
+⬛⬛⬛⬛ +
+⬛⬛⬛⬛
+
+|*In between*
+|The cells strictly between two named suspects in the same row or column - the named suspects themselves are never included.
+a|_Between A1 and D1_ +
+🟦🟨🟨🟦 +
+⬛⬛⬛⬛ +
+⬛⬛⬛⬛ +
+⬛⬛⬛⬛ +
+⬛⬛⬛⬛
+
+|*Neighbors in common / share*
+|Suspects who neighbor both of the named suspects, ie: the overlapping group of neighbors. "Two Clone neighbors in common" means exactly two people touch both of them and are Clones; "no Clone neighbors in common" means nobody does.
+a|_In common neighbors of B3 and B5_ +
+⬛⬛⬛⬛ +
+⬛⬛⬛⬛ +
+⬛🟦⬛⬛ +
+🟨🟨🟨⬛ +
+⬛🟦⬛⬛
+
+|*Connected*
+|The named suspects form one unbroken chain, each suspect touching the next side-to-side - up, down, left, or right, never diagonally. Two suspects are connected only if they stand directly beside each other, and connected always involves at least 2 suspects - one person can never be connected to themselves.
+a|_B2, B3 and B4 are connected_ +
+⬛⬛⬛⬛ +
+⬛🟨⬛⬛ +
+⬛🟨⬛⬛ +
+⬛🟨⬛⬛ +
+⬛⬛⬛⬛
+
+|*Traits*
+|Visible features used to describe suspects: glasses, beards, halos, masks, baldness, red hair, blue hair, blue skin, and green skin. Hovering over this clue will highlight all the suspects who carry this trait. It is possible that a single suspect has multiple traits at once. 
+a|_Suspects with glasses_ +
+⬛⬛⬛⬛ +
+🟨⬛⬛⬛ +
+⬛⬛⬛🟨 +
+⬛⬛⬛⬛ +
+⬛⬛⬛⬛
+
+|*Odd / even*
+|Whether a count is odd or even. Zero is neither odd or even.
+a|_An odd number of Clones_ +
+⬛⬛⬛⬛ +
+⬛⬛⬛⬛ +
+🟥🟥🟥⬛ +
+⬛⬛⬛⬛ +
+⬛⬛⬛⬛
+
+|*Both*
+|Exactly two - "Both Authentics in row 3" means row 3 holds exactly two Authentics and the rest of the clue is about them.
+a|_Both Authentics_ +
+⬛⬛⬛⬛ +
+⬛⬛⬛⬛ +
+⬛⬛⬛⬛ +
+⬛⬛⬛⬛ +
+⬛🟩🟩⬛
+
+|*All*
+|Every member of the named group.
+a|_All in column B_ +
+⬛🟩⬛⬛ +
+⬛🟩⬛⬛ +
+⬛🟩⬛⬛ +
+⬛🟩⬛⬛ +
+⬛🟩⬛⬛
+
+|*The most / the fewest(least)*
+|Strictly more/less than anyone else, a tie never counts.
+a|_A3 has the most Clone neighbors_ +
+⬛⬛⬛⬛ +
+🟥🟥⬛⬛ +
+🟦🟥⬛⬛ +
+🟥🟥⬛⬛ +
+⬛⬛⬛⬛
+
+|*In total*
+|Added together. "D4 and A3 have 5 Clone neighbors in total" adds each suspect's clone neighbors together - a suspect neighboring both of them is counted twice. "6 Authentics in total" is a count across the whole board.
+a|_Neighbors of A3 and D4 in total_ +
+⬛⬛⬛⬛ +
+🟨🟨⬛⬛ +
+🟦🟨🟨🟨 +
+🟨🟨🟨🟦 +
+⬛⬛🟨🟨
+
+
+|*At least*
+|A minimum the count must meet or exceed - "at least 2 Authentics" is satisfied by two, three, or more.
+a|_At least 3 Clones_ +
+⬛⬛⬛⬛ +
+⬛⬛⬛⬛ +
+⬛⬛⬛⬛ +
+🟥🟥🟥🟨 +
+⬛⬛⬛⬛
+
+|*Exactly / only*
+|A precise count, no more and no less - "only one person" means exactly one.
+a|_Exactly 1 Authentic_ +
+⬛⬛⬛⬛ +
+⬛⬛⬛⬛ +
+⬛⬛⬛⬛ +
+⬛⬛⬛⬛ +
+⬛⬛🟩⬛
+
+
+|===
+
+=== Difficulty and Rewards
+
+New cases can be requested once every 4 hours (on the standard minigame cooldown timer). The wait begins as soon as a case is opened, and can be skipped by spending a sugar lump. Cases are assigned from a rotating pool within each difficulty.
+
+Cases are filed under five difficulties of increasing severity, each worth a different base score on your final report.
+
+[cols="^1,^1,^1,^1,^1"]
+|===
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1208.png[Difficulty 1] |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1106.png[Difficulty 2] |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1107.png[Difficulty 3] |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1108.png[Difficulty 4] |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2906.png[Difficulty 5]
+
+|*2* |*4* |*6* |*8* |*10*
+|===
+
+Higher difficulties unlock strictly in order, and only your performance at your current highest tier counts toward your promotion, though you may earn rewards at any level.
+
+* A flawless case (no hints or mistakes) earns an instant promotion.
+* Three cleared cases with fewer than 3 hints or mistakes each earns a promotion.
+* Five completed cases with fewer than 7 hints or mistakes each earns a promotion.
+
+Once all 20 individuals have been processed, the case can be submitted for compensation. Your final report is scored as the case's base score minus your mistakes and hints. 
+
+A case finished with 7 or more mistakes or hints is a failure and you will not receive a reward. Promotions and the case rotation persist through ascensions.
+
+Your score determines which reward tier your prize is rolled from. Difficult cases pay better.
+
+[cols="^1,^1,^1,^1,^1,^1", options="header"]
+|===
+|Score |Tier 1 |Tier 2 |Tier 3 |Tier 4 |Tier 5
+
+|10+
+|0%
+|0%
+|0%
+|10%
+|90%
+
+|9
+|0%
+|0%
+|0%
+|30%
+|70%
+
+|8
+|0%
+|0%
+|10%
+|50%
+|40%
+
+|7
+|0%
+|5%
+|30%
+|65%
+|0%
+
+|6
+|0%
+|15%
+|55%
+|30%
+|0%
+
+|5
+|5%
+|25%
+|60%
+|5%
+|0%
+
+|4
+|25%
+|55%
+|20%
+|0%
+|0%
+
+|3
+|40%
+|50%
+|10%
+|0%
+|0%
+
+|2
+|75%
+|25%
+|0%
+|0%
+|0%
+
+|1 or less
+|100%
+|0%
+|0%
+|0%
+|0%
+|===
+
+The prize is then held until you choose to redeem it, or ascend. Management has already decided you compensation and reloading will not yield a different reward. A held prize can be kept indefinitely, but starting a new scenario forfeits it. Some prizes draw on other minigames or systems; if that system isn't available to you, the prize has no effect.
+
+*Tier 5 Rewards*
+[cols="^1,3,6", options="header"]
+|===
+|Icon |Reward |Effect
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2914.png[Free sugar lump]
+|*Free sugar lump*
+|Gain 1 sugar lump.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0014.png[Clicking ×7]
+|*Clicking ×7 for 77 seconds*
+|Clicking power is multiplied by 7 for 77 seconds.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1133.png[Building Special]
+|*Gain a random Building Special*
+|You instantly gain a building special buff that you are eligible to receive.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2311.png[Extend buffs]
+|*Extend active buffs by 30 seconds*
+|Every active timed buff gains 30 seconds of duration.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0617.png[Dragon harvest]
+|*Gain a dragon harvest buff*
+|You instantly gain a dragon harvest buff.
+|===
+
+*Tier 4 Rewards*
+[cols="^1,3,6", options="header"]
+|===
+|Icon |Reward |Effect
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2306.png[Golden Cookie]
+|*Spawn a Golden Cookie*
+|A golden cookie appears immediately, its results are random. 
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0800.png[Reset minigame cooldowns]
+|*Reset minigame cooldowns*
+|Clears the 15-minute cooldown shared by sugar lump refills, letting you purchase another minigame refill immediately.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0305.png[Golden Cookies spawn faster]
+|*Golden Cookies spawn 25% faster for an hour*
+|Golden cookies appear 25% more often for 60 minutes.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3536.png[5 free Yous]
+|*Gain 5 free Yous*
+|Gain 5 You buildings for free.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2014.png[Double CpS]
+|*Double CpS for 7 minutes*
+|Cookie production ×2 for 7 minutes.
+|===
+
+*Tier 3 Rewards*
+[cols="^1,3,6", options="header"]
+|===
+|Icon |Reward |Effect
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0626.png[Random potion effect]
+|*Gain a random positive potion effect*
+|Applies the effect of one of 16 Potions Class potions, with no chance to misbrew. Requires the Potions Class minigame.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1125.png[Fill reagents]
+|*Fill your potion reagents*
+|Every reagent you have unlocked is refilled to its maximum storage. Requires the Potions Class minigame.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1416.png[Restore 50% mana]
+|*Restore 50% mana*
+|Restores half of your maximum Grimoire magic. Requires the Grimoire minigame.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2717.png[Rare sugar lump]
+|*Current sugar lump becomes rare*
+|Your growing sugar lump becomes bifurcated (45%), meaty (35%), caramelized (15%), or golden (5%).
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0825.png[24 hours of CpS]
+|*Gain 24 hours of CpS (50% cap)*
+|Gain cookies equal to 24 hours of production, capped at 50% of your bank.
+|===
+
+*Tier 2 Rewards*
+[cols="^1,3,6", options="header"]
+|===
+|Icon |Reward |Effect
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1117.png[Click frenzy]
+|*Gain a click frenzy*
+|You instantly gain a click frenzy buff.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1606.png[Forget season changes]
+|*Forget 5 season changes*
+|Up to 5 seasons switched this ascension are forgotten, lowering the escalating cost of the Season switcher.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1524.png[Garden ticks]
+|*Garden ticks 10 times*
+|The garden advances 10 ticks instantly. Requires the Farm minigame.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2015.png[Sugar lump matures faster]
+|*Current sugar matures 2 hours faster*
+|Your growing sugar lump matures 2 hours sooner. 
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2324.png[Reindeer and lanterns]
+|*Spawn 10 reindeer and lanterns*
+|10 reindeer and Lunar New Year lanterns arrive over a few seconds.
+|===
+
+*Tier 1 Rewards*
+[cols="^1,3,6", options="header"]
+|===
+|Icon |Reward |Effect
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2017.png[Wrath Cookie]
+|*Summon a Wrath Cookie*
+|A wrath cookie appears immediately.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0100.png[1 hour of CpS]
+|*Gain 1 hour worth of CpS (8% cap)*
+|Gain cookies equal to 1 hour of production, capped at 8% of your bank.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1000.png[Frenzy]
+|*Gain a frenzy buff*
+|You instantly gain a frenzy buff.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0300.png[Cheaper buildings and upgrades]
+|*Buildings & upgrades are 10% cheaper for 3 min*
+|All buildings and upgrades cost 10% less for 3 minutes.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1706.png[Downline actions last longer]
+|*New Downline actions last twice as long for 15min*
+|Downline actions started in the next 15 minutes run twice as long.
+|===
+
+=== Clone Escape Achievements
+
+Clone Escape introduces 5 new achievements that you can earn, these achievements respect the overall mod setting of Shadow or Normal achievements.
+
+[cols="^1,2,6", options="header"]
+|===
+|Icon |Achievement |Requirement
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3513.png[The Quick and the Duplicate]
+|*The Quick and the Duplicate*
+|Solve a Clone Escape puzzle in less than 2 minutes with no mistakes.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3233.png[An Allegedly Perfect Record]
+|*An Allegedly Perfect Record*
+|Solve 10 puzzles with no mistakes or hints.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3533.png[Doppelganger gang]
+|*Doppelganger gang*
+|Solve 123 puzzles.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3529.png[The Devil You Clone]
+|*The Devil You Clone*
+|Unlock the highest difficulty puzzles.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2307.png[The Devil Is in the Duplicates]
+|*The Devil Is in the Duplicates*
+|Solve a highest difficulty puzzle with no mistakes or hints.
+|===
