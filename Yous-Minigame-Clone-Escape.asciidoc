@@ -239,11 +239,13 @@ Higher difficulties unlock strictly in order, and only your performance at your 
 * Three cleared cases with fewer than 3 hints or mistakes each earns a promotion.
 * Five completed cases with fewer than 7 hints or mistakes each earns a promotion.
 
-Once all 20 individuals have been processed, the case can be submitted for compensation. Your final report is scored as the case's base score minus your mistakes and hints. 
+Once all 20 individuals have been processed, the case can be submitted for compensation. Your final report is scored as the case's base score minus your mistakes and hints. Mistakes remove one full point, supervisor hints remove half a point (rounded up). 
 
 A case finished with 7 or more mistakes or hints is a failure and you will not receive a reward. Promotions and the case rotation persist through ascensions.
 
-Your score determines which reward tier your prize is rolled from. Difficult cases pay better.
+Your score determines which reward tier your prize is rolled from. Difficult cases pay better and you will be docked for any errors or help you need. 
+
+Example: You play a middle tier puzzle (6 points). You make 2 mistakes and use 2 hints. Your final score is 3 points. See the Tier reward table below. 
 
 [cols="^1,^1,^1,^1,^1,^1", options="header"]
 |===
