@@ -322,7 +322,7 @@ Example: You play a middle tier puzzle (6 points). You make 2 mistakes and use 2
 |0%
 |===
 
-The prize is then held until you choose to redeem it, or ascend. Management has already decided you compensation and reloading will not yield a different reward. A held prize can be kept indefinitely, but starting a new scenario forfeits it. Some prizes draw on other minigames or systems; if that system isn't available to you, the prize has no effect.
+The prize is then held until you choose to redeem it, or ascend. Management has already decided you compensation and reloading will not yield a different reward. A held prize can be kept indefinitely, but starting a new scenario forfeits it. Some prizes require other minigames to be unlocked to have an effect.
 
 *Tier 5 Rewards*
 [cols="^1,3,6", options="header"]
