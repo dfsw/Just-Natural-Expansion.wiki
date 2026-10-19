@@ -36,6 +36,7 @@ You can find [>>installation directions here.<<](https://github.com/dfsw/Just-Na
     * [Alchemy Lab: Potions Class](https://github.com/dfsw/Just-Natural-Expansion/wiki/Alchemy-Labs-Minigame-Potion-Class)
     * [Fractal Engine: Downline](https://github.com/dfsw/Just-Natural-Expansion/wiki/Fractal-Engine-Minigame-Downline)
     * [Javascript Console: Terminal](https://github.com/dfsw/Just-Natural-Expansion/wiki/Javascript-Console-Minigame-Terminal)
+    * [Yous - JNE Clone Escape](https://github.com/dfsw/Just-Natural-Expansion/wiki/Yous-Minigame-Clone-Escape)
 * Holiday Seasons
     * [Lunar New Year](https://github.com/dfsw/Just-Natural-Expansion/wiki/Lunar-New-Year)
 
