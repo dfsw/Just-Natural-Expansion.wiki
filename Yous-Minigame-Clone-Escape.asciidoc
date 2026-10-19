@@ -222,7 +222,7 @@ a|_Exactly 1 Authentic_ +
 
 === Difficulty and Rewards
 
-New cases can be requested once every 4 hours (on the standard minigame cooldown timer). The wait begins as soon as a case is opened, and can be skipped by spending a sugar lump. Cases are assigned from a rotating pool within each difficulty.
+New cases can be requested once every 2 hours (on the standard minigame cooldown timer). The wait begins as soon as a case is opened, and can be skipped by spending a sugar lump. Cases are assigned from a rotating pool within each difficulty.
 
 Cases are filed under five difficulties of increasing severity, each worth a different base score on your final report.
 
@@ -395,7 +395,7 @@ The prize is then held until you choose to redeem it, or ascend. Management has 
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2717.png[Rare sugar lump]
 |*Current sugar lump becomes rare*
-|Your growing sugar lump becomes bifurcated (45%), meaty (35%), caramelized (15%), or golden (5%).
+|Your growing sugar lump becomes bifurcated (50%), meaty (40%), caramelized (9%), or golden (1%).
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0825.png[24 hours of CpS]
 |*Gain 24 hours of CpS (50% cap)*
@@ -452,6 +452,10 @@ The prize is then held until you choose to redeem it, or ascend. Management has 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1706.png[Downline actions last longer]
 |*New Downline actions last twice as long for 15min*
 |Downline actions started in the next 15 minutes run twice as long.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1601.png[Free play]
+|*Free Play*
+|Resets the cooldown on your next Clone Escape scenario.
 |===
 
 === Clone Escape Achievements
