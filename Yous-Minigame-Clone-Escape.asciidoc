@@ -1,5 +1,7 @@
 == You Minigame: Clone Escape
 
+image::https://github.com/dfsw/Cookies/raw/refs/heads/main/assets/cloneEscape1.png[image,width=500]
+
 *Congratulations!* You’ve been selected for a temporary position with _Clone Recovery & Sorting®_. No experience necessary. A brief orientation will provide everything management has determined you need to know.
 
 Thanks to modern safeguards, rigorous oversight, and our industry-leading containment procedures, no clone has ever escaped from a cloning facility.
@@ -26,6 +28,8 @@ With your help, we intend to keep it that way.
 _There is nothing to worry about._
 
 === How to Play
+
+image::https://github.com/dfsw/Cookies/raw/refs/heads/main/assets/cloneEscape2.png[image,width=500]
 
 Each case lines up 20 suspects in a grid of columns (lettered A-D) and rows (numbered 1-5). Every suspect is secretly a Clone or an Authentic. The intel report begins with one free piece of information, and correctly sorting reveals additional clues When all 20 have been processed, the case can be submitted for final compensation.
 
@@ -219,6 +223,8 @@ a|_Exactly 1 Authentic_ +
 |===
 
 === Difficulty and Rewards
+
+image::https://github.com/dfsw/Cookies/raw/refs/heads/main/assets/cloneEscape3.png[image,width=500]
 
 New cases can be requested once every 2 hours (on the standard minigame cooldown timer). The wait begins as soon as a case is opened, and can be skipped by spending a sugar lump. Cases are assigned from a rotating pool within each difficulty.
 
