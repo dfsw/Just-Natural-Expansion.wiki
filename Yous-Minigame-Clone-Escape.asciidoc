@@ -200,6 +200,15 @@ a|_Neighbors of A3 and D4 in total_ +
 🟨🟨🟨🟦 +
 ⬛⬛🟨🟨
 
+|*Shared*
+|Neighbors of both the name suspects in an overlapping group. "B2 and A3 share 2 Clone neighbors"
+a|_Neighbors of A2 and A3 in total_ +
+⬛⬛⬛⬛ +
+🟨🟦⬛⬛ +
+🟦🟨⬛⬛ +
+⬛⬛⬛⬛ +
+⬛⬛⬛⬛
+
 
 |*At least*
 |A minimum the count must meet or exceed - "at least 2 Authentics" is satisfied by two, three, or more.
