@@ -1,4 +1,14 @@
 ## Changelog
+
+### Version 0.8.0 - Major Version - Clones!
+
+* Introducing Clone Escape, an entirely new minigame for the Yous building. You have been hired as a temporary worker for the highly respected Clone Recovery & Sorting® company. Your task is sorting out who is a clone and who is an authenic. Use logic, reason, and deduction to accomplish your task and earn powerful combo building rewards.
+* Discord link works on Steam again, come join us!
+* Downline now provides full prestige CpS even when frozen but current round CpS is still reduced.
+* Hardened the save/restore system further for a potential edge case that might cause mod achievements being lost on a failed load.
+* Terminal Minigame achievements are more…achievable
+* Minor bug fixes, improvements, and code cleanup.
+
 ### Version 0.7.3
 * Fever nightmares now properly reset failed potion counts which is used for various things. 
 * If you are running CYOL the Just Natural Expansion Sugar Predictor user interface will be hidden to prevent conflicts.
