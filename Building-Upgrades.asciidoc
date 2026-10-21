@@ -1,5 +1,4 @@
 === Building Upgrades
-_Note: These upgrades provide cumulative 5% cost reductions for their respective buildings. Each upgrade applies a 5% discount to the remaining cost, so owning all 6 upgrades for a building provides approximately a 26.5% total discount._
 
 ===== Grandma
 [cols="^1,3,4,3,6", options="header"]
