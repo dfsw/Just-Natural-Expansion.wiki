@@ -202,7 +202,7 @@ a|_Neighbors of A3 and D4 in total_ +
 
 |*Shared*
 |Neighbors of both the name suspects in an overlapping group. "B2 and A3 share 2 Clone neighbors"
-a|_Neighbors of A2 and A3 in total_ +
+a|_Shared neighbors of B2 and A3_ +
 ⬛⬛⬛⬛ +
 🟨🟦⬛⬛ +
 🟦🟨⬛⬛ +
