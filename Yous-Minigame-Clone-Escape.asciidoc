@@ -488,5 +488,5 @@ Clone Escape introduces 5 new achievements that you can earn, these achievements
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2307.png[The Devil Is in the Duplicates]
 |*The Devil Is in the Duplicates*
-|Solve a highest difficulty puzzle with no mistakes or hints.
+|Solve a highest difficulty puzzle with no mistakes or hints. _Reloading your save invalidates this achievement from being able to be awarded, I'm onto you._
 |===
