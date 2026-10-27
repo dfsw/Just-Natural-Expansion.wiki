@@ -415,39 +415,39 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0012.png[Beyond the speed of dough]
 | *Beyond the speed of dough*
-| Bake *100 octodecillion Cookies* per second
+| Bake *1 octodecillion Cookies* per second
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0112.png[Speed of sound]
 | *Speed of sound*
-| Bake *1 novemdecillion Cookies* per second
+| Bake *10 octodecillion Cookies* per second
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0212.png[Speed of light]
 | *Speed of light*
-| Bake *10 novemdecillion Cookies* per second
+| Bake *100 octodecillion Cookies* per second
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0312.png[Faster than light]
 | *Faster than light*
-| Bake *100 novemdecillion Cookies* per second
+| Bake *1 novemdecillion Cookies* per second
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0412.png[Speed of thought]
 | *Speed of thought*
-| Bake *1 vigintillion Cookies* per second
+| Bake *10 novemdecillion Cookies* per second
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0512.png[Faster than speed of thought]
 | *Faster than speed of thought*
-| Bake *10 vigintillion Cookies* per second
+| Bake *100 novemdecillion Cookies* per second
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0612.png[Plaid]
 | *Plaid*
-| Bake *100 vigintillion Cookies* per second
+| Bake *1 vigintillion Cookies* per second
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0712.png[Somehow faster than plaid]
 | *Somehow faster than plaid*
-| Bake *1 unvigintillion Cookies* per second
+| Bake *10 vigintillion Cookies* per second
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0812.png[Transcending the very concept of speed itself]
 | *Transcending the very concept of speed itself*
-| Bake *10 unvigintillion Cookies* per second
+| Bake *100 vigintillion Cookies* per second
 
 |===
 
@@ -625,11 +625,11 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0112.png[The Flour Flood]
 | *The Flour Flood*
-| Bake *10 quattuorvigintillion cookies* in one ascension.
+| Bake *1 quattuorvigintillion cookies* in one ascension.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0212.png[The Ovenverse]
 | *The Ovenverse*
-| Bake *1 quinvigintillion cookies* in one ascension.
+| Bake *100 quattuorvigintillion cookies* in one ascension.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0312.png[The Crumb Crusade]
 | *The Crumb Crusade*
@@ -637,11 +637,11 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0412.png[The Final Batch]
 | *The Final Batch*
-| Bake *100 quinvigintillion cookies* in one ascension.
+| Bake *1 sexvigintillion cookies* in one ascension.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0512.png[The Ultimate Ascension]
 | *The Ultimate Ascension*
-| Bake *1 septenvigintillion cookies* in one ascension.
+| Bake *10 sexvigintillion cookies* in one ascension.
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0612.png[The Transcendent Rise]
 | *The Transcendent Rise*
@@ -803,15 +803,15 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0021.png[Click II: the sequel]
 | *Click II: the sequel*
+| Make *100 quindecillion cookies* just from cursors
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0022.png[Click III: we couldn't get Adam Sandler so it stars Jerry Seinfeld for some reason]
+| *Click III: we couldn't get Adam Sandler so it stars Jerry Seinfeld for some reason*
 | Make *100 sexdecillion cookies* just from cursors
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0022.png[Click III: we couldn't get Adam so it stars Jerry Seinfeld for some reason]
-| *Click III: we couldn't get Adam so it stars Jerry Seinfeld for some reason*
-| Make *100 novemdecillion cookies* just from cursors
-
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0023.png[Click IV: 3% on rotten tomatoes]
-| *Click IV: 3% on rotten tomatoes*
-| Make *100 vigintillion cookies* just from cursors
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0023.png[Click IV: 3% fresh on rotten tomatoes]
+| *Click IV: 3% fresh on rotten tomatoes*
+| Make *100 septendecillion cookies* just from cursors
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0019.png[Rowdy shadow puppets]
 | *Rowdy shadow puppets*
@@ -877,15 +877,15 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0121.png[Scone with the wind]
 | *Scone with the wind*
-| Make *100 sexdecillion cookies* just from grandmas
+| Make *100 quindecillion cookies* just from grandmas
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0122.png[The flour of youth]
 | *The flour of youth*
-| Make *100 novemdecillion cookies* just from grandmas
+| Make *100 sexdecillion cookies* just from grandmas
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0123.png[Bake-ageddon]
 | *Bake-ageddon*
-| Make *100 vigintillion cookies* just from grandmas
+| Make *100 septendecillion cookies* just from grandmas
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0119.png[Loaf & behold]
 | *Loaf & behold*
@@ -951,15 +951,15 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0221.png[Rake in the greens]
 | *Rake in the greens*
-| Make *1 quindecillion cookies* just from farms
+| Make *1 quattuordecillion cookies* just from farms
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0222.png[The great threshering]
 | *The great threshering*
-| Make *1 octodecillion cookies* just from farms
+| Make *1 quindecillion cookies* just from farms
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0223.png[Bushels of burden]
 | *Bushels of burden*
-| Make *1 novemdecillion cookies* just from farms
+| Make *1 sexdecillion cookies* just from farms
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0219.png[Huge-er tracts of land]
 | *Huge-er tracts of land*
@@ -1025,15 +1025,15 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0321.png[Ore d'oeuvres]
 | *Ore d'oeuvres*
-| Make *10 quindecillion cookies* just from mines
+| Make *10 quattuordecillion cookies* just from mines
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0322.png[Seismic yield]
 | *Seismic yield*
-| Make *10 octodecillion cookies* just from mines
+| Make *10 quindecillion cookies* just from mines
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0323.png[Billionaire's bedrock]
 | *Billionaire's bedrock*
-| Make *10 novemdecillion cookies* just from mines
+| Make *10 sexdecillion cookies* just from mines
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0319.png[Cave-in king]
 | *Cave-in king*
@@ -1099,15 +1099,15 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0421.png[Sweatshop symphony]
 | *Sweatshop symphony*
-| Make *100 quindecillion cookies* just from factories
+| Make *100 quattuordecillion cookies* just from factories
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0422.png[Cookieconomics 101]
 | *Cookieconomics 101*
-| Make *100 octodecillion cookies* just from factories
+| Make *100 quindecillion cookies* just from factories
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0423.png[Mass production messiah]
 | *Mass production messiah*
-| Make *100 novemdecillion cookies* just from factories
+| Make *100 sexdecillion cookies* just from factories
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0419.png[Boilerplate overlord]
 | *Boilerplate overlord*
@@ -1173,15 +1173,15 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1521.png[Compound interest, compounded]
 | *Compound interest, compounded*
-| Make *1 sexdecillion cookies* just from banks
+| Make *1 quindecillion cookies* just from banks
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1522.png[Arbitrage avalanche]
 | *Arbitrage avalanche*
-| Make *1 novemdecillion cookies* just from banks
+| Make *1 sexdecillion cookies* just from banks
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1523.png[Ponzi à la mode]
 | *Ponzi à la mode*
-| Make *1 vigintillion cookies* just from banks
+| Make *1 septendecillion cookies* just from banks
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1119.png[Credit conjurer]
 | *Credit conjurer*
@@ -1247,15 +1247,15 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1621.png[Temple treasury overflow]
 | *Temple treasury overflow*
-| Make *10 sexdecillion cookies* just from temples
+| Make *10 quindecillion cookies* just from temples
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1622.png[Pantheon payout]
 | *Pantheon payout*
-| Make *10 novemdecillion cookies* just from temples
+| Make *10 sexdecillion cookies* just from temples
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1623.png[Sacred surplus]
 | *Sacred surplus*
-| Make *10 vigintillion cookies* just from temples
+| Make *10 septendecillion cookies* just from temples
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1219.png[Acolyte ascendant]
 | *Acolyte ascendant*
@@ -1321,15 +1321,15 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1721.png[Rabbits per minute]
 | *Rabbits per minute*
-| Make *100 sexdecillion cookies* just from wizard towers
+| Make *100 quindecillion cookies* just from wizard towers
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1722.png[Hocus bonus]
 | *Hocus bonus*
-| Make *100 novemdecillion cookies* just from wizard towers
+| Make *100 sexdecillion cookies* just from wizard towers
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1723.png[Magic dividends]
 | *Magic dividends*
-| Make *100 vigintillion cookies* just from wizard towers
+| Make *100 septendecillion cookies* just from wizard towers
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1319.png[Archmage of Meringue]
 | *Archmage of Meringue*
@@ -1395,15 +1395,15 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0521.png[Cargo cult classic]
 | *Cargo cult classic*
-| Make *1 septendecillion cookies* just from shipments
+| Make *1 sexdecillion cookies* just from shipments
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0522.png[Universal basic shipping]
 | *Universal basic shipping*
-| Make *1 vigintillion cookies* just from shipments
+| Make *1 septendecillion cookies* just from shipments
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0523.png[Comet-to-consumer]
 | *Comet-to-consumer*
-| Make *1 unvigintillion cookies* just from shipments
+| Make *1 octodecillion cookies* just from shipments
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0519.png[Quartermaster of Orbits]
 | *Quartermaster of Orbits*
@@ -1469,15 +1469,15 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0621.png[Lead into bread]
 | *Lead into bread*
-| Make *10 septendecillion cookies* just from alchemy labs
+| Make *10 sexdecillion cookies* just from alchemy labs
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0622.png[Philosopher's yield]
 | *Philosopher's yield*
-| Make *10 vigintillion cookies* just from alchemy labs
+| Make *10 septendecillion cookies* just from alchemy labs
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0623.png[Auronomical returns]
 | *Auronomical returns*
-| Make *10 unvigintillion cookies* just from alchemy labs
+| Make *10 octodecillion cookies* just from alchemy labs
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0619.png[Retort wrangler]
 | *Retort wrangler*
@@ -1543,15 +1543,15 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0721.png[Spacetime surcharge]
 | *Spacetime surcharge*
-| Make *100 septendecillion cookies* just from portals
+| Make *100 sexdecillion cookies* just from portals
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0722.png[Interdimensional yield farming]
 | *Interdimensional yield farming*
-| Make *100 vigintillion cookies* just from portals
+| Make *100 septendecillion cookies* just from portals
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0723.png[Event-horizon markup]
 | *Event-horizon markup*
-| Make *100 unvigintillion cookies* just from portals
+| Make *100 octodecillion cookies* just from portals
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0719.png[Non-Euclidean doorman]
 | *Non-Euclidean doorman*
@@ -1617,15 +1617,15 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0821.png[Future Profits, Past Tense]
 | *Future Profits, Past Tense*
-| Make *1 octodecillion cookies* just from time machines
+| Make *1 septendecillion cookies* just from time machines
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0822.png[Infinite Loop, Infinite Loot]
 | *Infinite Loop, Infinite Loot*
-| Make *1 unvigintillion cookies* just from time machines
+| Make *1 octodecillion cookies* just from time machines
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0823.png[Back Pay from the Big Bang]
 | *Back Pay from the Big Bang*
-| Make *1 duovigintillion cookies* just from time machines
+| Make *1 novemdecillion cookies* just from time machines
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0819.png[Minute handler]
 | *Minute handler*
@@ -1691,15 +1691,15 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1321.png[Pair production payout]
 | *Pair production payout*
-| Make *10 octodecillion cookies* just from antimatter condensers
+| Make *10 septendecillion cookies* just from antimatter condensers
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1322.png[Cross-section surplus]
 | *Cross-section surplus*
-| Make *10 unvigintillion cookies* just from antimatter condensers
+| Make *10 octodecillion cookies* just from antimatter condensers
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1323.png[Powers of crumbs]
 | *Powers of crumbs*
-| Make *10 duovigintillion cookies* just from antimatter condensers
+| Make *10 novemdecillion cookies* just from antimatter condensers
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0919.png[Quark wrangler]
 | *Quark wrangler*
@@ -1765,15 +1765,15 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1421.png[Photons pay dividends]
 | *Photons pay dividends*
-| Make *100 octodecillion cookies* just from prisms
+| Make *100 septendecillion cookies* just from prisms
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1422.png[Spectral surplus]
 | *Spectral surplus*
-| Make *100 unvigintillion cookies* just from prisms
+| Make *100 octodecillion cookies* just from prisms
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1423.png[Dawn of plenty]
 | *Dawn of plenty*
-| Make *100 duovigintillion cookies* just from prisms
+| Make *100 novemdecillion cookies* just from prisms
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1019.png[Master of refraction]
 | *Master of refraction*
@@ -1839,15 +1839,15 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1821.png[Against all odds & ends]
 | *Against all odds & ends*
-| Make *1 novemdecillion cookies* just from chancemakers
+| Make *1 octodecillion cookies* just from chancemakers
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1822.png[Monte Carlo windfall]
 | *Monte Carlo windfall*
-| Make *1 duovigintillion cookies* just from chancemakers
+| Make *1 novemdecillion cookies* just from chancemakers
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1823.png[Fate-backed securities]
 | *Fate-backed securities*
-| Make *1 trevigintillion cookies* just from chancemakers
+| Make *1 vigintillion cookies* just from chancemakers
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1419.png[Seedkeeper of Fortune]
 | *Seedkeeper of Fortune*
@@ -1913,15 +1913,15 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1921.png[Infinite series surplus]
 | *Infinite series surplus*
-| Make *10 novemdecillion cookies* just from fractal engines
+| Make *10 octodecillion cookies* just from fractal engines
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1922.png[Geometric mean feast]
 | *Geometric mean feast*
-| Make *10 duovigintillion cookies* just from fractal engines
+| Make *10 novemdecillion cookies* just from fractal engines
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1923.png[Fractal jackpot]
 | *Fractal jackpot*
-| Make *10 trevigintillion cookies* just from fractal engines
+| Make *10 vigintillion cookies* just from fractal engines
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1519.png[Archfractal]
 | *Archfractal*
@@ -1987,15 +1987,15 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2021.png[Cookies per second()++]
 | *Cookies per second()++*
-| Make *100 novemdecillion cookies* just from javascript consoles
+| Make *100 octodecillion cookies* just from javascript consoles
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2022.png[Promise.all(paydays)]
 | *Promise.all(paydays)*
-| Make *100 duovigintillion cookies* just from javascript consoles
+| Make *100 novemdecillion cookies* just from javascript consoles
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2023.png[Async and ye shall receive]
 | *Async and ye shall receive*
-| Make *100 trevigintillion cookies* just from javascript consoles
+| Make *100 vigintillion cookies* just from javascript consoles
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1619.png[Stack tracer]
 | *Stack tracer*
@@ -2061,15 +2061,15 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2121.png[Crossover dividends]
 | *Crossover dividends*
-| Make *1 vigintillion cookies* just from idleverses
+| Make *1 novemdecillion cookies* just from idleverses
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2122.png[Many-Worlds ROI]
 | *Many-Worlds ROI*
-| Make *1 trevigintillion cookies* just from idleverses
+| Make *1 vigintillion cookies* just from idleverses
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2123.png[Continuity bonus]
 | *Continuity bonus*
-| Make *1 quattuorvigintillion cookies* just from idleverses
+| Make *1 unvigintillion cookies* just from idleverses
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1719.png[Canon custodian]
 | *Canon custodian*
@@ -2135,15 +2135,15 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2221.png[Brainstorm dividend]
 | *Brainstorm dividend*
-| Make *10 vigintillion cookies* just from cortex bakers
+| Make *10 novemdecillion cookies* just from cortex bakers
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2222.png[Thought economy boom]
 | *Thought economy boom*
-| Make *10 trevigintillion cookies* just from cortex bakers
+| Make *10 vigintillion cookies* just from cortex bakers
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2223.png[Neural net worth]
 | *Neural net worth*
-| Make *10 quattuorvigintillion cookies* just from cortex bakers
+| Make *10 unvigintillion cookies* just from cortex bakers
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1819.png[Chief Thinker Officer]
 | *Chief Thinker Officer*
@@ -2209,15 +2209,15 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2321.png[Personal growth]
 | *Personal growth*
-| Make *100 vigintillion cookies* just from You
+| Make *100 novemdecillion cookies* just from You
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2322.png[Economies of selves]
 | *Economies of selves*
-| Make *100 trevigintillion cookies* just from You
+| Make *100 vigintillion cookies* just from You
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2323.png[Self-sustaining singularity]
 | *Self-sustaining singularity*
-| Make *100 quattuorvigintillion cookies* just from You
+| Make *100 unvigintillion cookies* just from You
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1919.png[Identity custodian]
 | *Identity custodian*
