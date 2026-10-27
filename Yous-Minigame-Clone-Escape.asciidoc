@@ -380,13 +380,13 @@ The prize is then held until you choose to redeem it, or ascend. Management has 
 |*Golden Cookies spawn 25% faster for an hour*
 |Golden cookies appear 25% more often for 60 minutes.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3536.png[5 free Yous]
-|*Gain 5 free Yous*
-|Gain 5 You buildings for free.
-
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2014.png[Double CpS]
 |*Double CpS for 7 minutes*
 |Cookie production ×2 for 7 minutes.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1416.png[Restore 50% mana]
+|*Restore 50% mana*
+|Restores half of your maximum Grimoire magic. Requires the Wizard tower minigame.
 |===
 
 *Tier 3 Rewards*
@@ -394,17 +394,13 @@ The prize is then held until you choose to redeem it, or ascend. Management has 
 |===
 |Icon |Reward |Effect
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0626.png[Random potion effect]
-|*Gain a random positive potion effect*
-|Applies the effect of one of 16 Potions Class potions, with no chance to misbrew. Requires the Potions Class minigame.
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3536.png[5 free Yous]
+|*Gain 5 free Yous*
+|Gain 5 You buildings for free.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1125.png[Fill reagents]
 |*Fill your potion reagents*
 |Every reagent you have unlocked is refilled to its maximum storage. Requires the Potions Class minigame.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1416.png[Restore 50% mana]
-|*Restore 50% mana*
-|Restores half of your maximum Grimoire magic. Requires the Grimoire minigame.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2717.png[Rare sugar lump]
 |*Current sugar lump becomes rare*
@@ -413,6 +409,10 @@ The prize is then held until you choose to redeem it, or ascend. Management has 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0825.png[24 hours of CpS]
 |*Gain 24 hours of CpS (50% cap)*
 |Gain cookies equal to 24 hours of production, capped at 50% of your bank.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1117.png[Click frenzy]
+|*Gain a click frenzy*
+|You instantly gain a click frenzy buff.
 |===
 
 *Tier 2 Rewards*
@@ -420,9 +420,9 @@ The prize is then held until you choose to redeem it, or ascend. Management has 
 |===
 |Icon |Reward |Effect
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1117.png[Click frenzy]
-|*Gain a click frenzy*
-|You instantly gain a click frenzy buff.
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0626.png[Random potion effect]
+|*Gain a random positive potion effect*
+|Applies the effect of one of 16 Potions Class potions, with no chance to misbrew. Requires the Potions Class minigame.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1606.png[Forget season changes]
 |*Forget 5 season changes*
