@@ -377,8 +377,8 @@ The prize is then held until you choose to redeem it, or ascend. Management has 
 |Clears the 15-minute cooldown shared by sugar lump refills, letting you purchase another minigame refill immediately.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0305.png[Golden Cookies spawn faster]
-|*Golden Cookies spawn 25% faster for an hour*
-|Golden cookies appear 25% more often for 60 minutes.
+|*Golden Cookies spawn faster*
+|Golden cookies appear 15% more often for 60 minutes.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2014.png[Double CpS]
 |*Double CpS for 7 minutes*
