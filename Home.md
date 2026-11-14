@@ -39,6 +39,7 @@ You can find [>>installation directions here.<<](https://github.com/dfsw/Just-Na
     * [You: Clone Escape](https://github.com/dfsw/Just-Natural-Expansion/wiki/Yous-Minigame-Clone-Escape)
 * Holiday Seasons
     * [Lunar New Year](https://github.com/dfsw/Just-Natural-Expansion/wiki/Lunar-New-Year)
+    * [Thanksgiving and Black Friday](https://github.com/dfsw/Just-Natural-Expansion/wiki/Thanksgiving-Black-Friday)
 
 * Challenge Modes 
     * [Puzzle Mode](https://github.com/dfsw/Just-Natural-Expansion/wiki/Challenge-Modes#-puzzle-mode)
