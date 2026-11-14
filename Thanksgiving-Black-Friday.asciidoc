@@ -1,0 +1,123 @@
+
+== Thanksgiving Season
+
+Thanksgiving is a new seasonal holiday in Just Natural Expansion. Come celebrate overeating and mindless consumerism like only an American can. During this season wild crazed turkeys sprint across the screen in an erratic fashion, clicking them grants cookies and a chance to collect a Black Friday minigame coupon. 
+
+Thanksgiving can be triggered manually by purchasing the Cornucopia biscuit upgrade (With Season Switcher purchased), or it will occur automatically during the American Thanksgiving period in late November.
+
+=== Turkeys
+
+Turkeys may spawn while Thanksgiving is active. Each turkey enters from either side of the screen, they are quick, erratic, and prone to sudden direct changes. Collecting a turkey will award you some cookies as well as a chance to find a valuable Black Friday minigame coupon. 
+
+A turkey spawn plays well… a turkey sound if you have a sound for golden cookies selected in the Cookie Sound Selector (vanilla heavenly upgrade).
+
+=== Coupons
+
+Coupons can be found from turkeys, as well as occasionally from golden and wrath cookies during Thanksgiving. The price of a coupon increases the more coupons you already own. There is one coupon per minigame that will expand the capabilities of that minigame. 
+
+[cols="^1,1,2,4", options="header"]
+|===
+|Icon |Coupon |Building |Effect
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1911.png[Coupon Code]
+|*Coupon Code*
+|Javascript console
+|*+1* Terminal slot.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2211.png[Your Other Half Off]
+|*Your Other Half Off*
+|You
+|Clone Escape cooldown is *25%* faster.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0611.png[A Steep Discount]
+|*A Steep Discount*
+|Alchemy lab
+|Brew time is *10%* faster.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1811.png[Refer a Friend]
+|*Refer a Friend*
+|Fractal engine
+|Downline actions last *10%* longer.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0211.png[Yard sale]
+|*Yard sale*
+|Farm
+|Garden plants mutate *10%* more.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1511.png[Unlimited free refills]
+|*Unlimited free refills*
+|Wizard tower
+|Mana recharges *5%* faster.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1411.png[The Gods Must Be Clearance]
+|*The Gods Must Be Clearance*
+|Temple
+|Pantheon cooldowns are *10%* faster.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1311.png[Overstock Sale]
+|*Overstock Sale*
+|Bank
+|Stock Market loans last *10%* longer.
+|===
+
+=== Activation
+
+Thanksgiving activates automatically during the Thanksgiving period, which runs from the Wednesday before US Thanksgiving (the fourth Thursday of November) through the Tuesday after it.
+
+* *Season window* - Wednesday before through Tuesday after the fourth Thursday of November
+* *Manual trigger* - Purchase the Cornucopia biscuit (With Season Switcher purchased).
+
+Automatic activation can be disabled by turning off the Extra Seasons mod setting. Triggering another season cancels the current one.
+
+=== Thanksgiving Achievements
+
+Thanksgiving introduces 3 new achievements. These achievements respect the overall mod setting of Shadow or Normal achievements.
+
+[cols="^1,2,6", options="header"]
+|===
+|Icon |Achievement |Requirement
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1816.png[Gobble gobble]
+|*Gobble gobble*
+|Catch 200 turkeys across all ascensions.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2921.png[The consumerist]
+|*The consumerist*
+|Own all eight Black Friday coupons.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1815.png[Dinner first]
+|*Dinner first*
+|Catch a turkey during a cookie storm.
+|===
+
+=== Mini Game Interactions
+
+Coupons add effects to the minigames listed above, and they stay active for as long as you own them.
+
+Two potions from https://github.com/dfsw/Just-Natural-Expansion/wiki/Alchemy-Labs-Minigame-Potion-Class[Potions Class] also affect turkeys:
+
+* *Decoction of Winter* - Seasonal spawns are 25% more common for the next hour (or stop entirely if misbrewed)
+* *Whisper of Boreas* - Seasonal rewards are increased by 20% for 30 minutes (or decreased by 50% if misbrewed)
+
+Switching to the Thanksgiving season has also been added to https://github.com/dfsw/Just-Natural-Expansion/wiki/Javascript-Console-Minigame-Terminal[Terminal Minigame]
+
+=== Selebrak, Spirit of Festivities
+
+When Selebrak is slotted, he speeds up turkey spawns and slows turkeys down, making them easier to catch.
+
+[cols="^1,2,2", options="header"]
+|===
+|Slot|Turkey Spawn Rate |Turkey Speed
+
+|Diamond slot
+|15% faster turkey spawns
+|10% slower turkeys
+
+|Ruby slot
+|10% faster turkey spawns
+|7% slower turkeys
+
+|Jade slot
+|5% faster turkey spawns
+|3% slower turkeys
+|===
