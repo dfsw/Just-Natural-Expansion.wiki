@@ -158,7 +158,7 @@ Reagents are collected by performing actions throughout the game. Once unlocked 
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0019.png[Roots]
 |*Roots*
-|Found by harvesting mature Cocoroots, Queenbeets, or Duketater in the Garden.
+|Found by harvesting mature Chocoroots, Queenbeets, or Duketater in the Garden.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1424.png[Fungus Culture]
 |*Fungus Culture*
