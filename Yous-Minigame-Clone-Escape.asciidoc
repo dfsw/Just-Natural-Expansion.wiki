@@ -395,8 +395,8 @@ The prize is then held until you choose to redeem it, or ascend. Management has 
 |Icon |Reward |Effect
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3536.png[5 free Yous]
-|*Gain 5 free Yous*
-|Gain 5 You buildings for free.
+|*Gain 5 Yous*
+|Gain 5 You buildings.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1125.png[Fill reagents]
 |*Fill your potion reagents*
