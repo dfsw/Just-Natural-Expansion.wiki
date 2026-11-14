@@ -17,46 +17,46 @@ Coupons can be found from turkeys, as well as occasionally from golden and wrath
 
 [cols="^1,1,2,4", options="header"]
 |===
-|Icon |Coupon |Building |Effect
+|Icon |Coupon |Minigame |Effect
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1911.png[Coupon Code]
 |*Coupon Code*
-|Javascript console
+|Terminal
 |*+1* Terminal slot.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2211.png[Your Other Half Off]
 |*Your Other Half Off*
-|You
+|Clone Escape
 |Clone Escape cooldown is *25%* faster.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0611.png[A Steep Discount]
 |*A Steep Discount*
-|Alchemy lab
+|Potions Class
 |Brew time is *10%* faster.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1811.png[Refer a Friend]
 |*Refer a Friend*
-|Fractal engine
+|Downline
 |Downline actions last *10%* longer.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0211.png[Yard sale]
 |*Yard sale*
-|Farm
+|Garden
 |Garden plants mutate *10%* more.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1511.png[Unlimited free refills]
 |*Unlimited free refills*
-|Wizard tower
+|Grimoire
 |Mana recharges *5%* faster.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1411.png[The Gods Must Be Clearance]
 |*The Gods Must Be Clearance*
-|Temple
+|Pantheon
 |Pantheon cooldowns are *10%* faster.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1311.png[Overstock Sale]
 |*Overstock Sale*
-|Bank
+|Stock Market
 |Stock Market loans last *10%* longer.
 |===
 
