@@ -485,7 +485,7 @@ Clone Escape introduces 5 new achievements that you can earn, these achievements
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3233.png[An Allegedly Perfect Record]
 |*An Allegedly Perfect Record*
-|Solve 10 puzzles with no mistakes or hints.
+|Solve 10 puzzles with no errors or hints.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3533.png[Doppelganger gang]
 |*Doppelganger gang*
@@ -497,5 +497,5 @@ Clone Escape introduces 5 new achievements that you can earn, these achievements
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2307.png[The Devil Is in the Duplicates]
 |*The Devil Is in the Duplicates*
-|Solve a highest difficulty puzzle with no mistakes or hints. _Reloading your save invalidates this achievement from being able to be awarded, I'm onto you._
+|Solve a highest difficulty puzzle with no errors or hints. _Reloading your save invalidates this achievement from being able to be awarded, I'm onto you._
 |===
