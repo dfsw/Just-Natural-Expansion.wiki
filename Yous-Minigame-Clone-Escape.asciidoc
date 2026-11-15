@@ -481,7 +481,7 @@ Clone Escape introduces 5 new achievements that you can earn, these achievements
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3513.png[The Quick and the Duplicate]
 |*The Quick and the Duplicate*
-|Solve a Clone Escape puzzle in less than 2 minutes with no mistakes.
+|Solve a Clone Escape puzzle in less than 2 minutes with no errors or hints.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3233.png[An Allegedly Perfect Record]
 |*An Allegedly Perfect Record*
