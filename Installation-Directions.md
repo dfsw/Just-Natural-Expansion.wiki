@@ -20,6 +20,16 @@ Copy and paste the following into your web browser console.
 Game.LoadMod('https://cdn.jsdelivr.net/gh/dfsw/Just-Natural-Expansion@latest/JustNaturalExpansion.js');
 ```
 
+##### Option 4: Hosted Web Version
+
+Can't access the developer console or install browser extensions?
+
+You can play Cookie Clicker with Just Natural Expansion already loaded using the hosted version.
+
+```https://dfsw.github.io/Expanded-Cookieclicker/```
+
+[Or click this link](https://dfsw.github.io/Expanded-Cookieclicker/)
+
 #### Steam
 Link to [Mod Loader](https://steamcommunity.com/sharedfiles/filedetails/?id=3572744159) on Steam. You can also search for Just Natural Expansion in the Cookie Clicker Steam Workshop.
 
