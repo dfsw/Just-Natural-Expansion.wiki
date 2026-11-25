@@ -90,7 +90,7 @@ Thanksgiving introduces 3 new achievements. These achievements respect the overa
 |Catch a turkey during a cookie storm.
 |===
 
-=== Mini Game Interactions
+=== Minigame Interactions
 
 Coupons add effects to the minigames listed above, and they stay active for as long as you own them.
 
