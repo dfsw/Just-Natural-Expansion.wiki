@@ -7,7 +7,7 @@ Thanksgiving can be triggered manually by purchasing the Cornucopia biscuit upgr
 
 === Turkeys
 
-Turkeys may spawn while Thanksgiving is active. Each turkey enters from either side of the screen, they are quick, erratic, and prone to sudden direct changes. Collecting a turkey will award you some cookies as well as a chance to find a valuable Black Friday minigame coupon. 
+Turkeys may spawn while Thanksgiving is active. Each turkey enters from either side of the screen, they are quick, erratic, and prone to sudden direction changes. Collecting a turkey will award you some cookies as well as a chance to find a valuable Black Friday minigame coupon. 
 
 A turkey spawn plays well… a turkey sound if you have a sound for golden cookies selected in the Cookie Sound Selector (vanilla heavenly upgrade).
 
