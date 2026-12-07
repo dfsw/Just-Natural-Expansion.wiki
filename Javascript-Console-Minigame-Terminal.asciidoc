@@ -4,9 +4,9 @@ image:https://img.youtube.com/vi/GRSchQBMG5A/0.jpg[Terminal Minigame Demo,width=
 
 _A brief video demo of the Terminal minigame. Click to view on YouTube._
 
-Reaching Level 1 Javascript Consoles unlocks the Terminal minigame, the pinnacle of cookie automation technology. Inside, you'll piece together powerful system functions to make your bakery run smoother than a perfectly buttered script. Choose from 10 unique functions, each with its own quirks and parameters. Every line of "code" takes up an execution slot, and leveling up your Consoles (up to 10) expands your capacity for cookie-fueled creativity.
+Reaching Level 1 Javascript Consoles unlocks the Terminal minigame, the pinnacle of cookie automation technology. Inside, you'll piece together powerful system functions to make your bakery run smoother than a perfectly buttered script. Choose from 11 unique functions, each with its own quirks and parameters. Every line of "code" takes up an execution slot, and leveling up your Consoles (up to 10) expands your capacity for cookie-fueled creativity.
 
-Write clean, think fast. Flawless execution unleashes cookies straight from the mainframe, while a single bad call can send your setup crumbling. There’s no time to debug; only those who can see the logic behind the madness will prevail. After every run, the mainframe needs 8 hours to cool back down to operating temperatures.
+Write clean, think fast. Flawless execution unleashes cookies straight from the mainframe, while a single bad call can send your setup crumbling. There’s no time to debug; only those who can see the logic behind the madness will prevail. After every run, the mainframe needs 8 hours to cool back down to operating temperatures. Sugar lumps can be spent to reset the cooldown early.
 
 Master the system, optimize your scripts, and ascend as Cookie Clicker’s ultimate pseudo-programmer.
 
@@ -40,7 +40,7 @@ garden_Task_Executor();
 
 /**
  * aura_Heap_Controller()
- * @description Change Dragon Auras
+ * @description Change Dragon Auras in the primary, secondary or tertiary slot
  */
 aura_Heap_Controller();
 
@@ -49,6 +49,13 @@ aura_Heap_Controller();
  * @description Pause execution to perform human actions
  */
 async_Sleep_Thread();
+
+/**
+ * save_Loadout_Module(slot) 
+ * @param {number} slot - Save slot (0-2)
+ * @description Save the current queue to a slot, or restore a saved queue (requires Command S Heavenly Upgrade)
+ */
+save_Loadout_Module(slot);
 
 /**
  * click_Pulse_Generator(level)
@@ -71,8 +78,8 @@ toggle_Switcher_Module();
 
 /**
  * sweet_Runtime_Swizzler()
- * @description Spend sugar to activate Sugar Frenzy, refresh cooldowns,
- *              harvest lumps, or click on-screen golden cookies
+ * @description Spend sugar to activate Sugar Frenzy or Sugar Trade, refresh cooldowns,
+ *              harvest lumps, redeem a Clone Escape reward, or click on-screen golden cookies
  */
 sweet_Runtime_Swizzler();
 
@@ -81,7 +88,7 @@ sweet_Runtime_Swizzler();
  * @param {number} slot - Potion brew slot to consume
  * @description Consume a potion from the Alchemy Lab minigame
  */
-brewSlot_Dispatch_Handler(slot)
+alchemy_Buffer_Consumer(slot);
 
 ----
 
@@ -91,12 +98,12 @@ brewSlot_Dispatch_Handler(slot)
 |===
 |Icon |Achievement |Requirement
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1902.png[10x Full-Stack Rockstar Ninja Wizard Engineer]
-|*10x Full-Stack Rockstar Ninja Wizard Engineer*
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1902.png[10x Full-Stack rockstar ninja wizard engineer]
+|*10x Full-Stack rockstar ninja wizard engineer*
 |Execute *50 Programs* in the Terminal minigame.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1904.png[Agile Hacker Samurai Jedi-Craftsman Engineer]
-|*Agile Hacker Samurai Jedi-Craftsman Engineer*
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1904.png[Agile hacker samurai jedi-craftsman engineer]
+|*Agile hacker samurai jedi-craftsman engineer*
 |Execute *250 Programs* in the Terminal minigame.
 
 |===
