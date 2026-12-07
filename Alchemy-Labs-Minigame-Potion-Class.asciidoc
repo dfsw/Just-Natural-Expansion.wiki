@@ -17,9 +17,10 @@ Potions Class consists of three parts:
 * *Potion recipes* - Discoverable combinations of reagents.
 * *Brew slots* - Up to three potions can be brewed or stored at once.
 
-Selecting a known potion will queue it for brewing it if you have the required reagents. Brewing takes time, and once started, a potion cannot be canceled. Each potion has its own brewing time and discovering new potions always takes 5 minutes of in game time.
+Selecting a known potion will queue it for brewing it if you have the required reagents. Brewing takes time, and once started, a potion cannot be canceled. Each potion has its own brewing time. Spending a sugar lump reduces discovery brewing to 30 seconds for 5 minutes, and potions started during that time brew 50% faster.
 
-When a potion finishes brewing, clicking it from its brew slot drinks it. 
+When a potion finishes brewing, clicking it from its brew slot drinks it. Holding shift when clicking a newly discovered potion discards it instead, and its recipe is not learned.
+
 
 === Discovering Recipes
 
@@ -55,7 +56,7 @@ Potions Class introduces 6 new achievements that you can earn, these achievement
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0026.png[Stir crazy]
 |*Stir crazy*
-|Consume 250 successful potions in the Potions Class minigame.
+|Brew 250 successful potions in the Potions Class minigame.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1325.png[Hoardiculturalist]
 |*Hoardiculturalist*
@@ -74,7 +75,7 @@ Potions Class introduces 6 new achievements that you can earn, these achievement
 
 The following sections detail what reagents and potions exist in the minigame, however not how to make those potions. While I have a lot of hope that players find the process of discovery fun, at least more fun than mutation discovery in the garden minigame.
 
-I also understand that many players will want to skip the surprise of what potions exist and what they do, the information below will spoil that and provide details about the names, artwork, and functionality of all potions and reagents found in Potions Class. 
+I also understand that many players will want to skip the surprise of what potions exist and what they do, the information below will spoil that and provide details about the names, artwork, and functionality of all potions and reagents found in Potions Class.
 
 ++++
 <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br>
@@ -109,8 +110,8 @@ Reagents are collected by performing actions throughout the game. Once unlocked 
 |Swap gods in the Pantheon for a chance to capture some divine extraction.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1325.png[Rabbit's Foot]
-|*Rabbit's Foot*
-|Collected by clicking on rabbit cookies (Golden/Wrath Cookies) during Easter.
+|*Lucky Charms*
+|Lucky charms are rabbit's feet from Easter golden cookies or wishbones from Thanksgiving turkeys.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3203.png[Cat's Whiskers]
 |*Cat's Whiskers*
@@ -122,7 +123,7 @@ Reagents are collected by performing actions throughout the game. Once unlocked 
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2916.png[Pure Cane Sugar]
 |*Pure Cane Sugar*
-|Gain or spend sugar lumps through any manner for a chance to find pure cane sugar..
+|Gain or spend sugar lumps through any manner for a chance to find pure cane sugar.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1225.png[Tuft of Reindeer Fur]
 |*Tuft of Reindeer Fur*
@@ -154,7 +155,7 @@ Reagents are collected by performing actions throughout the game. Once unlocked 
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0413.png[Flower Petals]
 |*Flower Petals*
-|Found by harvesting mature Shimmerlily, Nursetulip, Chimrose, Everdaisy, or any clover variant in the Garden.
+|Found by harvesting mature Shimmerlily, Nursetulip, Chimrose, Everdaisy, or any clover variant in the Garden, or by finding lanterns in Lunar New Year.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0019.png[Roots]
 |*Roots*
@@ -166,11 +167,11 @@ Reagents are collected by performing actions throughout the game. Once unlocked 
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1907.png[Immortal Essence]
 |*Immortal Essence*
-|Found by harvesting any mature immortal plant in the Garden.
+|Found by harvesting any mature immortal plant in the Garden, or from completing Clone Escape scenarios.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1706.png[Extract of Entrepreneurship]
 |*Extract of Entrepreneurship*
-|Performing any actions in the Downline has a chance to reward you with extract of entrepreneurship.
+|Performing any actions in the Downline or clipping Black Friday coupons has a chance to reward you with extract of entrepreneurship.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2024.png[Technojuice]
 |*Technojuice*
@@ -192,7 +193,7 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |Clicking is 15% more powerful for 3 minutes.
 |Clicking is 50% less powerful for 10 minutes.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0936.png[Arcana of the Finger]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0029.png[Arcana of the Finger]
 |*Arcana of the Finger*
 |45 minutes
 |20%
@@ -203,22 +204,22 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |*Tincture of Purpose*
 |2 hours
 |20%
-|+30% CpS for 2 minutes.
+|+30% CpS for 3 minutes.
 |-70% CpS for 10 minutes.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0931.png[Infusion of Chance]
 |*Infusion of Chance*
-|45 minutes
+|1 hour
 |20%
-|Random drops (including reagents) are 30% more common for 30 minutes.
+|Random drops (including reagents) are 30% more common for an hour.
 |Random drops are 50% less common for an hour.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2325.png[Ointment of Plenty]
 |*Ointment of Plenty*
 |1 hour
 |20%
-|Reagents drop 100% more often for the next 10 minutes.
-|Reagent drops are 50% less common for the next 30 minutes.
+|Reagents drop 100% more often for the next 30 minutes.
+|Reagent drops are 50% less common for the next hour.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2226.png[Ether of Serendipity]
 |*Ether of Serendipity*
@@ -234,7 +235,7 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |Golden cookies appear 10% more often for 15 minutes.
 |Golden cookies appear 30% less often for an hour.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0607.png[Distillate of Kala]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0429.png[Distillate of Kala]
 |*Distillate of Kala*
 |1 hour 30 minutes
 |20%
@@ -273,10 +274,10 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |*Ember of Dragon Fire*
 |1 hour
 |20%
-|Golden cookie gains are increased by 10% for an hour.
+|Golden cookie gains are increased by 20% for an hour.
 |Golden cookie gains are reduced by 30% for an hour.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0929.png[Ambrosia of the Leech]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0129.png[Ambrosia of the Leech]
 |*Ambrosia of the Leech*
 |30 minutes
 |20%
@@ -313,7 +314,7 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2225.png[Poison of the Matriarchs]
 |*Poison of the Matriarchs*
-|30 minutes
+|1 hour 30 minutes
 |20%
 |Summon a random wrath cookie.
 |Golden cookies appear 30% less for the next 10 minutes.
@@ -341,7 +342,7 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1526.png[Precipitate of Chronos]
 |*Precipitate of Chronos*
-|2 hours
+|2 hours 30 minutes
 |20%
 |The Garden ticks 10 times.
 |Plant effects are reduced by 50% for 30 minutes.
@@ -350,7 +351,7 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |*Tears of Landis*
 |6 hours
 |20%
-|Reroll your currently growing sugar lump type.
+|Reroll your currently growing sugar lump type, but only if it is a normal lump. Special lumps are left alone.
 |Your current sugar lump is botched and lost.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2025.png[Resin of the Cane]
@@ -364,8 +365,8 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |*Vitae of the Mother*
 |3 hours
 |20%
-|Milk is 3% more powerful for 15 minutes.
-|Milk is 15% weaker for an hour.
+|Milk is 2% more powerful for 15 minutes.
+|Milk is 10% weaker for an hour.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0917.png[Mercury of Age]
 |*Mercury of Age*
@@ -376,7 +377,7 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2125.png[Balm of Merlin]
 |*Balm of Merlin*
-|1 hour
+|1 hour 30 minutes
 |20%
 |Mana recharges faster for 10 minutes.
 |Mana recharges slower for 20 minutes.
@@ -400,7 +401,7 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |1 hour
 |0%
 |Potions misbrew 80% less for the next hour.
-|This potion does not misbrew.
+|Does not misbrew.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1726.png[Syrup of Insight]
 |*Syrup of Insight*
@@ -413,7 +414,7 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |*Spirit of Protection*
 |20 minutes
 |20%
-|The shimmering veil's reinforced membrane has a 90% chance to not shatter for the next 30 seconds.
+|The shimmering veil's reinforced membrane has a 97% chance to not shatter for the next 30 seconds.
 |The shimmering veil shatters instantly.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1625.png[Shadow of Remorse]
@@ -425,19 +426,19 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1007.png[Elixir of Chaos]
 |*Elixir of Chaos*
-|30 minutes
+|1 hour
 |10%
 |A completely random potion effect with half the normal misbrew chance. This may trigger a potion you have not yet discovered.
 |A random negative potion effect.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0927.png[Serum of Progress]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0329.png[Serum of Progress]
 |*Serum of Progress*
 |30 minutes
 |20%
 |Upgrades are 5% cheaper for 3 minutes.
 |Upgrades are 20% more expensive for an hour.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0926.png[Concoction of the Mason]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0229.png[Concoction of the Mason]
 |*Concoction of the Mason*
 |15 minutes
 |20%
@@ -476,8 +477,8 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |*Decoction of Winter*
 |15 minutes
 |20%
-|Reindeer and lanterns are 25% more common for the next hour.
-|Reindeer and lanterns do not spawn for the next hour.
+|Seasonal spawns are 25% more common for the next hour.
+|Seasonal spawns stop for the next hour.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0226.png[Catalyst of Yule]
 |*Catalyst of Yule*
@@ -490,8 +491,8 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 |*Whisper of Boreas*
 |45 minutes
 |20%
-|Reindeer and lanterns gains are increased by 20% for 30 minutes.
-|Reindeer and lanterns gains are reduced by 50% for an hour.
+|Seasonal rewards are increased by 30% for 30 minutes.
+|Seasonal rewards are reduced by 50% for an hour.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0126.png[Breath of Growth]
 |*Breath of Growth*
@@ -538,11 +539,11 @@ Potions are unlocked by discovering their three-reagent recipes. Once discovered
 
 === Fever Nightmare (Prestige Potions)
 
-Prestige Potions are a special class of powerful potions available only to players who have experienced a Fever Nightmare in Potions Class. You will gain access to begin a Fever Nightmares each time you have unlocked all available potions. 
+Prestige Potions are a special class of powerful potions available only to players who have experienced a Fever Nightmare in Potions Class. You will gain access to begin a Fever Nightmares each time you have unlocked all available potions.
 
-Each time you experience a Fever Nightmare, you will lose all memory of your potion recipes and any potions you have stored will be lost. Afterward, the recipe for every potion will be randomized, and one Prestige Potion will be permanently unlocked at random. 
+Each time you experience a Fever Nightmare, you will lose all memory of your potion recipes and any potions you have stored will be lost. Afterward, the recipe for every potion will be randomized, and one Prestige Potion will be permanently unlocked at random.
 
-Entering a Fever Nightmare will not reset your reagents. Reagent knowledge and recipes will continue to persist throughout ascensions as normal. 
+Entering a Fever Nightmare will not reset your reagents. Reagent knowledge and recipes will continue to persist throughout ascensions as normal.
 
 There are 10 Prestige Potions in total, so you must experience 10 Fever Nightmares to unlock them all. *You may only have one of each type of Prestige Potion brewing or ready to use at a time.*
 
@@ -556,7 +557,7 @@ _Be warned: once you have experienced a Fever Nightmare, no one else will be abl
 |*Wassail of Bedlam*
 |40 minutes
 |20%
-|Immediately spawn 3 wrinklers (if able), 3 lanterns, and 3 reindeer regardless of season.
+|Immediately spawn 3 wrinklers (if able), 3 lanterns, 3 turkeys, and 3 reindeer regardless of season.
 |Randomly switches between 3 different seasons sequentially, each at full cost.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0327.png[Liniment of Warlocks]
@@ -570,7 +571,7 @@ _Be warned: once you have experienced a Fever Nightmare, no one else will be abl
 |*Nepenthe of Undoing*
 |1 hour 30 minutes
 |20%
-|Remove up to 6 positive buff effects, gain +100% CpS for each removed for 10 minutes per buff removed. 
+|Remove up to 6 positive buff effects, gain +100% CpS for each removed for 10 minutes per buff removed. (Positive buff effects are defined as those that add the golden aura around the big cookie when active.)
 |Positive buff effects are removed with no CpS benefit.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0927.png[Poultice of Overgrowth]
@@ -589,7 +590,7 @@ _Be warned: once you have experienced a Fever Nightmare, no one else will be abl
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0527.png[Retort of Logic]
 |*Retort of Logic*
-|30 minutes
+|2 hours
 |20%
 |Fill all empty potion slots with ready-to-use Elixirs of Chaos.
 |Empty all your potion slots.
@@ -619,6 +620,6 @@ _Be warned: once you have experienced a Fever Nightmare, no one else will be abl
 |*Dew of Secrets*
 |30 minutes
 |20%
-|Begins a 18-hour brew with a 50% chance of discovering a random unknown potion.
+|Begins a 12-hour brew with a 50% chance of discovering a random unknown potion.
 |You forget this potion and its recipe is randomized.
 |===
