@@ -1,6 +1,6 @@
 == Heavenly Upgrades
 
-Just Natural Expansion introduces 97 new Heavenly Upgrades, extending progression beyond the completion of the vanilla heavenly upgrade tree. These upgrades are intended for late-game ascensions, with costs scaling naturally from where vanilla leaves off.
+Just Natural Expansion introduces 150 new Heavenly Upgrades, extending progression beyond the completion of the vanilla heavenly upgrade tree. These upgrades are intended for late-game ascensions, with costs scaling naturally from where vanilla leaves off.
 
 Heavenly upgrades are enabled and disabled via the Options menu, they become available for purchase once you have purchased the Unshackled You upgrade from the Vanilla heavenly upgrades tree.
 
@@ -8,7 +8,7 @@ As with the rest of the mod, these upgrades are not designed as quick, disposabl
 
 All Heavenly Upgrades in Just Natural Expansion are painstakingly balanced to avoid breaking the game. They expand existing systems, reinforce long-term strategies, reward sustained investment, and hopefully cover a variety of play styles (including some for idle players!).
 
-The upgrades are organized into six distinct trees, each focusing on a different aspect of the game. These trees are outlined in detail below.
+The upgrades are organized into seven distinct trees, each focusing on a different aspect of the game, followed by the box contents and farm drops. The shadow achievements are listed at the end. These are outlined in detail below.
 
 ==== Buildings and Upgrades
 
@@ -18,14 +18,14 @@ The upgrades are organized into six distinct trees, each focusing on a different
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1507.png[Just natural expansion heavenly upgrades]
 |*Just natural expansion heavenly upgrades*
-|Available when Unshackled You from the Vanilla Heavenly Upgrades is owned
+|Unshackled You
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 20 quadrillion
-|Cookie production multiplier *+5%*. Also unlocks the Just Natural Expansion heavenly upgrade tree.
+|Cookie production multiplier *+5%*. Also unlocks the *Just Natural Expansion* heavenly upgrade tree.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1215.png[Erasable pens]
 |*Erasable pens*
 |Just natural expansion heavenly upgrades
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 5 quadrillion
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 25 quadrillion
 |Edit *permanent upgrade slots* between ascensions.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1607.png[Wholesale discount club]
@@ -46,29 +46,71 @@ The upgrades are organized into six distinct trees, each focusing on a different
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 250 quadrillion
 |Buildings are *1%* cheaper per building level up to *level 25*.
 
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2729.png[Box of overpriced donuts]
+|*<<box-overpriced-donuts,Box of overpriced donuts>>*
+|Self employed realtor, Wholesale discount club
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 250 quadrillion
+|Contains an assortment of overpriced donuts.
+
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0033.png[Weakest link]
 |*Weakest link*
 |Turtles all the way down
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 35 quadrillion
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 500 quadrillion
 |Your *least productive* building is *16x* more powerful.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0933.png[The next weakest link]
 |*The next weakest link*
 |Weakest link
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 70 quadrillion
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 1 quintillion
 |Your *second least productive* building is *12x* more powerful.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2729.png[Box of overpriced donuts]
-|*Box of overpriced donuts*
-|Self employed realtor, Wholesale discount club
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 250 quadrillion
-|Contains an assortment of overpriced donuts.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1033.png[No more weak links]
 |*No more weak links*
 |The next weakest link
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 500 quadrillion
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 2 quintillion
 |Your *third least productive* building is *8x* more powerful.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1818.png[Self promoter]
+|*Self promoter*
+|No more weak links
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 4 quintillion
+|Your herald bonus is increased by *10%* but still cannot exceed a maximum of *100%*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0907.png[Mega clicks]
+|*Mega clicks*
+|Box of overpriced donuts
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 500 quintillion
+|*1%* of cookie clicks are mega clicks and are *10x* more powerful than regular old clicks.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1418.png[Idle clicks]
+|*Idle clicks*
+|Mega clicks
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 5 sextillion
+|Adds an *idle click meter* which slowly refills over time. The longer you go without clicking the more powerful your clicks become.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0908.png[Lucky mega clicks]
+|*Lucky mega clicks*
+|Mega clicks
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 5 sextillion
+|Mega clicks are now *50%* more common.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0910.png[Extreme mega clicks]
+|*Extreme mega clicks*
+|Lucky mega clicks
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 50 sextillion
+|Mega clicks are now *50%* more powerful.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0900.png[Epic clicks]
+|*Epic clicks*
+|Extreme mega clicks
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 750 sextillion
+|*1%* of your mega clicks are now epic clicks, and epic clicks are *100x* stronger than mega clicks.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1418.png[Better idle clicking]
+|*Better idle clicking*
+|Idle clicks, Epic clicks
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 5.25 septillion
+|Idle clicks recharge *10%* faster and are *10%* more powerful.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1025.png[Improved sugar crystal cookies]
 |*Improved sugar crystal cookies*
@@ -82,23 +124,86 @@ The upgrades are organized into six distinct trees, each focusing on a different
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 500 quintillion
 |You gain *1% CpS* for each building *level 20* or higher.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0907.png[Mega clicks]
-|*Mega clicks*
-|Box of overpriced donuts
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 500 quintillion
-|*1%* of cookie clicks are mega clicks and are *10x* more powerful than regular old clicks.
+|===
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0908.png[Lucky mega clicks]
-|*Lucky mega clicks*
-|Mega clicks
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 5 sextillion
-|Mega clicks are now *50%* more common.
+==== Unshackled and Vanilla Continuations 
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0910.png[Extreme mega clicks]
-|*Extreme mega clicks*
-|Lucky mega clicks
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 50 sextillion
-|Mega clicks are now *50%* more powerful.
+[cols="^1,3,4,3,6", options="header"]
+|===
+|Icon |Upgrade Name |Unlock Condition |Price |Description
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1000.png[Unshackled sterlicious]
+|*Unshackled sterlicious*
+|Unshackled glimmeringue
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 100 quintillion
+|Unshackles *Sterlicious* building upgrades, making their discounts and efficiency bonuses stronger.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1001.png[Unshackled championchip]
+|*Unshackled championchip*
+|Unshackled sterlicious
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 200 quintillion
+|Unshackles *Championchip* building upgrades, making their discounts and efficiency bonuses stronger.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1002.png[Unshackled gumshoechew]
+|*Unshackled gumshoechew*
+|Unshackled championchip
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 400 quintillion
+|Unshackles *Gumshoechew* building upgrades, making their discounts and efficiency bonuses stronger.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1003.png[Unshackled atomalt]
+|*Unshackled atomalt*
+|Unshackled gumshoechew
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 800 quintillion
+|Unshackles *Atomalt* building upgrades, making their discounts and efficiency bonuses stronger.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1004.png[Unshackled groovium]
+|*Unshackled groovium*
+|Unshackled atomalt
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 1.6 sextillion
+|Unshackles *Groovium* building upgrades, making their discounts and efficiency bonuses stronger.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1005.png[Unshackled retroffee]
+|*Unshackled retroffee*
+|Unshackled groovium
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 3.2 sextillion
+|Unshackles *Retroffee* building upgrades, making their discounts and efficiency bonuses stronger.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1006.png[Unshackled synthberry]
+|*Unshackled synthberry*
+|Unshackled retroffee
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 6.4 sextillion
+|Unshackles *Synthberry* building upgrades, making their discounts and efficiency bonuses stronger.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1007.png[Unshackled neonblast]
+|*Unshackled neonblast*
+|Unshackled synthberry
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 12.8 sextillion
+|Unshackles *Neonblast* building upgrades, making their discounts and efficiency bonuses stronger.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1008.png[Unshackled cybercandy]
+|*Unshackled cybercandy*
+|Unshackled neonblast
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 25.6 sextillion
+|Unshackles *Cybercandy* building upgrades, making their discounts and efficiency bonuses stronger.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1009.png[Unshackled magmallow]
+|*Unshackled magmallow*
+|Unshackled cybercandy
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 51.2 sextillion
+|Unshackles *Magmallow* building upgrades, making their discounts and efficiency bonuses stronger.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1010.png[Unshackled blazium]
+|*Unshackled blazium*
+|Unshackled magmallow
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 102.4 sextillion
+|Unshackles *Blazium* building upgrades, making their discounts and efficiency bonuses stronger.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2127.png[Permanent upgrade slot VI]
+|*Permanent upgrade slot VI*
+|Permanent upgrade slot V
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 1 sextillion
+|Placing an upgrade in this slot will make its effects *permanent* across all playthroughs.
+
 |===
 
 ==== Seasons and Toys
@@ -137,6 +242,12 @@ The upgrades are organized into six distinct trees, each focusing on a different
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 20 quadrillion
 |Seasons last *twice* as long.
 
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3409.png[Toy box]
+|*Toy box*
+|Seasonal retirement
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 350 quadrillion
+|Adds a switch to toggle *Toy mode* on and off.
+
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1110.png[Cookie calculations]
 |*Cookie calculations*
 |Blackfriday special
@@ -147,43 +258,19 @@ The upgrades are organized into six distinct trees, each focusing on a different
 |*Annualized returns*
 |Cookie calculations
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 35 quadrillion
-|Display cookie bank in *years of CpS* in stats.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1210.png[Peaking under the tree]
-|*Peaking under the tree*
-|Blackfriday special
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 50 quadrillion
-|Random drops are *10%* more common.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1609.png[Regifting]
-|*Regifting*
-|Peaking under the tree
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 75 quadrillion
-|Seasonal drops have a *30%* chance to carry over between ascensions.
+|Display cookie bank in *years of CpS* and your cookies per click in stats.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2333.png[Fish tank]
 |*Fish tank*
 |Annualized returns
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 100 quadrillion
-|Cookie fish have found their way into your milk.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3409.png[Toy box]
-|*Toy box*
-|Seasonal retirement
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 350 quadrillion
-|Adds a switch to toggle *Toy mode* on and off.
+|*Cookie fish* have found their way into your milk.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0715.png[Sunken treasure]
 |*Sunken treasure*
 |Fish tank
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 500 quadrillion
-|You can now collect your milk fish for a small reward.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0503.png[Big cookie image selector]
-|*Big cookie image selector*
-|Annualized returns, Seasonal retirement, Regifting
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 750 quadrillion
-|Change the image of the *Big Cookie*.
+|You can now collect your *milk fish* for a small reward.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0125.png[Aquaculturist]
 |*Aquaculturist*
@@ -196,6 +283,43 @@ The upgrades are organized into six distinct trees, each focusing on a different
 |Aquaculturist
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 30 quintillion
 |Fish have a *10%* chance to appear in pairs.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3014.png[Shiny scales]
+|*Shiny scales*
+|Hatchery effect
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 450 quintillion
+|Your cookie fish are worth *30%* more but also swim *20%* faster.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1210.png[Peaking under the tree]
+|*Peaking under the tree*
+|Blackfriday special
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 50 quadrillion
+|Random drops are *10%* more common.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1118.png[Box of nostalgia cookies]
+|*<<box-nostalgia-cookies,Box of nostalgia cookies>>*
+|Peaking under the tree
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 4 quintillion
+|Contains an assortment of cookies to inspire your memory.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1609.png[Regifting]
+|*Regifting*
+|Peaking under the tree
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 75 quadrillion
+|Seasonal drops have a *30%* chance to carry over between ascensions.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0503.png[Big cookie image selector]
+|*Big cookie image selector*
+|Annualized returns, Seasonal retirement, Regifting
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 750 quadrillion
+|Change the image of the *Big Cookie*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1001.png[Even more cookies of unusual size]
+|*Even more cookies of unusual size*
+|Big cookie image selector
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 75 quintillion
+|Adds *6* additional cookie options to your *big cookie image selector*.
+
 |===
 
 ==== Grandmapocalypse
@@ -204,7 +328,7 @@ The upgrades are organized into six distinct trees, each focusing on a different
 |===
 |Icon |Upgrade Name |Unlock Condition |Price |Description
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2113.png[Rare game hunter]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0017.png[Rare game hunter]
 |*Rare game hunter*
 |Just natural expansion heavenly upgrades
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 10 quadrillion
@@ -222,71 +346,47 @@ The upgrades are organized into six distinct trees, each focusing on a different
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 15 quadrillion
 |Wrinklers suck *20%* more.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2119.png[Unlocked gates of hell]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1727.png[Unlocked gates of hell]
 |*Unlocked gates of hell*
 |Rare game hunter
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 20 quadrillion
 |Wrinklers spawn *10%* faster.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2219.png[Wide open door of hell]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1727.png[Wide open door of hell]
 |*Wide open door of hell*
 |Unlocked gates of hell
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 20 quadrillion
 |Wrinklers spawn *20%* faster.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2114.png[Indigenous tracker]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2412.png[Indigenous tracker]
 |*Indigenous tracker*
 |Ravenous leeches, Wide open door of hell
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 25 quadrillion
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 100 quadrillion
 |Shiny Wrinklers are *50%* more common.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2811.png[Skitter skatter skrum ahh]
-|*Skitter skatter skrum ahh*
-|Rare game hunter
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 25 quadrillion
-|Resurrect Abomination spell has a *1%* chance to summon a shiny wrinkler.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0516.png[Abra-Ka-Wiggle]
-|*Abra-Ka-Wiggle*
-|Skitter skatter skrum ahh
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 250 quadrillion
-|Resurrect Abomination spell has a *2%* chance to summon a shiny wrinkler.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1416.png[Alakazoodle evil noodle]
-|*Alakazoodle evil noodle*
-|Abra-Ka-Wiggle
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 750 quadrillion
-|Resurrect Abomination spell has a *3%* chance to summon a shiny wrinkler.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2009.png[The prize at the bottom of the box]
-|*The prize at the bottom of the box*
-|Rare game hunter
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 80 quadrillion
-|Wrinklers have a *1%* chance of a *66x* buff for *6 seconds* on pop.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3303.png[Double box prize]
-|*Double box prize*
-|The prize at the bottom of the box
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 150 quadrillion
-|Wrinklers have a *2%* chance of a *66x* buff for *6 seconds* on pop.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2115.png[Species bounceback]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1927.png[Species bounceback]
 |*Species bounceback*
 |Indigenous tracker
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 250 quadrillion
 |Shiny Wrinklers are *twice* as common.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3408.png[Mail in sweepstake winner]
-|*Mail in sweepstake winner*
-|Double box prize
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 250 quadrillion
-|Wrinklers have a *3%* chance of a *66x* buff for *6 seconds* on pop.
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2811.png[Skitter skatter skrum ahh]
+|*Skitter skatter skrum ahh*
+|Rare game hunter
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 25 quadrillion
+|*Resurrect Abomination* spell has a *1%* chance to summon a shiny wrinkler.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2220.png[Pink stuff]
-|*Pink stuff*
-|Mail in sweepstake winner, Alakazoodle evil noodle
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 800 quadrillion
-|Adds a switch to toggle on *Winklers* (note: *not* Wrinklers).
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0516.png[Abra-Ka-Wiggle]
+|*Abra-Ka-Wiggle*
+|Skitter skatter skrum ahh
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 250 quadrillion
+|*Resurrect Abomination* spell has a *2%* chance to summon a shiny wrinkler.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1416.png[Alakazoodle evil noodle]
+|*Alakazoodle evil noodle*
+|Abra-Ka-Wiggle
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 750 quadrillion
+|*Resurrect Abomination* spell has a *3%* chance to summon a shiny wrinkler.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1826.png[Slimy pheromones]
 |*Slimy pheromones*
@@ -300,23 +400,90 @@ The upgrades are organized into six distinct trees, each focusing on a different
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 50 quintillion
 |Popping a wrinkler has a *1%* chance to summon another wrinkler immediately.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0209.png[Frenziered elders]
-|*Frenziered elders*
-|Pink stuff
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 150 quintillion
-|Your elder frenzies last *25%* longer.
-
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1512.png[Infestation]
 |*Infestation*
 |Cockroaches
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 250 quintillion
 |Popping a wrinkler has a *2%* chance to summon another wrinkler immediately.
 
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1427.png[Clicklers]
+|*Clicklers*
+|Infestation
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 6.66 sextillion
+|A fairly uncommon subspecies of wrinkler, the *Clicklers*, consume only cookies that come from *clicking* the *Big Cookie*. This genetic variation changed their appearance and gives them a higher chance of *Jam Filling* when burst.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1527.png[The hunger grows]
+|*The hunger grows*
+|Clicklers
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 666 sextillion
+|Clicklers' appetite is *twice* as strong.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1627.png[An interesting species]
+|*An interesting species*
+|The hunger grows
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 66.6 septillion
+|Clicklers are *twice* as common.
+
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1824.png[Bingo center slots]
 |*Bingo center slots*
 |Slimy pheromones
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 750 quintillion
-|Add slot machines to your bingo centers. If you own the Bingo center/Research facility upgrade your grandmas can now play the slots. The more grandmas you own the more plays they make. Jackpots are rare but you can win fabulous prizes such as cookies, golden cookies, and sugar lumps!
+|Add *slot machines* to your *bingo centers*. If you own the *Bingo center/Research facility* upgrade, your grandmas can now play the slots. The more grandmas you own, the more pulls they make. *Jackpots* are rare, but you can win fabulous prizes such as cookies, golden cookies, and sugar lumps!
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2027.png[When the sun goes down]
+|*When the sun goes down*
+|Bingo center slots
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 1.1 sextillion
+|Your grandmas are *twice as lucky* playing slots during the *Grandmapocalypse*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1718.png[The prize at the bottom of the box]
+|*The prize at the bottom of the box*
+|Rare game hunter
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 80 quadrillion
+|Wrinklers have a *1%* chance of a *66x* buff for *6 seconds* on pop.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2009.png[Double box prize]
+|*Double box prize*
+|The prize at the bottom of the box
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 150 quadrillion
+|Wrinklers have a *2%* chance of a *66x* buff for *6 seconds* on pop.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0716.png[Mail in sweepstake winner]
+|*Mail in sweepstake winner*
+|Double box prize
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 250 quadrillion
+|Wrinklers have a *3%* chance of a *66x* buff for *6 seconds* on pop.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1018.png[Box of wholesome pies]
+|*<<box-wholesome-pies,Box of wholesome pies>>*
+|Mail in sweepstake winner
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 4 quintillion
+|Contains an assortment of delicious pie slices.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2220.png[Pink stuff]
+|*Pink stuff*
+|Mail in sweepstake winner, Alakazoodle evil noodle
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 800 quadrillion
+|Adds a switch to toggle on *Winklers* (note: *not* Wrinklers).
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0209.png[Frenziered elders]
+|*Frenziered elders*
+|Pink stuff
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 150 quintillion
+|Your elder frenzies last *25%* longer.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2906.png[Pact with the devil]
+|*Pact with the devil*
+|Frenziered elders
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 9.9 sextillion
+|The chances of an Elder Frenzy being found in a wrath cookie increases the more wrinklers you currently have on your cookie.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1618.png[Glittery jam]
+|*Glittery jam*
+|Mail in sweepstake winner
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 25 quintillion
+|Shiny wrinklers have a *6.66x greater* chance of providing their *Jam Filling* buff when popped.
+
 |===
 
 ==== Minigames
@@ -325,17 +492,29 @@ The upgrades are organized into six distinct trees, each focusing on a different
 |===
 |Icon |Upgrade Name |Unlock Condition |Price |Description
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2300.png[Wallstreet bets]
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0913.png[Wallstreet bets]
 |*Wallstreet bets*
 |Just natural expansion heavenly upgrades
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 15 quadrillion
-|*+50% base* warehouse space for all goods in the Stock Market minigame.
+|*+25% base* warehouse space for all goods in the *Stock Market* minigame.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1924.png[Cyclius swatch]
 |*Cyclius swatch*
 |Wallstreet bets
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 20 quadrillion
-|Cyclius displays the *buff amounts* for the current time in the tooltip.
+|*Cyclius* displays the *buff amounts* for the current time in the tooltip.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2120.png[Morrowen, Spirit of Procrastination]
+|*Morrowen, Spirit of Procrastination*
+|Cyclius swatch
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 35 quadrillion
+|Adds a new god to the *Pantheon*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2020.png[Solgreth, Spirit of Selfishness]
+|*Solgreth, Spirit of Selfishness*
+|Cyclius swatch
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 35 quadrillion
+|Adds a new god to the *Pantheon*.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0335.png[Soil inspector]
 |*Soil inspector*
@@ -347,49 +526,79 @@ The upgrades are organized into six distinct trees, each focusing on a different
 |*Plant all*
 |Soil inspector
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 25 quadrillion
-|Hold *control shift* when planting a seed to plant that seed in all empty soil spots.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2120.png[Morrowen, Spirit of Procrastination]
-|*Morrowen, Spirit of Procrastination*
-|Cyclius swatch
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 35 quadrillion
-|Adds a new god to the Pantheon.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2020.png[Solgreth, Spirit of Selfishness]
-|*Solgreth, Spirit of Selfishness*
-|Cyclius swatch
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 35 quadrillion
-|Adds a new god to the Pantheon.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3412.png[Creative tax evasion]
-|*Creative tax evasion*
-|Wallstreet bets
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 75 quadrillion
-|Negative loan effects don't last as long.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0424.png[Sparkling sugar cane]
-|*Sparkling sugar cane*
-|Plant all
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 85 quadrillion
-|Adds a new seed to the garden minigame.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0924.png[Krazy kudzu]
-|*Krazy kudzu*
-|Plant all
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 90 quadrillion
-|Adds a new seed to the garden minigame.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1424.png[Magic mushroom]
-|*Magic mushroom*
-|Plant all
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 95 quadrillion
-|Adds a new seed to the garden minigame.
+|Hold *control* + *shift* when planting a seed to plant that seed in all empty soil spots.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1524.png[Aerated soil]
 |*Aerated soil*
 |Plant all
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 100 quadrillion
-|Adds a new soil to the garden minigame.
+|Adds a new soil to the *garden minigame*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0424.png[Sparkling sugar cane]
+|*Sparkling sugar cane*
+|Aerated soil
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 85 quadrillion
+|Adds a new seed to the *garden minigame*. A cross between Bakeberry and Thumbcorn.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0924.png[Krazy kudzu]
+|*Krazy kudzu*
+|Aerated soil
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 90 quadrillion
+|Adds a new seed to the *garden minigame*. A cross between Meddleweed and Green rot or less commonly Ordinary Clover.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1424.png[Magic mushroom]
+|*Magic mushroom*
+|Aerated soil
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 95 quadrillion
+|Adds a new seed to the *garden minigame*. A fairly rare cross between Ichor Puff and Doughshroom.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1712.png[Side by side]
+|*Side by side*
+|Magic mushroom, Krazy kudzu
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 200 quadrillion
+|*Plant all* and selecting the first plot in the row will plant just that row with the selected plant.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetGarden0335.png[Improved soil inspector]
+|*Improved soil inspector*
+|Sparkling sugar cane, Krazy kudzu
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 250 quadrillion
+|Your *soil inspector* is now even more precise.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1316.png[Business plan]
+|*Business plan*
+|Aerated soil
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 150 quadrillion
+|Adds *one* downline *queue* slot. Actions queued while your active slots are full start automatically when a slot opens.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0008.png[Divine uninspiration]
+|*Divine uninspiration*
+|Solgreth, Spirit of Selfishness, Morrowen, Spirit of Procrastination
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 400 quadrillion
+|CpS boost per empty spirit slot in the *Pantheon*, *1%* for jade, *2%* for ruby, *3%* for diamond.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1518.png[Past lives]
+|*Past lives*
+|Divine uninspiration
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 600 quadrillion
+|*Downline* keeps *10%* of its Fractal Prestige boost when you ascend.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1920.png[Faster hypothetical testing scenarios]
+|*Faster hypothetical testing scenarios*
+|Past lives
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 30 quintillion
+|Reduce your *Clone Escape* scenario cooldown time by *10%*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2318.png[Godzamok's Headstart]
+|*Godzamok's Headstart*
+|Divine uninspiration
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 50 quintillion
+|*Godzamok*'s buffs last *10%* longer.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3412.png[Creative tax evasion]
+|*Creative tax evasion*
+|Wallstreet bets
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 75 quadrillion
+|Negative loan effects are shorter.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1615.png[Wizardly accomplishments]
 |*Wizardly accomplishments*
@@ -401,170 +610,50 @@ The upgrades are organized into six distinct trees, each focusing on a different
 |*Gilded allure*
 |Wizardly accomplishments
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 150 quadrillion
-|Adds a new spell to the Grimoire minigame.
+|Adds a new spell to the *Grimoire* minigame.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1817.png[Magical hourglass]
+|*Magical hourglass*
+|Gilded allure
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 230 quadrillion
+|Shows the time until your mana is full inside of the mana tooltip for *Grimoire*.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2124.png[Water cooled processors]
 |*Water cooled processors*
 |Gilded allure, Aerated soil
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 250 quadrillion
-|Terminal minigame cooldown is reduced by 1 hour.
+|The *Terminal* minigame cooldown is reduced by *1 hour*.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0008.png[Divine uninspiration]
-|*Divine uninspiration*
-|Solgreth, Spirit of Selfishness, Morrowen, Spirit of Procrastination
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 400 quadrillion
-|CpS boost per empty spirit slot in the Pantheon, *1%* for jade, *2%* for ruby, *3%* for diamond.
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0816.png[Command S]
+|*Command S*
+|Water cooled processors
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 380 quadrillion
+|Adds the *Save Loadout* program to the *terminal minigame* allowing you to save and more importantly restore an entire execution queue.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2024.png[Overclocked GPUs]
 |*Overclocked GPUs*
 |Water cooled processors
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 500 quadrillion
-|Terminal minigame has one extra slot.
+|The *Terminal* minigame has *one* extra slot.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2318.png[Godzmak's Headstart]
-|*Godzmak's Headstart*
-|Divine uninspiration
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 50 quintillion
-|Godzmak buffs last *10%* longer.
-|===
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0227.png[Divine potions]
+|*Divine potions*
+|Overclocked GPUs
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 750 quadrillion
+|Your ready to use potions have a *10%* chance of being preserved through an ascension.
 
-==== Golden Cookies and Luck
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1412.png[Divine reagents]
+|*Divine reagents*
+|Overclocked GPUs
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 750 quadrillion
+|Your stored reagents have a *10%* chance of being preserved through an ascension.
 
-[cols="^1,3,4,3,6", options="header"]
-|===
-|Icon |Upgrade Name |Unlock Condition |Price |Description
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0305.png[Improved cookie chains]
-|*Improved cookie chains*
-|Just natural expansion heavenly upgrades
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 35 quadrillion
-|Cookie chains last longer, especially at higher levels.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2320.png[Fortune tolls for you]
-|*Fortune tolls for you*
-|Improved cookie chains
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 50 quadrillion
-|Fortune cookies make *noise* when they appear.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1724.png[Chinese leftovers]
-|*Chinese leftovers*
-|Fortune tolls for you
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 100 quadrillion
-|Consumable Fortune Cookies regenerate once every *3 days*.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1506.png[Fading payout]
-|*Fading payout*
-|Improved cookie chains
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 250 quadrillion
-|*1%* chance to auto click a fading golden cookie.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2302.png[Lucky fading payout]
-|*Lucky fading payout*
-|Fading payout
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 1 quintillion
-|*2%* chance to auto click a fading golden cookie.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2712.png[Distilled essence of retripled luck]
-|*Distilled essence of retripled luck*
-|Improved cookie chains
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 5 quintillion
-|Golden Cookies have a *2% chance of being doubled.*
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3109.png[Second day takeout]
-|*Second day takeout*
-|Chinese leftovers
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0416.png[Dream journal]
+|*Dream journal*
+|Business plan, Divine potions, Divine reagents
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 2.5 quintillion
-|Consumable Fortune Cookies regenerate once every *2 days*.
+|Adds an additional *one* downline *queue* slot.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2317.png[Unlucky luckier]
-|*Unlucky luckier*
-|Mail in sweepstake winner, Fading payout
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 500 quadrillion
-|Lucky Golden Cookies are *5%* less common.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2315.png[Even more unlucky luckier]
-|*Even more unlucky luckier*
-|Unlucky luckier
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 8 quintillion
-|Lucky Golden Cookies are *10%* less common.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2830.png[Doordashing every day]
-|*Doordashing every day*
-|Second day takeout
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 50 quintillion
-|Consumable Fortune Cookies regenerate once every *day*.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1029.png[Slightly less bitter wrath]
-|*Slightly less bitter wrath*
-|Even more unlucky luckier
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 50 quintillion
-|Ruin cookies are found *5%* less often in wrath cookies.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1415.png[Golden stopwatch]
-|*Golden stopwatch*
-|Distilled essence of retripled luck, Lucky fading payout
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 50 quintillion
-|Adds a shimmer timer that displays spawn time for *golden cookies* and other shimmers.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1624.png[Countdown complications]
-|*Countdown complications*
-|Golden stopwatch
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 35 quintillion
-|Shows the remaining duration of buffs in your golden stopwatch.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1505.png[Flavor enhanced wrath]
-|*Flavor enhanced wrath*
-|Slightly less bitter wrath
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 300 quintillion
-|Ruin cookies are found *10%* less often in wrath cookies.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1613.png[Golden cookie predictor]
-|*Golden cookie predictor*
-|Golden stopwatch
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 500 quintillion
-|Show the expected result of a *Golden Cookie 10%* of the time.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1713.png[Tweaked golden cookie predictor]
-|*Tweaked golden cookie predictor*
-|Golden cookie predictor
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 5 sextillion
-|Show the expected result of a *Golden Cookie 25%* of the time.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1513.png[Improved golden cookie predictor]
-|*Improved golden cookie predictor*
-|Tweaked golden cookie predictor
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 50 sextillion
-|Show the expected result of a *Golden Cookie 50%* of the time.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1413.png[Perfected golden cookie predictor]
-|*Perfected golden cookie predictor*
-|Improved golden cookie predictor
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 80 sextillion
-|Show the expected result of a *Golden Cookie 65%* of the time.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1414.png[All is well]
-|*All is well*
-|Perfected golden cookie predictor
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 100 sextillion
-|A golden cookie spawns at the *top* of every hour.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1717.png[Six bells]
-|*Six bells*
-|All is well
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 200 sextillion
-|A golden cookie spawns at the *bottom* of every hour.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2217.png[Positive feedback loop]
-|*Positive feedback loop*
-|Six bells, Even more unlucky luckier
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 500 sextillion
-|After earning an achievement golden cookies appear *10%* more often for an hour.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1236.png[Stacks on stacks on stacks]
-|*Stacks on stacks on stacks*
-|Positive feedback loop, Sugar baking VI
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 1 septillion
-|Each golden cookie clicked this ascension increases *CpS* by *0.05%*.
 |===
 
 ==== Sugar Lumps
@@ -577,7 +666,7 @@ The upgrades are organized into six distinct trees, each focusing on a different
 |*Sugar frenzy II*
 |Just natural expansion heavenly upgrades
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 100 quadrillion
-|Sugar frenzy may be used *once every 24 hours* instead of once an ascension. Each use per ascension cost one additional sugar lump.
+|*Sugar frenzy* may be used *once every 24 hours* instead of once an ascension. Each use per ascension cost *one additional sugar lump*.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2117.png[Sugar for sugar trading]
 |*Sugar for sugar trading*
@@ -589,17 +678,17 @@ The upgrades are organized into six distinct trees, each focusing on a different
 |*Sugar insight*
 |Sugar frenzy II
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 500 quadrillion
-|Shows what type of sugar lump is currently growing instantly.
+|Shows what *type* of sugar lump is currently growing instantly.
 
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1907.png[Sugar predictor]
-|*Sugar predictor*
-|Sugar insight
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 850 quadrillion
-|Predict your *next sugar lump*. Get clear guidance on the simplest changes needed to guarantee each of the 4 specialty lump types.
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0117.png[Reoccuring business]
+|*Reoccuring business*
+|Sugar for sugar trading
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 10 quintillion
+|*Sugar for sugar trading* may be used *once every 24 hours* instead of once an ascension. Each use per ascension cost *one additional sugar lump*.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1036.png[Sugar baking II]
 |*Sugar baking II*
-|Sugar predictor, Sugar for sugar trading
+|Sugar for sugar trading
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 300 quadrillion
 |Each unspent sugar lump (up to *110*) gives *+1% CpS*.
 
@@ -608,12 +697,6 @@ The upgrades are organized into six distinct trees, each focusing on a different
 |Sugar baking II
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 400 quadrillion
 |Each unspent sugar lump (up to *120*) gives *+1% CpS*.
-
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2224.png[The checkbox]
-|*The checkbox*
-|Sugar predictor
-|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 500 quadrillion
-|This upgrade doesn't do anything. (or does it…)
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1807.png[Sugar baking IV]
 |*Sugar baking IV*
@@ -632,91 +715,443 @@ The upgrades are organized into six distinct trees, each focusing on a different
 |Sugar baking V
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 25 sextillion
 |Each unspent sugar lump (up to *150*) gives *+1% CpS*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2015.png[Even sweeter]
+|*Even sweeter*
+|Sugar baking V
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 250 sextillion
+|*Free sugar lump* outcomes from golden cookies are *50%* more common.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1027.png[Sugar predictor]
+|*Sugar predictor*
+|Sugar insight
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 850 quadrillion
+|Allows you to predict the results of a *Meaty* lump. Get clear guidance on the simplest changes needed to guarantee one.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1127.png[Sugar predictor II]
+|*Sugar predictor II*
+|Sugar predictor
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 65.45 quintillion
+|Adds the ability to predict *Bifurcated* lumps to your sugar predictor.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1227.png[Sugar predictor III]
+|*Sugar predictor III*
+|Sugar predictor II
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 5.04 sextillion
+|Adds the ability to predict *Caramelized* lumps to your sugar predictor.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1327.png[Sugar predictor IV]
+|*Sugar predictor IV*
+|Sugar predictor III
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 388.05 sextillion
+|Adds the ability to predict *Golden* lumps to your sugar predictor.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2224.png[The checkbox]
+|*The checkbox*
+|Sugar predictor
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 500 quadrillion
+|This upgrade doesn't do anything.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2224.png[Improved checkboxes]
+|*Improved checkboxes*
+|The checkbox
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 500 quintillion
+|Your checkbox is *1000x* more powerful!
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1512.png[Sweet refunds]
+|*Sweet refunds*
+|Sugar baking VI
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 1 septillion
+|Downgrade your building levels and get *50%* sugar back, you may not downgrade past level 1.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0617.png[The legend of Krumblor]
+|*The legend of Krumblor*
+|Improved checkboxes
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 777 septillion
+|Adds a *third aura slot* to *Krumblor* that can be unlocked by sacrificing *1000* of every building.
+
 |===
 
-==== Heavenly Upgrade Drops
+==== Golden Cookies and Luck
 
 [cols="^1,3,4,3,6", options="header"]
 |===
-|Icon |Name |Origin |Base Price |Description
+|Icon |Upgrade Name |Unlock Condition |Price |Description
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0305.png[Improved cookie chains]
+|*Improved cookie chains*
+|Just natural expansion heavenly upgrades
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 35 quadrillion
+|*Cookie chains* last longer, especially at higher levels.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2320.png[Fortune tolls for you]
+|*Fortune tolls for you*
+|Improved cookie chains
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 50 quadrillion
+|*Fortune cookies* make *noise* when they appear.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1724.png[Chinese leftovers]
+|*Chinese leftovers*
+|Fortune tolls for you
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 100 quadrillion
+|*Consumable Fortune Cookies* regenerate once every *3 days*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2316.png[Fading payout]
+|*Fading payout*
+|Improved cookie chains
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 250 quadrillion
+|You have a *1%* chance to auto click a fading golden cookie.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0413.png[Triple 7s]
+|*Triple 7s*
+|Fading payout
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 380 quadrillion
+|*Lucky digit*, *Lucky number*, and *Lucky payout* are *unlocked* even if the conditions have not been met.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2317.png[Unlucky luckier]
+|*Unlucky luckier*
+|Mail in sweepstake winner, Fading payout
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 500 quadrillion
+|Lucky Golden Cookies are *5%* less common.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2315.png[Even more unlucky luckier]
+|*Even more unlucky luckier*
+|Unlucky luckier
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 8 quintillion
+|Lucky Golden Cookies are *10%* less common.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1029.png[Slightly less bitter wrath]
+|*Slightly less bitter wrath*
+|Even more unlucky luckier
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 50 quintillion
+|Ruin cookies are found *5%* less often in wrath cookies.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1505.png[Flavor enhanced wrath]
+|*Flavor enhanced wrath*
+|Slightly less bitter wrath
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 300 quintillion
+|Ruin cookies are found *10%* less often in wrath cookies.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1616.png[Unfortunate cookies]
+|*Unfortunate cookies*
+|Unlucky luckier
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 75 quintillion
+|The news ticker may occasionally have *unfortunes* during the *Grandmapocalypse*, which may be clicked to unlock upgrades.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2216.png[Lucky fading payout]
+|*Lucky fading payout*
+|Fading payout
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 1 quintillion
+|You have a *2%* chance to auto click a fading golden cookie.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3109.png[Second day takeout]
+|*Second day takeout*
+|Chinese leftovers
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 2.5 quintillion
+|*Consumable Fortune Cookies* regenerate once every *2 days*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2830.png[Doordashing every day]
+|*Doordashing every day*
+|Second day takeout
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 50 quintillion
+|*Consumable Fortune Cookies* regenerate once every *day*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0914.png[Better fortune typist]
+|*Better fortune typist*
+|Fortune tolls for you
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 1 quintillion
+|Building specific fortune cookies are *15%* more powerful.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2712.png[Distilled essence of retripled luck]
+|*Distilled essence of retripled luck*
+|Improved cookie chains
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 5 quintillion
+|Golden Cookies have a *2% chance of being doubled*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0317.png[Golden stopwatch]
+|*Golden stopwatch*
+|Distilled essence of retripled luck, Lucky fading payout
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 50 quintillion
+|Adds a *shimmer timer* that displays spawn time for *golden cookies* and other shimmers.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1624.png[Countdown complications]
+|*Countdown complications*
+|Golden stopwatch
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 35 quintillion
+|Shows the remaining duration of buffs in your *golden stopwatch*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1613.png[Golden cookie predictor]
+|*Golden cookie predictor*
+|Golden stopwatch
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 500 quintillion
+|Show the expected result of a *Golden Cookie* *10%* of the time.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1713.png[Tweaked golden cookie predictor]
+|*Tweaked golden cookie predictor*
+|Golden cookie predictor
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 5 sextillion
+|Show the expected result of a *Golden Cookie* *25%* of the time.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1513.png[Improved golden cookie predictor]
+|*Improved golden cookie predictor*
+|Tweaked golden cookie predictor
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 50 sextillion
+|Show the expected result of a *Golden Cookie* *50%* of the time.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1413.png[Perfected golden cookie predictor]
+|*Perfected golden cookie predictor*
+|Improved golden cookie predictor
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 80 sextillion
+|Show the expected result of a *Golden Cookie* *65%* of the time.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1414.png[All is well]
+|*All is well*
+|Perfected golden cookie predictor
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 100 sextillion
+|A golden cookie spawns at the *top* of every hour.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1717.png[Six bells]
+|*Six bells*
+|All is well
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 200 sextillion
+|A golden cookie spawns at the *bottom* of every hour.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2217.png[Positive feedback loop]
+|*Positive feedback loop*
+|Six bells, Even more unlucky luckier
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 500 sextillion
+|After *earning* an achievement *golden cookies* appear *10%* more often for an hour.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1412.png[Critical feedback mass]
+|*Critical feedback mass*
+|Positive feedback loop
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 750 sextillion
+|Your buildings boosts their own output by *0.1%* for every *10* of that building you own.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1236.png[Stacks on stacks on stacks]
+|*Stacks on stacks on stacks*
+|Positive feedback loop, Sugar baking VI
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 1 septillion
+|Each golden cookie clicked this ascension increases *CpS* by *0.05%*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0901.png[Runaway clickers]
+|*Runaway clickers*
+|Stacks on stacks on stacks
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 10 septillion
+|Your click frenzies last *10%* longer.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1133.png[We can build up]
+|*We can build up*
+|Stacks on stacks on stacks
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 10 septillion
+|Your building specials last *10%* longer.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1833.png[Unique buildings]
+|*Unique buildings*
+|Runaway clickers, We can build up
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 1 octillion
+|Getting a building special for a building you already have a building special active on is slightly less likely.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0208.png[Dark chocolate milk]
+|*Dark chocolate milk*
+|Unique buildings, Sweet refunds, Even sweeter
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 10 octillion
+|*Vanilla shadow achievements* now grant *milk*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1515.png[Into the shadowy deep]
+|*Into the shadowy deep*
+|Dark chocolate milk
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 25 octillion
+|Adds *6 extremely difficult* and slightly unfair shadow achievements to the game.
+
+|===
+
+==== Box Contents
+
+Owning a box unlocks each of its items once you have earned one twentieth of that item's base price in cookies.
+
+[[box-overpriced-donuts]]
+===== Box of overpriced donuts
+
+[cols="^1,3,4,6", options="header"]
+|===
+|Icon |Name |Base Price |Description
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0625.png[Maple frosted donut]
 |*Maple frosted donut*
-|Box of overpriced donuts
 |1 quattuorvigintillion cookies
 |Cookie production multiplier *+3%*.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0525.png[Boston creme donut]
 |*Boston creme donut*
-|Box of overpriced donuts
-|2.5 quattuorvigintillion cookies cookies
+|2.5 quattuorvigintillion cookies
 |Cookie production multiplier *+3%*.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2728.png[Strawberry jelly donut]
 |*Strawberry jelly donut*
-|Box of overpriced donuts
 |6.25 quattuorvigintillion cookies
 |Cookie production multiplier *+3%*.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0425.png[Chocolate frosted donut]
 |*Chocolate frosted donut*
-|Box of overpriced donuts
-|1.56 quinvigintillion cookies
+|15.63 quattuorvigintillion cookies
 |Cookie production multiplier *+3%*.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3003.png[Donut holes]
 |*Donut holes*
-|Box of overpriced donuts
-|3.91 quinvigintillion cookies
+|39.06 quattuorvigintillion cookies
 |Cookie production multiplier *+3%*.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1025.png[Chocolate filled donut]
 |*Chocolate filled donut*
-|Box of overpriced donuts
-|9.77 quinvigintillion cookies
+|97.66 quattuorvigintillion cookies
 |Cookie production multiplier *+3%*.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0925.png[Powdered sugar jelly donut]
 |*Powdered sugar jelly donut*
-|Box of overpriced donuts
-|2.44 sexvigintillion cookies
+|244.14 quattuorvigintillion cookies
 |Cookie production multiplier *+3%*.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2828.png[Plain glazed donut]
 |*Plain glazed donut*
-|Box of overpriced donuts
-|6.1 sexvigintillion cookies
+|610.35 quattuorvigintillion cookies
 |Cookie production multiplier *+3%*.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0325.png[Blueberry jelly filled donut]
 |*Blueberry jelly filled donut*
-|Box of overpriced donuts
-|1.53 septenvigintillion cookies
+|1.53 quinvigintillion cookies
 |Cookie production multiplier *+3%*.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3032.png[Pink frosted donut]
 |*Pink frosted donut*
-|Box of overpriced donuts
-|3.81 septenvigintillion cookies
+|3.81 quinvigintillion cookies
 |Cookie production multiplier *+3%*.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0825.png[Chocolate sprinkle donut]
 |*Chocolate sprinkle donut*
-|Box of overpriced donuts
-|9.54 septenvigintillion cookies
+|9.54 quinvigintillion cookies
 |Cookie production multiplier *+3%*.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2336.png[Bear claw]
 |*Bear claw*
-|Box of overpriced donuts
-|2.38 octovigintillion cookies
+|23.84 quinvigintillion cookies
 |Cookie production multiplier *+3%*.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0725.png[Chocolate eclair]
 |*Chocolate eclair*
-|Box of overpriced donuts
-|5.96 octovigintillion cookies
+|59.6 quinvigintillion cookies
 |Cookie production multiplier *+3%*.
+
+|===
+
+[[box-wholesome-pies]]
+===== Box of wholesome pies
+
+[cols="^1,3,4,6", options="header"]
+|===
+|Icon |Name |Base Price |Description
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0018.png[Dutch apple pie]
+|*Dutch apple pie*
+|149.01 quinvigintillion cookies
+|Cookie production multiplier *+3%*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0118.png[Pumpkin pie]
+|*Pumpkin pie*
+|372.53 quinvigintillion cookies
+|Cookie production multiplier *+3%*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0218.png[Cherry pie]
+|*Cherry pie*
+|931.32 quinvigintillion cookies
+|Cookie production multiplier *+3%*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0318.png[Tart lemon pie]
+|*Tart lemon pie*
+|2.33 sexvigintillion cookies
+|Cookie production multiplier *+3%*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0418.png[Key lime pie]
+|*Key lime pie*
+|5.82 sexvigintillion cookies
+|Cookie production multiplier *+3%*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0518.png[Chocolate pie]
+|*Chocolate pie*
+|14.55 sexvigintillion cookies
+|Cookie production multiplier *+3%*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0618.png[Blueberry pie]
+|*Blueberry pie*
+|36.38 sexvigintillion cookies
+|Cookie production multiplier *+3%*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0718.png[Coconut pie]
+|*Coconut pie*
+|90.95 sexvigintillion cookies
+|Cookie production multiplier *+3%*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0818.png[Pecan pie]
+|*Pecan pie*
+|227.37 sexvigintillion cookies
+|Cookie production multiplier *+3%*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0918.png[Snickers pie]
+|*Snickers pie*
+|568.43 sexvigintillion cookies
+|Cookie production multiplier *+3%*.
+
+|===
+
+[[box-nostalgia-cookies]]
+===== Box of nostalgia cookies
+
+[cols="^1,3,4,6", options="header"]
+|===
+|Icon |Name |Base Price |Description
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1002.png[Midnight Malt Cookies]
+|*Midnight Malt Cookies*
+|1.42 septenvigintillion cookies
+|Cookie production multiplier *+3%*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1003.png[Atomic Malted Milk Cookies]
+|*Atomic Malted Milk Cookies*
+|3.55 septenvigintillion cookies
+|Cookie production multiplier *+3%*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1004.png[Groovy Honey Grahams]
+|*Groovy Honey Grahams*
+|8.88 septenvigintillion cookies
+|Cookie production multiplier *+3%*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1005.png[Harvest Gold Butter Cookies]
+|*Harvest Gold Butter Cookies*
+|22.2 septenvigintillion cookies
+|Cookie production multiplier *+3%*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1006.png[Electric Raspberry Sandwiches]
+|*Electric Raspberry Sandwiches*
+|55.51 septenvigintillion cookies
+|Cookie production multiplier *+3%*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1007.png[Saturday Morning Sugar Bombs]
+|*Saturday Morning Sugar Bombs*
+|138.78 septenvigintillion cookies
+|Cookie production multiplier *+3%*.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1008.png[Chrome Chip Cookies]
+|*Chrome Chip Cookies*
+|346.94 septenvigintillion cookies
+|Cookie production multiplier *+3%*.
+
+|===
+
+==== Farm drops
+
+[cols="^1,3,4,3,6", options="header"]
+|===
+|Icon |Name |Origin |Base Price |Description
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1018.png[Hearty farm biscuit]
 |*Hearty farm biscuit*
@@ -735,6 +1170,7 @@ The upgrades are organized into six distinct trees, each focusing on a different
 |Randomly dropped by harvesting mature Magic Mushrooms
 |Scales with CpS
 |Alchemy labs are *twice* as efficient.
+
 |===
 
 ==== Additional Specifics
@@ -777,4 +1213,44 @@ a|*Diamond Slot:* Golden cookies appear twice as often. Each golden cookie click
 |*Gilded allure*
 a|Golden Cookies appear *30%* more often for the next *10 minutes*. +
 On backfire: Golden Cookies appear *75%* less often for the next *hour*.
+|===
+
+==== Shadow Achievements
+
+Earned while Into the shadowy deep is owned. These are always shadow achievements, so they stay in the shadow pool even when shadow achievements are turned off.
+
+[cols="^1,3,4,8", options="header"]
+|===
+|Icon |Achievement Name |Unlock Condition |Description
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3403.png[Bring me everything]
+|*Bring me everything*
+|Into the shadowy deep
+|Collect a wrath cookie, golden cookie, reindeer, turkey, lantern, cookie fish, reagent, burst a wrinkler, clickler, and shiny wrinkler, as well as gain a sugar lump, all within 11 seconds.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla0800.png[It goes on and on my friend]
+|*It goes on and on my friend*
+|Into the shadowy deep
+|Get a cookie chain to last 66 cookies.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2901.png[Are we there yet?]
+|*Are we there yet?*
+|Into the shadowy deep
+|Release the fractal engine minigame with 5 boredom active.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0417.png[Clone Clone Authentic Clone]
+|*Clone Clone Authentic Clone*
+|Into the shadowy deep
+|Solve the hardest tier Clone Escape puzzle with no hints and no errors within 3 minutes.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1817.png[Nonuple casting]
+|*Nonuple casting*
+|Into the shadowy deep
+|Cast Force the Hand of Fate nine times within 15 seconds. Success or backfire does not matter.
+
+|image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1927.png[Golden worms]
+|*Golden worms*
+|Into the shadowy deep
+|Have 14 shiny wrinklers at once.
+
 |===
