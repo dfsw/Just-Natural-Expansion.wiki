@@ -959,7 +959,7 @@ The upgrades are organized into seven distinct trees, each focusing on a differe
 |*Vanilla shadow achievements* now grant *milk*.
 
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1515.png[Into the shadowy deep]
-|*Into the shadowy deep*
+|*<<shadow-achievements, Into the shadowy deep>>*
 |Dark chocolate milk
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/hcicon.png[image,width=16,height=16] 25 octillion
 |Adds *6 extremely difficult* and slightly unfair shadow achievements to the game.
