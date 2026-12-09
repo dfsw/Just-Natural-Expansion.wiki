@@ -1,13 +1,13 @@
 == Achievements
 
 === Challenge Achievements
-_Note: Yes, these challenges are all doable, and no, none of them are absurdly impossible, but don’t expect a free ride. These achievements will not hold your hand, and they will not go easy on you. Think of them less as a grind and more as puzzles that demand clever planning, precise timing, and maybe a lucky cookie or a well-placed upgrade. This is late-game content meant to extend your playtime, not something to finish in a single week._ 
+_Note: Yes, these challenges are all doable, and no, none of them are absurdly impossible, but don’t expect a free ride. These achievements will not hold your hand, and they will not go easy on you. Think of them less as a grind and more as puzzles that demand clever planning, precise timing, and maybe a lucky cookie or a well-placed upgrade. This is late-game content meant to extend your playtime, not something to finish in a single week._
 
 *Several people have now completed all challenge achievements*!
 
 ===== Requires Born Again Mode
 
-* Note: These achievements can also be earned in https://github.com/dfsw/Just-Natural-Expansion/wiki/Challenge-Modes#-accomplishmint[Accomplishmint Mode]. 
+* Note: These achievements can also be earned in https://github.com/dfsw/Just-Natural-Expansion/wiki/Challenge-Modes#-accomplishmint[Accomplishmint Mode].
 
 [cols="1,3,3", options="header"]
 |===
@@ -73,7 +73,7 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 | *Merry Mayhem*
 | Collect all seasonal drops within *60 minutes* of an Ascension start
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0009.png[Second Life, First Click]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0001.png[Second Life, First Click]
 | *Second Life, First Click*
 | Click a *naturally spawning* golden cookie within *120 seconds* of ascending
 
@@ -133,7 +133,7 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 | *The Dough Jones Plunge*
 | Have *$1 million* in stock market losses in one ascension
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2301.png[Broiler room]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0016.png[Broiler room]
 | *Broiler room*
 | Hire at least *100* stockbrokers in the Stock Market
 
@@ -259,6 +259,122 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 |===
 
+==== Downline
+
+[cols="1,3,3", options="header"]
+|===
+| Icon
+| Achievement Name
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1805.png[Popularity factor]
+| *Popularity factor*
+| Have *Hype*, *Commitment*, *Reputation*, and *Word of Mouth* over *950* at once in the Downline minigame
+
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1810.png[Factorial factor]
+| *Factorial factor*
+| Release the *Fractal Engine* minigame *5 times* in the Downline minigame in one ascension
+
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1808.png[Big tent factor]
+| *Big tent factor*
+| Have *25,000 players* at one time in the Downline minigame
+
+|===
+
+==== Terminal
+
+[cols="1,3,3", options="header"]
+|===
+| Icon
+| Achievement Name
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1902.png[10x Full-Stack rockstar ninja wizard engineer]
+| *10x Full-Stack rockstar ninja wizard engineer*
+| Execute *50 Programs* in the Terminal minigame
+
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1904.png[Agile hacker samurai jedi-craftsman engineer]
+| *Agile hacker samurai jedi-craftsman engineer*
+| Execute *250 Programs* in the Terminal minigame
+
+|===
+
+==== Potions Class
+
+[cols="1,3,3", options="header"]
+|===
+| Icon
+| Achievement Name
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1125.png[The whole pantry]
+| *The whole pantry*
+| Unlock all reagents in the Potions Class minigame
+
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1525.png[The complete works of questionable medicine]
+| *The complete works of questionable medicine*
+| Unlock all potions in the Potions Class minigame
+
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0026.png[Stir crazy]
+| *Stir crazy*
+| Brew *250 successful potions* in the Potions Class minigame
+
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1325.png[Hoardiculturalist]
+| *Hoardiculturalist*
+| Collect *1500 reagents* in the Potions Class minigame
+
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0227.png[Advanced Placement Alchemy]
+| *Advanced Placement Alchemy*
+| Discover all *10 prestige potions* in the Potions Class minigame
+
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1011.png[Fever without dawn]
+| *Fever without dawn*
+| Unlock *50 potions* within *8 hours* of a fever nightmare
+
+|===
+
+==== Clone Escape
+
+[cols="1,3,3", options="header"]
+|===
+| Icon
+| Achievement Name
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3513.png[The Quick and the Duplicate]
+| *The Quick and the Duplicate*
+| Solve a Clone Escape puzzle in less than *2 minutes* with no errors or hints
+
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3233.png[An Allegedly Perfect Record]
+| *An Allegedly Perfect Record*
+| Solve *10 puzzles* with no errors or hints
+
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3533.png[Doppelganger gang]
+| *Doppelganger gang*
+| Solve *123 puzzles*
+
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3529.png[The Devil You Clone]
+| *The Devil You Clone*
+| Unlock the highest difficulty puzzles
+
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2307.png[The Devil Is in the Duplicates]
+| *The Devil Is in the Duplicates*
+| Solve a highest difficulty puzzle with no errors or hints
+
+|===
+
 === Seasonal Achievements
 
 [cols="1,3,3", options="header"]
@@ -271,11 +387,11 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 | *Calendar Abuser*
 | Switch seasons *50 times* in one ascension
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1917.png[Reindeer destroyer]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1914.png[Reindeer destroyer]
 | *Reindeer destroyer*
 | Pop *500 reindeer* across all ascensions
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1916.png[Reindeer obliterator]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1914.png[Reindeer obliterator]
 | *Reindeer obliterator*
 | Pop *1,000 reindeer* across all ascensions
 
@@ -283,7 +399,7 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 | *Reindeer extinction event*
 | Pop *2,000 reindeer* across all ascensions
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1914.png[Reindeer apocalypse]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1915.png[Reindeer apocalypse]
 | *Reindeer apocalypse*
 | Pop *5,000 reindeer* across all ascensions
 
@@ -310,10 +426,49 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 |image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0125.png[Fast and the flounderous]
 |*Fast and the flounderous*
 | Catch *3* fish within *3 seconds*.
-    
+
 |===
 
 - See also *Holiday Hoover* and *Merry Mayhem*
+
+=== Cookie Age Achievements
+
+[cols="1,3,3", options="header"]
+|===
+| Icon
+| Achievement Name
+| Requirement
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0015.png[Order of the golden crumb]
+| *Order of the golden crumb*
+| Awarded for progressing through the *Mysteries of the Cookie Age* puzzles
+
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0115.png[Order of the impossible batch]
+| *Order of the impossible batch*
+| Awarded for progressing through the *Mysteries of the Cookie Age* puzzles
+
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0215.png[Order of the shining spoon]
+| *Order of the shining spoon*
+| Awarded for progressing through the *Mysteries of the Cookie Age* puzzles
+
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0315.png[Order of the cookie eclipse]
+| *Order of the cookie eclipse*
+| Awarded for progressing through the *Mysteries of the Cookie Age* puzzles
+
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0415.png[Order of the enchanted whisk]
+| *Order of the enchanted whisk*
+| Awarded for progressing through the *Mysteries of the Cookie Age* puzzles
+
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0515.png[Order of the eternal cookie]
+| *Order of the eternal cookie*
+| Awarded for completing all of the *Mysteries of the Cookie Age* puzzles
+
+|===
 
 === Completionist Achievements
 
@@ -358,6 +513,14 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom0917.png[Ready set go]
 | *Ready set go*
 | Earn *321 achievements* in the *Accomplishmint challenge* mode.
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1518.png[Completionist is next to godliness]
+| *Completionist is next to godliness*
+| Own all *279 heavenly upgrades*
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla3012.png[How to fully train your dragon]
+| *How to fully train your dragon*
+| Unlock Krumblor's third aura slot
 
 |===
 
@@ -517,31 +680,31 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 | *Wrinkler annihilator*
 | Burst *666 wrinklers* across all ascensions
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2117.png[Wrinkler eradicator]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2116.png[Wrinkler eradicator]
 | *Wrinkler eradicator*
 | Burst *2,666 wrinklers* across all ascensions.
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2118.png[Wrinkler extinction event]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2117.png[Wrinkler extinction event]
 | *Wrinkler extinction event*
 | Burst *6,666 wrinklers* across all ascensions.
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2219.png[Wrinkler apocalypse]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2117.png[Wrinkler apocalypse]
 | *Wrinkler apocalypse*
 | Burst *16,666 wrinklers* across all ascensions.
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2218.png[Wrinkler armageddon]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1927.png[Wrinkler armageddon]
 | *Wrinkler armageddon*
 | Burst *26,666 wrinklers* across all ascensions.
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2113.png[Rare specimen collector]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla2412.png[Rare specimen collector]
 | *Rare specimen collector*
 | Burst *2 shiny wrinklers* across all ascensions.
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2114.png[Endangered species hunter]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1927.png[Endangered species hunter]
 | *Endangered species hunter*
 | Burst *5 shiny wrinklers* across all ascensions.
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2115.png[Extinction event architect]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1927.png[Extinction event architect]
 | *Extinction event architect*
 | Burst *10 shiny wrinklers* across all ascensions.
 
@@ -549,11 +712,11 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 | *Golden wrinkler*
 | Burst a wrinkler worth *6.66 years of CpS*
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2318.png[Wrinkler Rush]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1727.png[Wrinkler Rush]
 | *Wrinkler Rush*
 | Pop a wrinkler within *15 minutes and 30 seconds* of ascending.
 
-| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2119.png[Wrinkler Windfall]
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1827.png[Wrinkler Windfall]
 | *Wrinkler Windfall*
 | Sextuple (6x) your bank with a single wrinkler pop
 
@@ -572,6 +735,14 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom2016.png[Baker of the Beast]
 | *Baker of the Beast*
 | Click *6,666 wrath cookies* across all ascensions.
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1427.png[Discovery found discovery eliminated]
+| *Discovery found discovery eliminated*
+| Burst your first Clickler
+
+| image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1627.png[Charles Darwin]
+| *Charles Darwin*
+| Burst *66 Clicklers*
 
 |===
 
