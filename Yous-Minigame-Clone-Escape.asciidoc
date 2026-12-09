@@ -235,7 +235,7 @@ a|_Exactly 1 Authentic_ +
 
 image::https://github.com/dfsw/Cookies/raw/refs/heads/main/assets/cloneEscape3.png[image,width=500]
 
-New cases can be requested once every 2 hours (on the standard minigame cooldown timer). The wait begins as soon as a case is opened, and can be skipped by spending a sugar lump. Cases are assigned from a rotating pool within each difficulty.
+New cases can be requested once every 2 hours (on the standard minigame cooldown timer). The timer begins as soon as a case is closed, and can be skipped by spending a sugar lump. Cases are assigned from a rotating pool within each difficulty.
 
 Cases are filed under five difficulties of increasing severity, each worth a different base score on your final report.
 
