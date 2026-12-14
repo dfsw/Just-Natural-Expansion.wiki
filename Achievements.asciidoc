@@ -496,7 +496,7 @@ _Note: Yes, these challenges are all doable, and no, none of them are absurdly i
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetVanilla1813.png[Kitten Fiesta]
 | *Kitten Fiesta*
-| Own all *18 original kittens* and all *11 expansion kittens* at once
+| Own all *18 original kittens* and all *13 expansion kittens* at once
 
 | image:https://raw.githubusercontent.com/dfsw/Just-Natural-Expansion/refs/heads/main/assets/generated-icons/SheetCustom1913.png[Bearer of the Cookie Sigil]
 | *Bearer of the Cookie Sigil*
