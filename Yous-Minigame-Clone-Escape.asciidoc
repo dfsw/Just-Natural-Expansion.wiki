@@ -252,7 +252,7 @@ Higher difficulties unlock strictly in order, and only your performance at your 
 * Three cleared cases with fewer than 3 hints or mistakes each earns a promotion.
 * Five completed cases with fewer than 7 hints or mistakes each earns a promotion.
 
-Once all 20 individuals have been processed, the case can be submitted for compensation. Your final report is scored as the case's base score minus your mistakes and hints. Mistakes remove one full point, supervisor hints remove half a point (rounded up). 
+Once all 20 individuals have been processed, the case can be submitted for compensation. Your final report is scored as the case's base score minus your mistakes and hints. *Mistakes/Errors remove one full point*, supervisor *hints remove half a point* (rounded up). 
 
 A case finished with 7 or more mistakes or hints is a failure and you will not receive a reward. Promotions and the case rotation persist through ascensions.
 
